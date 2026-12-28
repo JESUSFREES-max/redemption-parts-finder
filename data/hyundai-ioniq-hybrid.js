@@ -148,9 +148,9 @@ title: 'Engine Air Filter — 2017–2022 Hyundai Ioniq Hybrid (1.6L GDI)',
 oemBrand: 'Hyundai (OEM)', oemPart: '28113-G2700',
 rows: [
 { brand: 'Hyundai (OEM)', part: '28113-G2700', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-G2700+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Hyundai+Ioniq+Hybrid+Engine+Air+Filter+28113-G2700+Hyundai&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'K&N', part: '33-3077', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-3077+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Hyundai+Ioniq+Hybrid+Engine+Air+Filter+33-3077+K%26N&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter, Hyundai <b>28113-G2700</b> — WIX and Baldwin catalog data both list this OE number for the Ioniq. The number most listings shout, 28113-G2100, is the <b>Kia</b> number for the identical element (the Kia Niro twin) — same part, but the Hyundai number is G2700. 28113-F2000 (Elantra/Kona) does NOT fit this car. The K&N row is their washable performance panel for this air box.'
 },
@@ -2036,12 +2036,12 @@ companion: '<b>Held honestly:</b> a windshield washer pump IS fitted (front/rear
 {
 partId: 'windshield', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Windshield - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Windshield - number HELD',
+oemBrand: 'Hyundai', oemPart: "86111-G2240",
 rows: [
 { brand: 'Hyundai', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Hyundai', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> the windshield is a bonded glass panel (camera/sensor variants by trim differ); its number was not verified in this build - glass is ordered by VIN with the sensor/camera configuration from the actual car, and ADAS calibration follows replacement where fitted. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> the windshield is a bonded glass panel (camera/sensor variants by trim differ); its number was not verified in this build - glass is ordered by VIN with the sensor/camera configuration from the actual car, and ADAS calibration follows replacement where fitted. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records. <b>Glass upgrade 2026-12-28 (glass-expansion merge):</b> the factory windshield number for this car is now verified from a primary catalog read in the 2026-12-27 glass-expansion build: <b>86111-G2240</b>. VERIFIED on the Hyundai OEM Parts Direct \'Glass – Windshield\' page, 2018 Ioniq Hybrid: 86111-G2240 WITHOUT lane departure · 86111-G2250 WITH lane departure. No solar-band, heated-wiper-park, or acoustic split is stated on the US page. Patrick\'s 2018 car must be matched by equipment (camera at the mirror) before ordering. NAGS FW04636 GBN (GlassRack: 2017-2023 Ioniq Hybrid windshield, green tint, solar coated, acoustic interlayer, condensation sensor) does NOT distinguish the lane-departure split — it is carried as a feature description, NOT mapped to either OE number. ⚠️ SPLIT — LANE DEPARTURE: 86111-G2240 without vs 86111-G2250 with. They do NOT interchange — the camera bracket differs. Match the car\'s equipment first. <b>Cross:</b> 86111-G2250 (WITH lane departure variant) <b>Cross:</b> NAGS FW04636 GBN — feature-described only; NOT mapped to G2240 vs G2250 and NOT OE-cross-verified'
 },
 {
 partId: 'side-mirror', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
@@ -2837,26 +2837,6 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the rear glass is the liftgate glass, splitting by content (defroster and wiper forms); glass is matched by the glass code fitted - glass work is matched to the content on the car. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'door-glass', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Door Window Glass — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Door Window Glass - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door glass splits by door and side; glass is matched by door, side and the tint/code fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'quarter-window-glass', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Quarter Window Glass — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. quarter glass splits by side and form; glass is matched by side and the code fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
 partId: 'window-regulator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
 title: 'Window Regulator — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM reference)', oemPart: 'Window Regulator - number HELD',
@@ -3395,5 +3375,65 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). a car cover is a universal/custom-fit accessory - no Hyundai OE part number exists for it; a cover is matched by body form (hatchback) fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: "front-door-glass-right", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Front Door Glass — Right (Passenger) — 2017–2022 Hyundai Ioniq Hybrid",
+oemBrand: "Hyundai (OEM)", oemPart: "82420-G2050",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "82420-G2050", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "82420-G2050", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Hyundai OEM (used)", part: "82420-G2050", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on the Hyundai OEM Parts Direct 'Glass – Front Door' page, 2018 Ioniq Hybrid: 'Door Glass, Right — Hyundai' = 82420-G2050. The US page states NO tint/solar split for this number. (Non-US factory data shows a G2030 'FR DR GLASS – TINTED' variant for other markets — NOT the US number and not printed as one.) NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed — glass-distributor cross-reference) ⚠️ SIDE: RIGHT (passenger) only — LEFT is 82410-G2050, a different part. REPLACES (part of) the legacy door-glass HELD entry. File under NEW partId front-door-glass-right. OE VERIFIED primary — single US-catalog number, no split stated. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "front-door-glass-left", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Front Door Glass — Left (Driver) — 2017–2022 Hyundai Ioniq Hybrid",
+oemBrand: "Hyundai (OEM)", oemPart: "82410-G2050",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "82410-G2050", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "82410-G2050", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Hyundai OEM (used)", part: "82410-G2050", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on the Hyundai OEM Parts Direct 'Glass – Front Door' page, 2018 Ioniq Hybrid: 'Door Glass, Left — Hyundai' = 82410-G2050. No tint/solar split stated on the US page. NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ SIDE: LEFT (driver) only — RIGHT is 82420-G2050, a different part. REPLACES (part of) the legacy door-glass HELD entry. File under NEW partId front-door-glass-left. OE VERIFIED primary — single US number. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-right", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Rear Door Glass — Right (Passenger) — 2017–2022 Hyundai Ioniq Hybrid (HELD)",
+oemBrand: "Hyundai", oemPart: "Rear Door Glass — Right (Passenger) - number HELD",
+rows: [
+{ brand: "Hyundai OEM (used)", part: "Rear Door Glass — Right (Passenger) - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: VIN-level Hyundai dealer lookup for the US 2018 Ioniq Hybrid movable rear door glass. This is exactly the trap the verified-only rule exists for: three plausible suffixes, no primary US source — the entry stays HELD until one is read. ⚠️ HELD: US OE number unverified — do not order from the non-US leads in the status field. ⚠️ SIDE: RIGHT — LEFT is a different part, own entry. HELD — the MOVABLE rear door glass does not appear on the US dealer catalog 'Glass – Rear Door' page read 2026-12-27 (the page runs clips/channels/division channels and the FIXED glass only). File under NEW partId rear-door-glass-right as grey HELD. Conflicting non-US leads exist (83420-G2010 tinted / 83420-G2020 solar-control in PartSouq factory data for other markets; 83420-G2070 on used AE donors) — NONE is a US-catalog verification and NONE is printed as the number. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-left", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Rear Door Glass — Left (Driver) — 2017–2022 Hyundai Ioniq Hybrid (HELD)",
+oemBrand: "Hyundai", oemPart: "Rear Door Glass — Left (Driver) - number HELD",
+rows: [
+{ brand: "Hyundai OEM (used)", part: "Rear Door Glass — Left (Driver) - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: VIN-level Hyundai dealer lookup, US 2018 Ioniq Hybrid. ⚠️ HELD: US OE number unverified. ⚠️ SIDE: LEFT — RIGHT is a different part, own entry. HELD — same as the right: movable rear door glass absent from the US catalog page read; non-US leads conflict. File under NEW partId rear-door-glass-left as grey HELD. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-quarter-glass-right", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Quarter Window Glass — Right (Rear Door Fixed Glass) — 2017–2022 Hyundai Ioniq Hybrid",
+oemBrand: "Hyundai (OEM)", oemPart: "83427-G2020",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "83427-G2020", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Hyundai OEM (used)", part: "83427-G2020", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: the FIXED glass in the rear door = 83427-G2020 (RH) on the US catalog page. This is the small fixed pane behind the movable door glass — not the movable glass (whose US number is unverified, separate HELD entry). NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ FIXED rear-door pane — not the movable door glass. ⚠️ SIDE: RIGHT only — LEFT is 83417-G2020. NEW ENTRY. File under NEW partId quarter-window-glass-right. OE VERIFIED primary (Hyundai OEM Parts Direct 'Glass – Rear Door', 2018 Ioniq Hybrid). Rows grey — listing hunt owed. REPLACES (with the left entry) the legacy quarter-window-glass HELD entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-quarter-glass-left", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Quarter Window Glass — Left (Rear Door Fixed Glass) — 2017–2022 Hyundai Ioniq Hybrid",
+oemBrand: "Hyundai (OEM)", oemPart: "83417-G2020",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "83417-G2020", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Hyundai OEM (used)", part: "83417-G2020", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: fixed rear-door glass LH = 83417-G2020, Hyundai OEM Parts Direct 'Glass – Rear Door', 2018 Ioniq Hybrid. NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ FIXED rear-door pane — not the movable door glass. ⚠️ SIDE: LEFT only — RIGHT is 83427-G2020. NEW ENTRY. File under NEW partId quarter-window-glass-left. OE VERIFIED primary. Rows grey — listing hunt owed. Replaces (with the right entry) the legacy quarter-window-glass HELD entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
 }
-], [203,204,205,206,207,208,209,210,211,212,213,400,401,402,4441,9829,9830,9831,9832,9833,9834,9835,9836,9837,9838,9839,9840,9841,9842,9843,9844,9845,9846,9847,9848,9849,9850,29269,29270,29271,29272,29273,29274,29275,29276,29277,29278,29279,29280,29281,29282,29283,29284,29285,29286,29287,29288,29289,29290,29291,29292,29293,29294,29295,29296,29297,29298,29299,29300,29301,29302,29303,29304,29305,29306,29307,29308,29309,29310,29311,29312,29313,29314,29315,29316,29317,29318,29319,29320,29321,29322,29323,29324,29325,29326,29327,29328,29329,29330,29331,29332,29333,29334,29335,29336,29337,29338,29339,29340,29341,29342,29343,29344,29345,29346,29347,29348,29349,29350,29351,29352,29353,29354,29355,29356,29357,29358,29359,29360,29361,29362,29363,29364,29365,29366,29367,29368,29369,29370,29371,29372,29373,29374,29375,29376,29377,29378,29379,29380,29381,29382,29383,29384,29385,29386,29387,29388,29389,29390,29391,29392,29393,29394,29395,29396,29397,29398,29399,29400,29401,29402,29403,29404,29405,29406,29407,29408,29409,29410,29411,29412,29413,29414,29415,29416,29417,29418,29419,29420,29421,29422,29423,29424,29425,29426,29427,29428,29429,29430,29431,29432,29433,29434,29435,29436,29437,29438,29439,29440,29441,29442,29443,29444,29445,29446,29447,29448,29449,29450,29451,29452,29453,29454,29455,29456,29457,31999,32000,32001,34933,34934,34935,34936,34937,34938,34939,34940,34941,34942,34943,34944,34945,34946,34947,34948,34949,34950,34951,34952,34953,34954,34955,34956,34957,34958,34959,34960,34961,34962,34963,34964,34965,34966,34967,34968,34969,34970,34971,34972,34973,34974,34975,34976,34977,34978,34979,34980,34981,34982,34983,34984,34985,34986,34987,34988,34989,34990,34991,34992,34993,34994,34995,34996,34997,34998,34999,35000,35001,35002,35003,35004,35005,35006,35007,35008,35009,35010,35011,35012,35013,35014,35015,35016,35017,35018,35019,35020,35021,35022,35023,35024,35025,35026,35027,35028,35029,35030,35031,35032,35033,35034,35035,35036,35037]);
+], [203,204,205,206,207,208,209,210,211,212,213,400,401,402,4441,9829,9830,9831,9832,9833,9834,9835,9836,9837,9838,9839,9840,9841,9842,9843,9844,9845,9846,9847,9848,9849,9850,29269,29270,29271,29272,29273,29274,29275,29276,29277,29278,29279,29280,29281,29282,29283,29284,29285,29286,29287,29288,29289,29290,29291,29292,29293,29294,29295,29296,29297,29298,29299,29300,29301,29302,29303,29304,29305,29306,29307,29308,29309,29310,29311,29312,29313,29314,29315,29316,29317,29318,29319,29320,29321,29322,29323,29324,29325,29326,29327,29328,29329,29330,29331,29332,29333,29334,29335,29336,29337,29338,29339,29340,29341,29342,29343,29344,29345,29346,29347,29348,29349,29350,29351,29352,29353,29354,29355,29356,29357,29358,29359,29360,29361,29362,29363,29364,29365,29366,29367,29368,29369,29370,29371,29372,29373,29374,29375,29376,29377,29378,29379,29380,29381,29382,29383,29384,29385,29386,29387,29388,29389,29390,29391,29392,29393,29394,29395,29396,29397,29398,29399,29400,29401,29402,29403,29404,29405,29406,29407,29408,29409,29410,29411,29412,29413,29414,29415,29416,29417,29418,29419,29420,29421,29422,29423,29424,29425,29426,29427,29428,29429,29430,29431,29432,29433,29434,29435,29436,29437,29438,29439,29440,29441,29442,29443,29444,29445,29446,29447,29448,29449,29450,29451,29452,29453,29454,29455,29456,29457,31997,31998,31999,34925,34926,34927,34928,34929,34930,34931,34932,34933,34934,34935,34936,34937,34938,34939,34940,34941,34942,34943,34944,34945,34946,34947,34948,34949,34950,34951,34952,34953,34954,34955,34956,34957,34958,34959,34960,34961,34962,34963,34964,34965,34966,34967,34968,34969,34970,34971,34972,34973,34974,34975,34976,34977,34978,34979,34980,34981,34982,34983,34984,34985,34986,34987,34988,34989,34990,34991,34992,34993,34994,34995,34996,34997,34998,34999,35000,35001,35002,35003,35004,35005,35006,35007,35008,35009,35010,35011,35012,35013,35014,35015,35016,35017,35018,35019,35020,35021,35022,35023,35024,35025,35026,35027,50683,50684,50685,50686,50687,50688]);

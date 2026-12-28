@@ -171,7 +171,7 @@ url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Toyota+Sienna+Spark+Plugs+90919-01263+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3491 (FK20HBR8) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3491' }
 ],
@@ -185,7 +185,7 @@ rows: [
 { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267832203707?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01263+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Toyota+Highlander+Spark+Plugs+90919-01263+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium. The direct-injected 2GR-FKS kept the 2017–2019 plug: factory plug is the <b>DENSO FK20HBR8</b> (stock 3491; Toyota <b>90919-01263</b> is the same plug in a Toyota box), gap <b>0.031 in.</b> Do not substitute the FK20HR11 used through 2016.'
 },
@@ -273,7 +273,7 @@ title: 'Cabin Air Filter — 2015–2016 Ford Edge (2.0L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Edge+Cabin+Air+Filter+FP-71+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2015–2016 manual tables list Motorcraft <b>FP-71</b> (no "A"). No aftermarket cabin number for this car is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -283,7 +283,7 @@ title: 'Cabin Air Filter — 2017–2018 Ford Fusion (1.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Ford+Fusion+Cabin+Air+Filter+FP-71+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2017 and 2018 Fusion manuals list Motorcraft <b>FP-71</b> (no \'A\') for the 1.5L EcoBoost. The 2019–2020 cars take FP-71A — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 },
@@ -293,7 +293,7 @@ title: 'Cabin Air Filter — 2018 Ford Fusion (2.5L)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71',
 rows: [
 { brand: 'Motorcraft', part: 'FP-71', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2018+Ford+Fusion+Cabin+Air+Filter+FP-71+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Ford\'s 2018 Fusion manual lists Motorcraft <b>FP-71</b> (no \'A\') for the 2.5L. The 2019–2020 cars take FP-71A — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
 }
@@ -305,7 +305,7 @@ title: 'Cabin Air Filter — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6)',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-0C010',
 rows: [
 { brand: 'Toyota (OEM)', part: '87139-0C010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0C010+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Toyota+Tundra+Cabin+Air+Filter+87139-0C010+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Toyota\'s own parts site (autoparts.toyota.com) lists <b>87139-0C010</b> as the cabin air filter (Air Refiner Element) for this Tundra. Behind the glove box.'
 },
@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> every 2026 Corolla uses <b>electric power steering — there is no power steering fluid, reservoir or pump to service</b>, carried from this catalog\'s live 2020–2025 Corolla and Corolla Hybrid entries and consistent with the 2026 manuals\' Steering tables, which list free play only (less than 1.2 in / 30 mm). This entry is shared and unscoped. A listing selling power steering fluid or a pump for this car is a wrong part on its face. Grey rows are placeholders only.'
 }
 ], [4566,4583,4627,4643,4689,4691,4702,4718,4737,4812,4841,4858,4881,4895,4920,4956,5158,9233,10340,16894,16896,18023]);
-RPF_REGISTER("g|1117", [
+RPF_REGISTER("g|1116", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 GMC Terrain CVT (Severe Service 45,000 mi)',
@@ -906,7 +906,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, number held</b>: the genuine 2026 manual\'s Severe Service schedule (p.283) at <b>45,000 mi</b> is fluid only for the 8-speed but <b>fluid and filter for the CVT</b> — on a FWD car (the CVT pairing is verified in the transmission-fluid entry) the filter is a scheduled job part, not optional. Whether the 8-speed has a serviceable filter is not printed in the book. Filter, gasket/seal and fluid-quantity numbers HELD; seal audit owed with any hunt. Grey rows.'
 }
 ], [12239,12421,20457]);
-RPF_REGISTER("g|1209", [
+RPF_REGISTER("g|1208", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', engine: '1.6L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Kia Carnival Hybrid 1.6L Turbo (0W-20 Full Synthetic — 5.07 qt)',
@@ -968,7 +968,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>5.07 US qt (4.8 L), full synthetic 0W-20 API SN PLUS/SP or ILSAC GF-6</b>, carried from the live 2025 hybrid entry (2025 KA4KH manual chapter10_8) and labelled carried for 2026. Same grade as the V6, <b>1.38 qt less</b> — grade alone never identifies the fill. Every 8,000 mi / 12 months normal per the 2025 schedule (carried); never oil additives. The hybrid oil FILTER number stays HELD (own entry). Grey rows.'
 }
 ], [12999,16952,16993,17036,18399,18495]);
-RPF_REGISTER("g|1231", [
+RPF_REGISTER("g|1230", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Wheels — 2025 Nissan Sentra (16/17/18 in, Offsets Printed)',
@@ -990,7 +990,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 wheel size, offset or part number, so none is printed. Wheel fitment splits by trim (Pro through AWD Pro S Plus) and by the mid-model-year change Volkswagen announces for 2026 — buy by trim, VIN and build date, and never borrow an ID. Buzz or earlier-year ID.4 wheel on name similarity. Grey rows are placeholders only.'
 }
 ], [13288,22568]);
-RPF_REGISTER("g|1531", [
+RPF_REGISTER("g|1530", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V Hybrid 2.0L (Set of 4 — NGK DILZKAR7G11Y, Honda 12290-6MA-J01 — Verified in the 2026 Hybrid Owner\'s Manual; Gap HELD)',
@@ -1032,7 +1032,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b> — the same type as the gas car. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s documented number for that NGK type — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
 ], [17081,17804,17972,17973]);
-RPF_REGISTER("g|1661", [
+RPF_REGISTER("g|1660", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Front Axle Fluid — 2026 Ford F-250 Super Duty 4WD (SAE 80W-90 XY-80W90-QL; 9.25 Axle 2.20 qt / 10.08 Axle 2.75 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Spec entry — <b>tables verified for 2026</b> in the genuine 2026 owner\'s manual\'s Front Axle sections: both axles take <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant XY-80W90-QL, WSP-M2C197-A</b> — <b>9.25 axle 2.20 qt (2.08 L)</b> (limited-slip total includes 4.4 fl oz of Additive Friction Modifier XL-3, EST-M2C118-A), <b>10.08 axle 2.75 qt (2.6 L)</b>. Ford Media\'s 2026 sheet gives the F-450 its own front-suspension line (mono beam, WIDE front track), but neither source maps a front-axle size to the F-450 — identify the axle on the truck or by VIN first; the mapping stays HELD. 4WD only. Grey rows.'
 }
 ], [19698,19740,19908]);
-RPF_REGISTER("g|1843", [
+RPF_REGISTER("g|1842", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Mercedes-Benz E-Class (Bolts, Not Lug Nuts — 2026 Torque HELD, See Companion)',
@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22990,23033,23111]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'knock-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Knock Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1117,8 +1117,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no knock sensor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36150,38985]);
-RPF_REGISTER("g|2133", [
+], [36140,38975]);
+RPF_REGISTER("g|2132", [
 {
 partId: 'timing-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1139,8 +1139,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no timing cover gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36152,38987]);
-RPF_REGISTER("g|2185", [
+], [36142,38977]);
+RPF_REGISTER("g|2184", [
 {
 partId: 'brake-drum', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Brake Drum — 2019–2024 Ram 1500',
@@ -1161,4 +1161,4 @@ rows: [
 ],
 companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) runs 4-wheel disc brakes with an electronic parking brake - it has no brake drums. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
 }
-], [37204,37324]);
+], [37194,37314]);

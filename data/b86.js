@@ -5,7 +5,7 @@ title: 'Cabin Air Filter — 2017–2020 Hyundai Elantra (2.0L)',
 oemBrand: 'Hyundai (OEM)', oemPart: '97133-F2000',
 rows: [
 { brand: 'Hyundai (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Hyundai+Elantra+Cabin+Air+Filter+97133-F2000+Hyundai&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Hyundai <b>97133-F2000</b>, verified for the Elantra AD in WIX catalog data across 2017, 2019 and 2020. The filter sits behind the glove box. Only the genuine row is shown — the aftermarket crosses (WIX WP10319, FRAM CF12058) appear only in retailer lists so far, and we never publish a number a maker catalog has not confirmed.'
 },
@@ -15,7 +15,7 @@ title: 'Cabin Air Filter — 2019–2024 Kia Forte (2.0L)',
 oemBrand: 'Kia (OEM)', oemPart: '97133-F2000',
 rows: [
 { brand: 'Kia (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-F2000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Kia+Forte+Cabin+Air+Filter+97133-F2000+Kia&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Kia <b>97133-F2000</b> — verified for the Forte BD specifically in WIX catalog data (the Elantra AD uses the same number; each was checked separately). The filter sits behind the glove box. Only the genuine row is shown until a maker catalog confirms an aftermarket cross.'
 }
@@ -156,7 +156,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 manual carries a <b>dedicated TPMS sensor matching process for vehicles equipped with dual rear wheels</b> — each sensor\'s identification code is matched to a new tire/wheel position after rotation or replacement, proceeding through the outer rear tires on a dually — alongside the standard SRW process and the tire fill alert. <b>3500-specific:</b> a DRW truck has six sensor positions, an SRW truck four; count YOUR truck before ordering. Sensor part number and frequency are not printed in the book and are HELD by VIN. Grey rows.'
 }
 ], [11481,11749,19854]);
-RPF_REGISTER("g|1023", [
+RPF_REGISTER("g|1022", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Lexus IS 500 (5W-30 ILSAC GF-6A, 9.1 qt With Filter)',
@@ -178,7 +178,7 @@ rows: [
 companion: 'Manual p.441, LC500 by name: <b>ILSAC GF-6A, SAE 5W-30</b>; <b>9.1 qt. (8.6 L) with filter, 8.4 qt. (7.9 L) without</b>, reference — warm up, off, wait about 5 minutes, dipstick. 10W-30 only if 5W-30 unavailable, replaced with 5W-30 next change. <b>Trap:</b> the LC500h on the next page takes 0W-20 and 6.0 qt. — wrong oil and wrong quantity for the V8, whatever a generic LC listing says. Grey rows.'
 }
 ], [11611,11848]);
-RPF_REGISTER("g|1050", [
+RPF_REGISTER("g|1049", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Wheel Nuts — 2024 Ford F-350 (M14 x 1.5, 150 lb-ft; DRW Retorque Twice)',
@@ -200,7 +200,7 @@ rows: [
 companion: 'Manual p.518 Wheel Nuts: sole bolt size printed <b>M14 x 1.5, 150 lb-ft (204 Nm)</b>, threads free of dirt/rust, recommended replacements only. Retighten within <b>100 mi</b> after any wheel disturbance; the extra 500-mi step in the shared book is stated for dual rear wheels and is NOT claimed for the F-250. Nut seat/number HELD by VIN. Grey rows.'
 }
 ], [11724,11772]);
-RPF_REGISTER("g|1164", [
+RPF_REGISTER("g|1163", [
 {
 partId: 'front-brake-rotors', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Cadillac CT5 (J57 Blackwing Carbon Ceramic Are WEIGHED, Not Thickness-Measured)',
@@ -222,7 +222,7 @@ rows: [
 companion: 'Manual p.312: <b>Blackwing with J57 carbon ceramic rotors</b> visually inspected whenever pads replaced and <b>weighed before pads replaced; mass must exceed wear-out mass printed on rotor</b>, reusable above limit, methods in service manual. Burnish procedure on base brakes can damage them. Front <b>pair</b> by option; diameters/fitment/numbers HELD, <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12460,12610]);
-RPF_REGISTER("g|1173", [
+RPF_REGISTER("g|1172", [
 {
 partId: 'radiator-cap', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Coolant Pressure Cap — 2025 Buick Envista (Surge-Tank Cap, Quarter-Turn Vent)',
@@ -244,7 +244,7 @@ rows: [
 companion: 'The engine compartment overview lists the <b>coolant surge tank and pressure cap</b> together p.326 — the pressure cap lives on the surge tank, not on the radiator. This book prints no cap pressure rating, so none is claimed; match the rating on the original cap by VIN. Number HELD. Grey rows.'
 }
 ], [12565,14336]);
-RPF_REGISTER("g|1244", [
+RPF_REGISTER("g|1243", [
 {
 partId: 'turbocharger', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Turbocharger / Intercooler Circuit — 2025 Jeep Grand Cherokee 2.0L (Gas and Hybrid By VIN)',
@@ -266,7 +266,7 @@ rows: [
 companion: '<b>Held honestly:</b> The turbo is what makes this powertrain new: the <b>2.5L turbocharged GDI four makes 258 hp / 260 lb-ft before the hybrid motors lift the system to 329 hp / 339 lb-ft</b> (Hyundai USA specifications, read first-hand this run). Turbo assembly, cartridge and actuator numbers are catalog data not verified this run; oil feed/return seals are renewed with any turbo job. No Hyundai parts-catalog number for this LX3 part was verified from a primary source this run, so the number is HELD by VIN — no 2020–2025 (LX2) number is carried across the generation line. Grey rows are placeholders only.'
 }
 ], [13374,17647]);
-RPF_REGISTER("g|1280", [
+RPF_REGISTER("g|1279", [
 {
 partId: 'fog-light', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Fog Lights — 2025 Toyota RAV4 Gas (If Equipped, LED Dealer)',
@@ -288,7 +288,7 @@ rows: [
 companion: 'P.780 lists fog lights as <b>LED with the not-available-on-all-models mark</b> — equipment by VIN first, and no serviceable fog bulb is printed. Bumper, trim and TrailSport front-end splits HELD; 2023-2024 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13594,13780]);
-RPF_REGISTER("g|1298", [
+RPF_REGISTER("g|1297", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Starter — 2025 Hyundai Tucson 2.5L Gas (ISG Restarts)',
@@ -510,7 +510,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter part number naming the 2025 Expedition was verified in a primary source read first-hand this run, so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 truck\'s only powertrain as the 3.5 L 6-cyl with the Automatic (S10) — cranking complaints are diagnosed against that powertrain and the 12-volt system first (battery, cables, grounds; the live 2025 car-battery-12v entry carries the battery hold and the BMS-reset rule from the 2025 book, p.416). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same starter on this same basis; carried as corroboration only. No F-150 starter number is carried over on engine-family resemblance. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13706,13740,13807,13908,13942,13977,14042,14176,14383,14472,14500,18199,20592,20806,20807,20835,20979,21323,22027,25569,25630,25665]);
-RPF_REGISTER("g|1365", [
+RPF_REGISTER("g|1364", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Honda HR-V (2.0L, Calibration In Book) — HELD',
@@ -532,7 +532,7 @@ rows: [
 companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-42 warns a wrong-sized wheel can affect the <b>Tire Pressure Monitoring System</b>, and pressures are verified on p.10-70 in the live tire entry. The pages read print no sensor part number or frequency, so none is claimed — HELD by VIN. A genuine Mazda tire valve cap is required per p.9-40. Grey rows.'
 }
 ], [14365,14603]);
-RPF_REGISTER("g|1454", [
+RPF_REGISTER("g|1453", [
 {
 partId: 'tire-mobility-kit', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Tire Mobility Kit — 2025 Porsche Macan (Sealant and Compressor — Kit Number HELD)',
@@ -564,7 +564,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Porsche kit number — no Porsche primary source read this run prints one for 2026, so none is published. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. Check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. Grey rows are placeholders only.'
 }
 ], [15473,15546,23123]);
-RPF_REGISTER("g|1888", [
+RPF_REGISTER("g|1887", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Brake Fluid (DOT 4 LV) — 2026 Audi SQ7 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24137,24147,24177]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Clutch Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -827,8 +827,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-28 Venue 2020-2025 research, batches 2460-2464). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, manual/clutch (2020 base trim), brake-drum and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26893,27047,27269,27478,28193,29550,29971,34149,34403,34706,35981,37616,37916,44506,45393,46052,46689,48521,49098,49188,49486,50549]);
-RPF_REGISTER("g|1974", [
+], [26038,26893,27047,27269,27478,28193,29550,29971,34141,34395,34698,35971,37606,37906,44496,45383,46042,46679,48511,49088,49178,49476,50539]);
+RPF_REGISTER("g|1973", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'A/C O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -869,8 +869,8 @@ rows: [
 ],
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26511,31032,31304,33721]);
-RPF_REGISTER("g|2017", [
+], [26511,31032,31304,33713]);
+RPF_REGISTER("g|2016", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1342,4 +1342,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued Venue engine is timing-chain driven - there is no timing belt. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948,45216,45552,45878,46201,46517,46836,47149,47457,47764,48064,48363,48660,48951,49391,49705,49764,50074,50377]);
+], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367]);

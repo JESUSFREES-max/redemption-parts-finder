@@ -27,7 +27,7 @@ url: 'https://www.ebay.com/itm/128007656041?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WL10033', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/363788039663?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Hyundai (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26320-3CKB0+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Hyundai+Palisade+Oil+Filter+26320-3CKB0+Hyundai&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge service kit — <b>26320-3CKB0</b>. <b>Warning:</b> the spin-on 26300-35505 used across most Hyundai/Kia models does <b>NOT fit</b> this car, and the older 26320-3CAA0 kit is not the Palisade\'s kit either. Purolator\'s own application data names the Palisade for this cartridge.'
 },
@@ -81,9 +81,9 @@ rows: [
 { brand: 'Lexus (OEM)', part: '87139-30100', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/880184922659?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF9882', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF9882+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Lexus+IS+Cabin+Air+Filter+CF9882+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CUK+2345+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Lexus+IS+Cabin+Air+Filter+CUK+2345+MANN-FILTER&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Lexus <b>87139-30100</b> — DENSO\'s DCF389K cabin listing is catalogued for this OE number with Lexus IS 2013– fitment, and FRAM CF9882 / MANN CUK 2345 are its verified crosses. OEM kept first. <b>Trap:</b> 87139-30040 / FRAM CF10285 is the 2006–2013 car\'s element and does NOT fit this generation.'
 },
@@ -97,7 +97,7 @@ url: 'https://www.ebay.com/itm/880184922659?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: 'WP10099', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257698798878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CUK+2345+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2013+Lexus+GS+Cabin+Air+Filter+CUK+2345+MANN-FILTER&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. Lexus <b>87139-30100</b> (service 87139-YZZ38) is assigned to all GS 350 body codes in maker catalog data, with WIX WP10099 and MANN CUK 2345 as the verified crosses. OEM kept first. <b>Trap:</b> 87139-50100 / FRAM CF10285 is the 2006–2011 GS filter that most generic listings push — it does NOT fit this generation.'
 },
@@ -283,7 +283,7 @@ rows: [
 companion: '<b>Held honestly:</b> no NGK primary application naming the <b>2024+ DRKB Atlas</b> was verified this pass, so no plug number is printed — the 2018–2021 car\'s ILFER7B8EG in this catalog belongs to the earlier 2.0T and must not be carried forward to the Gen4 engine on family resemblance. Four plugs are required. <b>Match the number on the old plugs and confirm by VIN.</b> Grey rows are placeholders only.'
 }
 ], [5373,5433,5434,5454]);
-RPF_REGISTER("g|1071", [
+RPF_REGISTER("g|1070", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Ram 2500 (Gas Dry Only, Diesel Separate Procedure; Number HELD)',
@@ -305,7 +305,7 @@ rows: [
 companion: 'Manual p.287 non-SRT: spring clips, inspection surface down, high-quality Mopar certified; p.288 SRT: <b>loosen fasteners</b>, do not overtighten lid screws — different cover procedure, interchange <b>NEEDS CONFIRMATION</b>. No numbers printed; 2014-2024 airbox entries not carried into 2025 or across engines. Grey rows.'
 }
 ], [11951,12007]);
-RPF_REGISTER("g|1444", [
+RPF_REGISTER("g|1443", [
 {
 partId: 'headlight-bulb', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Headlight — 2025 Tesla Model 3 (LED Assembly — No Replaceable Bulb)',
@@ -327,7 +327,7 @@ rows: [
 companion: 'Verified-negative entry: the Model Y headlights are <b>sealed LED assemblies</b> — Tesla\'s service information services the headlight as an assembly (Headlight - LH Remove and Replace, followed by a headlight adjustment procedure), and there is <b>no replaceable bulb and no bulb size</b> for this car, so any listing selling a headlight bulb for a 2025 Model Y by bulb size is guessing. A failed lamp is an assembly diagnosis, ordered by side and VIN. <b>2025 split:</b> pre-refresh and refreshed (Juniper) 2025 cars carry different lamp designs (the Juniper car\'s light-bar styling is recorded in the exterior-light-bulbs entry) — never order one design\'s lamp for the other on model year alone. Assembly numbers are HELD: no Tesla catalog page read this run publishes them. Grey rows by design.'
 }
 ], [15434,25498]);
-RPF_REGISTER("g|1567", [
+RPF_REGISTER("g|1566", [
 {
 partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Transmission (Direct Drive Unit) — 2026 Honda Accord Hybrid (2.0L Hybrid: HEVF-Type 1 — Assembly Number HELD)',
@@ -349,7 +349,7 @@ rows: [
 companion: '<b>Held honestly:</b> no assembly number for the 2026 hybrid drive unit was verified this run, so none is printed. <b>Verified context for 2026:</b> Honda Newsroom states the two-motor system makes 200 hp total with no traditional transmission or CVT — so a listing selling a belt-CVT for this car is a wrong part on its face. Its fluid is HEVF-Type 1 (own entry, verified for 2026), dealer-serviced on Minder sub item 3. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17819,17988]);
-RPF_REGISTER("g|1626", [
+RPF_REGISTER("g|1625", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Chevrolet Silverado 2500HD 6.6L Gas (5W-30 dexos1 Full Synthetic, 8.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -381,7 +381,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (pp.373-374) requires <b>engine oil meeting the dexos1 specification</b> (ACDelco dexos1 full synthetic recommended), its Engine Oil section specifies SAE 5W-30 (0W-30 below -29 C), and its Capacities table (p.377) prints <b>Engine Oil with Filter 7.6 L / 8.0 qt</b>. Change on the Oil Life System, at least once a year. No additives or flushes. <b>Trap:</b> the Duramax takes 15W-40 CK-4/CJ-4 diesel oil — a different oil entirely (own entry). Grey rows.'
 }
 ], [19608,19776,19817]);
-RPF_REGISTER("g|1683", [
+RPF_REGISTER("g|1682", [
 {
 partId: 'spark-plugs', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Buick Enclave (Gap 0.026-0.030 in Verified for 2026 in the 2026 Owner\'s Manual; Plug Number HELD)',
@@ -403,7 +403,7 @@ rows: [
 companion: 'Gap <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Engine Specifications, printed p.313): <b>0.65-0.75 mm (0.026-0.030 in.)</b> for the 2.5L L4 Turbo (LK0), and <b>spark plug gaps are preset by the manufacturer — re-gapping is not recommended and can damage the plug</b>. <b>Held honestly: the manual read this run prints no spark plug part number, so none is printed — do not borrow an Enclave or Traverse plug number without a GMC primary source.</b> Grey rows.'
 }
 ], [20112,20154]);
-RPF_REGISTER("g|1734", [
+RPF_REGISTER("g|1733", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Ford Expedition — HELD (No Number Verified for 2026)',
@@ -425,7 +425,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir tank number was verified for 2026 this run. Order by VIN and match the tank removed; fill only with G12evo coolant at the specified mix (live coolant entry). Grey rows are placeholders only.'
 }
 ], [20911,21007]);
-RPF_REGISTER("g|1751", [
+RPF_REGISTER("g|1750", [
 {
 partId: 'fuses-relays', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
 title: 'Fuses and Relays — 2026 Nissan Murano (HELD — Ratings Not Read in a Nissan Primary Source)',
@@ -457,7 +457,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no fuse rating, box layout or relay number for the 2026 Tacoma was read in a Toyota primary source this run, so none is printed. Ratings live on the fuse-box cover diagram of the actual truck and in Toyota service information — read the cover before replacing anything, and never up-rate a fuse. Grey rows are placeholders only.'
 }
 ], [21885,21940,22046]);
-RPF_REGISTER("g|1816", [
+RPF_REGISTER("g|1815", [
 {
 partId: 'fuel-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Volkswagen Golf GTI — HELD (No Serviceable Filter Verified in Sources Read)',
@@ -489,7 +489,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no source read this run lists a fuel filter as a service item for the 2026 XC40 or prints a filter part number — the fuel sources reached cover grade, tank volume and refuelling only. No in-line filter number is printed rather than borrowed from an older Volvo or a universal listing; on cars of this design filtration typically lives with the in-tank fuel delivery module, so treat any screw-on filter sold for this car with suspicion and confirm the fuel-system layout by VIN before ordering anything. Grey rows are placeholders only.'
 }
 ], [22680,22721,22760]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'key-fob-battery', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 BMW X7 (2026 Cell HELD)',
@@ -521,7 +521,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared fob-battery entry — no 2026 cell was primary-verified this run. Keyless Access with Push-Button Start is standard on the 2026 Sport (Subaru U.S. Media Center (media.subaru.com) 2026 Subaru Impreza press release, read first-hand this run; subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run), so the access-key fob is fitted line-wide. This catalog carries <b>CR2032 (access key)</b> at the <b>2024–2025</b> scope only, pointed at and not stretched — open the fob and match the cell fitted. Grey rows are placeholders only.'
 }
 ], [22917,22940,22958]);
-RPF_REGISTER("g|1876", [
+RPF_REGISTER("g|1875", [
 {
 partId: 'oil-filter', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Toyota Crown (Number HELD For 2026, Order By VIN — One Spin-On Serves Both Powertrains In The Live Layer)',
@@ -553,7 +553,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23587,23617,24273]);
-RPF_REGISTER("g|2000", [
+RPF_REGISTER("g|1999", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -575,7 +575,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29710,30158]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -976,8 +976,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued naturally aspirated Venue has no intercooler - there is no intercooler coolant. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31311,31455,34143,34530,34611,35264,35859,36189,38406,38717,39025,39327,39637,39944,40242,40551,40855,41154,43216,43496,44384,44994,45266,45602,45928,46251,46567,46886,47199,47507,47811,48113,48410,48707,48998,49289,49592,49814,50123,50427]);
-RPF_REGISTER("g|2115", [
+], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417]);
+RPF_REGISTER("g|2114", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Rear Axle Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
@@ -1028,8 +1028,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the Venue is front-wheel drive only with no separate rear driveline - there is no rear axle fluid. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [35964,49084,49337,49645,50535]);
-RPF_REGISTER("g|2164", [
+], [35954,49074,49327,49635,50525]);
+RPF_REGISTER("g|2163", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Pump Flange Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1050,4 +1050,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no fuel pump flange seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36258,39098]);
+], [36248,39088]);

@@ -29,7 +29,7 @@ title: 'Engine Air Filter — 2015–2023 Ford Mustang',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1918',
 rows: [
 { brand: 'Motorcraft', part: 'FA-1918', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1918+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Mustang+Engine+Air+Filter+FA-1918+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter. The Ford Mustang manuals list Motorcraft <b>FA-1918</b> for every standard engine in every manual checked (2015–2023). Exception: the Bullitt (2019) and Mach 1 (2022–2023) open-element cars take FA-1922 instead — if your 5.0L is a Bullitt or Mach 1, confirm before ordering.'
 },
@@ -39,7 +39,7 @@ title: 'Cabin Air Filter — 2015 Ford Mustang',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP53',
 rows: [
 { brand: 'Motorcraft', part: 'FP53', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP53+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Mustang+Cabin+Air+Filter+FP53+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box. The Ford 2015 Mustang manual lists the cabin filter as Motorcraft <b>FP53</b> (printed without a hyphen in the manual). The 2016 changeover year is not confirmed from a manual yet, so 2016 is held; from 2017 the manuals list FP-78 — see that entry.'
 },
@@ -79,7 +79,7 @@ title: 'Spark Plugs — 2015–2017 Ford Mustang (3.7L V6)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-520',
 rows: [
 { brand: 'Motorcraft', part: 'SP-520', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Mustang+Spark+Plugs+SP-520+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, factory gap 0.049–0.053 in. The Ford Mustang manuals list Motorcraft <b>SP-520</b> for the 3.7L V6 in 2015 and 2017 (the V6 was dropped after 2017).'
 },
@@ -89,7 +89,7 @@ title: 'Spark Plugs — 2015 Ford Mustang (5.0L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-519',
 rows: [
 { brand: 'Motorcraft', part: 'SP-519', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-519+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Mustang+Spark+Plugs+SP-519+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford 2015 Mustang manual lists Motorcraft <b>SP-519</b> for the 5.0L — 2015 only in the manuals checked. From 2017 the manuals list SP-548; the 2016 plug is not confirmed from a manual yet, so 2016 is held.'
 },
@@ -99,7 +99,7 @@ title: 'Spark Plugs — 2017–2019 Ford Mustang (5.0L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-548',
 rows: [
 { brand: 'Motorcraft', part: 'SP-548', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-548+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Ford+Mustang+Spark+Plugs+SP-548+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford Mustang manuals list Motorcraft <b>SP-548</b> for the 5.0L in 2017, 2018 and 2019 (the 2018 Gen 3 Coyote kept the same plug). The Bullitt takes this same SP-548. From 2020 the plug changed — see the SP-551 and SP-589 entries.'
 },
@@ -109,7 +109,7 @@ title: 'Spark Plugs — 2020 Ford Mustang (5.0L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-551',
 rows: [
 { brand: 'Motorcraft', part: 'SP-551', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-551+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Ford+Mustang+Spark+Plugs+SP-551+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford 2020 Mustang manual lists Motorcraft <b>SP-551</b> for the 5.0L — 2020 only in the manuals checked. The 2021 plug is not confirmed from a manual yet (2022 moved to SP-589), so 2021 is held rather than guessed.'
 },
@@ -4410,4 +4410,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [360,361,362,363,364,365,366,367,368,369,370,371,5930,5931,5932,5933,5934,5935,5936,5937,5938,5939,5940,5941,5942,5943,5944,5945,5946,5947,5948,5949,5950,5951,5952,5953,15107,15108,15109,15110,15111,15112,15113,15114,15115,15116,15117,15118,15119,15120,15121,15122,15123,15124,15125,15126,15127,15128,15129,15130,15131,15132,15133,15134,15135,15136,15137,15138,15139,15140,15141,19438,19439,19440,19441,19442,19443,19444,19445,19446,19447,19448,19449,19450,19451,19452,19453,19454,19455,19456,19457,19458,19459,19460,19461,19462,19463,19464,19465,19466,19467,19468,19469,19470,19471,19472,19473,19474,19475,19476,19477,19478,19479,45214,45215,45216,45217,45218,45219,45220,45221,45222,45223,45224,45225,45226,45227,45228,45229,45230,45231,45232,45233,45234,45235,45236,45237,45238,45239,45240,45241,45242,45243,45244,45245,45246,45247,45248,45249,45250,45251,45252,45253,45254,45255,45256,45257,45258,45259,45260,45261,45262,45263,45264,45265,45266,45267,45268,45269,45270,45271,45272,45273,45274,45275,45276,45277,45278,45279,45280,45281,45282,45283,45284,45285,45286,45287,45288,45289,45290,45291,45292,45293,45294,45295,45296,45297,45298,45299,45300,45301,45302,45303,45304,45305,45306,45307,45308,45309,45310,45311,45312,45313,45314,45315,45316,45317,45318,45319,45320,45321,45322,45323,45324,45325,45326,45327,45328,45329,45330,45331,45332,45333,45334,45335,45336,45337,45338,45339,45340,45341,45342,45343,45344,45345,45346,45347,45348,45349,45350,45351,45352,45353,45354,45355,45356,45357,45358,45359,45360,45361,45362,45363,45364,45365,45366,45367,45368,45369,45370,45371,45372,45373,45374,45375,45376,45377,45378,45379,45380,45381,45382,45383,45384,45385,45386,45387,45388,45389,45390,45391,45392,45393,45394,45395,45396,45397,45398,45399,45400,45401,45402,45403,45404,45405,45406,45407,45408,45409,45410,45411,45412,45413,45414,45415,45416,45417,45418,45419,45420,45421,45422,45423,45424,45425,45426,45427,45428,45429,45430,45431,45432,45433,45434,45435,45436,45437,45438,45439,45440,45441,45442,45443,45444,45445,45446,45447,45448,45449,45450,45451,45452,45453,45454,45455,45456,45457,45458,45459,45460,45461,45462,45463,45464,45465,45466,45467,45468,45469,45470,45471,45472,45473,45474,45475,45476,45477,45478,45479,45480,45481,45482,45483,45484,45485,45486,45487,45488,45489,45490,45491,45492,45493,45494,45495,45496,45497,45498,45499,45500,45501,45502,45503,45504,45505,45506,45507,45508,45509,45510,45511,45512,45513,45514,45515,45516,45517,45518,45519,45520,45521,45522,45523,45524,45525,45526,45527,45528,45529,45530,45531,45532,45533,45534,45535,45536,45537,45538,45539]);
+], [360,361,362,363,364,365,366,367,368,369,370,371,5930,5931,5932,5933,5934,5935,5936,5937,5938,5939,5940,5941,5942,5943,5944,5945,5946,5947,5948,5949,5950,5951,5952,5953,15107,15108,15109,15110,15111,15112,15113,15114,15115,15116,15117,15118,15119,15120,15121,15122,15123,15124,15125,15126,15127,15128,15129,15130,15131,15132,15133,15134,15135,15136,15137,15138,15139,15140,15141,19438,19439,19440,19441,19442,19443,19444,19445,19446,19447,19448,19449,19450,19451,19452,19453,19454,19455,19456,19457,19458,19459,19460,19461,19462,19463,19464,19465,19466,19467,19468,19469,19470,19471,19472,19473,19474,19475,19476,19477,19478,19479,45204,45205,45206,45207,45208,45209,45210,45211,45212,45213,45214,45215,45216,45217,45218,45219,45220,45221,45222,45223,45224,45225,45226,45227,45228,45229,45230,45231,45232,45233,45234,45235,45236,45237,45238,45239,45240,45241,45242,45243,45244,45245,45246,45247,45248,45249,45250,45251,45252,45253,45254,45255,45256,45257,45258,45259,45260,45261,45262,45263,45264,45265,45266,45267,45268,45269,45270,45271,45272,45273,45274,45275,45276,45277,45278,45279,45280,45281,45282,45283,45284,45285,45286,45287,45288,45289,45290,45291,45292,45293,45294,45295,45296,45297,45298,45299,45300,45301,45302,45303,45304,45305,45306,45307,45308,45309,45310,45311,45312,45313,45314,45315,45316,45317,45318,45319,45320,45321,45322,45323,45324,45325,45326,45327,45328,45329,45330,45331,45332,45333,45334,45335,45336,45337,45338,45339,45340,45341,45342,45343,45344,45345,45346,45347,45348,45349,45350,45351,45352,45353,45354,45355,45356,45357,45358,45359,45360,45361,45362,45363,45364,45365,45366,45367,45368,45369,45370,45371,45372,45373,45374,45375,45376,45377,45378,45379,45380,45381,45382,45383,45384,45385,45386,45387,45388,45389,45390,45391,45392,45393,45394,45395,45396,45397,45398,45399,45400,45401,45402,45403,45404,45405,45406,45407,45408,45409,45410,45411,45412,45413,45414,45415,45416,45417,45418,45419,45420,45421,45422,45423,45424,45425,45426,45427,45428,45429,45430,45431,45432,45433,45434,45435,45436,45437,45438,45439,45440,45441,45442,45443,45444,45445,45446,45447,45448,45449,45450,45451,45452,45453,45454,45455,45456,45457,45458,45459,45460,45461,45462,45463,45464,45465,45466,45467,45468,45469,45470,45471,45472,45473,45474,45475,45476,45477,45478,45479,45480,45481,45482,45483,45484,45485,45486,45487,45488,45489,45490,45491,45492,45493,45494,45495,45496,45497,45498,45499,45500,45501,45502,45503,45504,45505,45506,45507,45508,45509,45510,45511,45512,45513,45514,45515,45516,45517,45518,45519,45520,45521,45522,45523,45524,45525,45526,45527,45528,45529]);

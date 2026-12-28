@@ -7,9 +7,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Nissan+Murano+Cabin+Air+Filter+27277-3JC1A+Nissan&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Nissan+Murano+Cabin+Air+Filter+CF11776+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (later suffixes -3JC1B/-3JC1C/-3JC2A are the same filter family), verified for the Murano 2015–2024; FRAM <b>CF11776</b> and WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Warning:</b> 27277-JA00A is the previous-generation (2009–2014) Murano filter.'
 },
@@ -21,9 +21,9 @@ rows: [
 { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Nissan+Maxima+Cabin+Air+Filter+27277-3JC1A+Nissan&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Nissan+Maxima+Cabin+Air+Filter+CF11776+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (suffixes -3JC1B/-3JC1C/-3JC2A/-9NM0A are the same filter); the EPAuto CP776 listing names the Maxima 2016–2023 against this exact OEM number, and FRAM <b>CF11776</b> / WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Trap:</b> 27277-4M400 / FRAM CF10140 is the 2004–2008 Maxima filter.'
 },
@@ -1051,7 +1051,7 @@ rows: [
 companion: 'Guide charts pp.40-44 brake lines and hoses inspected repeatedly; p.46: proper installation, <b>chafing, cracks, deterioration and leakage</b>, replace deteriorated/damaged parts, qualified technician. Position lengths, brackets, hard lines HELD by VIN — state corner. Grey rows.'
 }
 ], [11082,12180]);
-RPF_REGISTER("g|1028", [
+RPF_REGISTER("g|1027", [
 {
 partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Silverado 3500HD 4WD (DEXRON-VI, 2.4 qt)',
@@ -1073,7 +1073,7 @@ rows: [
 companion: 'Manual p.403: transfer case (four-wheel drive) <b>DEXRON-VI Automatic Transmission Fluid</b>; p.405 <b>2.3 L / 2.4 qt</b>. P.331: level to bottom of fill-plug hole on level surface, do not overtighten; do not directly power wash output seals. TRAP: gas automatic transmission itself is DEXRON ULV p.402 — do not swap the two bottles. Grey rows.'
 }
 ], [11668,11740]);
-RPF_REGISTER("g|1084", [
+RPF_REGISTER("g|1083", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Ford F-150 (Specification p.292; Type HELD)',
@@ -1105,7 +1105,7 @@ rows: [
 companion: 'Ford 2026 sources read this run verify the brake system (power anti-lock discs front and rear, AdvanceTrac with RSC, side-wind stabilization, rear integrated-caliper parking brake) but print no fluid specification, so DOT grade and Ford WSS number are HELD rather than copied from 2020-2024. <b>Market trap:</b> a right-hand-drive overseas 2026 Transit book circulating online quotes a brake-fluid spec for a different market and powertrain line — it is NOT US verification and is not used here. Only new fluid from a sealed container. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12039,12328,22698]);
-RPF_REGISTER("g|1277", [
+RPF_REGISTER("g|1276", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota RAV4 Gas (Real Cap, Genuine Only)',
@@ -1157,7 +1157,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry, which documents a real cap on this generation (a loose cap sets the warning light) — unlike capless Toyotas, there IS a cap to buy here, but its number is held until a Toyota catalog line pins it. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13570,13603,13810,14079,17861]);
-RPF_REGISTER("g|1427", [
+RPF_REGISTER("g|1426", [
 {
 partId: 'headlight-bulb', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Headlight Bulbs — 2025 Honda Passport (Low Beam LED / High Beam HB3 60 W)',
@@ -1179,7 +1179,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications bulb table, printed p.552, and Replacing Light Bulbs, printed pp.486-488, both read first-hand: <b>headlights (low beam) LED; headlights (high beam) 60 W (HB3)</b> — the low beam is LED on every 2025 trim and is serviced as an assembly through a dealer; the high beam is the replaceable halogen bulb, and the book states the daytime running light bulbs and high beam bulbs are the same. Handle a halogen bulb by its base only. The early-run H11 halogen low beam does NOT apply to a 2025 truck. Grey rows.'
 }
 ], [15162,15195]);
-RPF_REGISTER("g|1442", [
+RPF_REGISTER("g|1441", [
 {
 partId: 'ac-refrigerant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Volvo XC90 (Type and Charge on the Bonnet Label — No Table Figure in the Books)',
@@ -1201,7 +1201,7 @@ rows: [
 companion: '<b>Verified for 2026:</b> the 2026 mild hybrid book, printed p.406, section 15.4.4, takes the label route — <b>the label with climate system fluid information is on the underside of the bonnet and shows the refrigerant type and refrigerant quantity</b>; the book tabulates no gram figure. Disclosure: Volvo\'s US XC60 A/C pages carried in this catalog\'s live 2018-2024 entry specify <b>R1234yf</b> for US cars with the charge weight on that same bonnet decal — expect R1234yf, but the decal on the actual car is the authority for both type and weight. Pressurised, mildly flammable system — trained and certified technicians only (SAE J2845), per the book (printed p.407). Compressor oil DID stay tabulated — see the A/C compressor oil entry. Grey rows are placeholders only.'
 }
 ], [15393,21622]);
-RPF_REGISTER("g|1607", [
+RPF_REGISTER("g|1606", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF — 2026 Ram 2500 6.7L Cummins (ULSD No. 2 ASTM D-975 S15, B20 Pickup Capable, ISO 22241 DEF, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1223,7 +1223,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s own diesel sections</b>: Fuel Requirements — Diesel (p.347) require <b>Ultra Low Sulfur Highway Diesel (15 ppm max)</b>, with <b>No. 2 diesel meeting ASTM D-975 Grade S15</b> for most year-round service; biodiesel rules (pp.347-348, 351): <b>fully compatible to B5; pickup models additionally compatible to B20 meeting ASTM D-7467</b>, fuel used within six months of manufacture. DEF (p.351): <b>Mopar DEF (API Certified) or equivalent API Certified to ISO 22241</b>. Drain water from BOTH fuel filters\' separators when the Water In Fuel light stays on. Grey rows.'
 }
 ], [19527,19569]);
-RPF_REGISTER("g|1618", [
+RPF_REGISTER("g|1617", [
 {
 partId: 'key-fob-battery', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ram 2500 (One CR2032, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1245,7 +1245,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s key fob section states <b>\'The replacement battery model is one CR2032 battery\'</b>, positive (+) side facing upward, avoiding finger contact with the new cell. Same cell as the 2025 layer — re-verified in the 2026 book itself, not assumed. Grey rows.'
 }
 ], [19544,19587]);
-RPF_REGISTER("g|1780", [
+RPF_REGISTER("g|1779", [
 {
 partId: 'rear-shock-absorber', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Chrysler Pacifica 3.6L V6 Gas (Numbers HELD — No Primary Source Verified)',
@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22187,22304,22427]);
-RPF_REGISTER("g|1917", [
+RPF_REGISTER("g|1916", [
 {
 partId: 'transmission-dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Transmission Dipstick — 2010–2015 Toyota Prius (Hybrid eCVT)',
@@ -1319,7 +1319,7 @@ rows: [
 companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [25288,26643,28494,29105]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',
@@ -1341,7 +1341,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the exterior bulbs on this car are covered in their own entries (headlight, turn signal, brake light, license plate, fog) - order from those entries. This general view exists so the bulbs are findable under the tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29991,30206]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1492,4 +1492,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no turbo coolant banjo washer (14 mm). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34190,34604,35850,36180,38397,38709,39016,39629,41145,42634,43489,44375,46558,49805,50418]);
+], [34182,34596,35840,36170,38387,38699,39006,39619,41135,42624,43479,44365,46548,49795,50408]);

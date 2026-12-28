@@ -191,7 +191,7 @@ rows: [
 companion: '2025 manual p.392: <b>replace Air Conditioning Desiccant every seven years</b>; system requires maintenance every seven years, desiccant helps longevity/efficient operation, service can be complex, see dealer. Matters beyond cabin: A/C compressor also cools HV battery coolant (p.330). Location/number/seals HELD — no Hummer EV, Silverado EV or ICE Escalade part borrowed. Grey rows.'
 }
 ], [10944,11010,11054]);
-RPF_REGISTER("g|1386", [
+RPF_REGISTER("g|1385", [
 {
 partId: 'front-suspension-strut', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Struts — 2025 Volkswagen ID.4 (By Side/VIN) — HELD',
@@ -213,7 +213,7 @@ rows: [
 companion: 'The 2024 Venza Owner Manual prints <b>no strut, spring or mount number</b> — all HELD by VIN and side. Steering datum that is verified (p.487): steering free play <b>less than 1.2 in (30 mm)</b> — excess play is a rack/tie-rod diagnosis before struts are condemned. Replace struts in pairs and align the car afterwards. Grey rows.'
 }
 ], [14644,14851]);
-RPF_REGISTER("g|1424", [
+RPF_REGISTER("g|1423", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Honda Passport (3.5L V6, ZF 9-Speed, Honda ATF Type 3.1, 3.5 US qt Change)',
@@ -235,7 +235,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda ATF-TYPE 3.1 or higher, capacity change 3.7 US qt (3.5 L)</b>. The transmission-fluid page: have a dealer check the level and replace if necessary — do not attempt to check or change it yourself, and never mix Type 3.1 with other fluids. Transmission and transfer fluid are Maintenance Minder sub item 3; towing or low-speed mountain driving means a change every 30,000 miles or 2 years. <b>Trap:</b> 3.7 qt is this truck\'s figure — the Passport\'s 3.5 qt and the 2017-2019 Ridgeline\'s DW-1 6-speed fluid do NOT apply here. Grey rows.'
 }
 ], [15150,15182]);
-RPF_REGISTER("g|1552", [
+RPF_REGISTER("g|1551", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 5.3L V8 (DEXRON ULV — 10-Speed Automatic, Verified for 2026; Severe Service 45,000 mi)',
@@ -287,7 +287,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table names <b>DEXRON ULV Automatic Transmission Fluid</b> for this truck\'s 10-speed automatic — the only ATF the book names for it. <b>Traps:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI or DEXRON-HP, and the manual prints <b>no transmission capacity</b>, so none is claimed — fill is by the transmission\'s own level procedure. Grey rows are placeholders only.'
 }
 ], [17499,17500,19106,19282,21254]);
-RPF_REGISTER("g|1588", [
+RPF_REGISTER("g|1587", [
 {
 partId: 'fuel-filler-cap', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 GMC Yukon (NONE — Capless Refueling System, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -319,7 +319,7 @@ rows: [
 companion: 'There is <b>no fuel cap to buy</b> on this truck, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual describes a <b>capless refueling system</b> with a funnel adapter for portable containers. A loose-cap warning or a missing cap is not a diagnosis this truck can have — an evaporative fault here is a filler-neck/valve diagnosis. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19117,19290,21266]);
-RPF_REGISTER("g|1611", [
+RPF_REGISTER("g|1610", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ram 2500 6.4L HEMI (Mopar OAT 10-Year MS.90032 — 18.5 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -341,7 +341,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT</b> (p.348) conforming to <b>MS.90032</b>, and prints <b>Cooling System — 6.4L Engine: 18.5 qt (17.5 L)</b> (p.354). Flush and replace at <b>10 years or 150,000 miles</b> (gas Maintenance Plan, p.289). Never mix HOAT, \'global\' or propylene-glycol coolant into OAT. Bottle numbers (concentrate vs 50/50) are this catalog\'s older HD lines and are not headlined at 2026 scope. Grey rows.'
 }
 ], [19531,19573]);
-RPF_REGISTER("g|1871", [
+RPF_REGISTER("g|1870", [
 {
 partId: 'spark-plugs', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Mazda MX-5 Miata 2.0L (Number HELD For 2026 — Set Of 4, Order By VIN)',
@@ -453,7 +453,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 2.5T plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job). There is no earlier-year 2.5T plug in this catalog to carry — the live layer held the 2.5T plugs in its Batch 213 research as well. <b>Warnings:</b> the live 2.0T plug (Hyundai 18857-09085 / NGK SILZKR8H9G, 2021-2023) belongs to the discontinued 2.0L engine and is NOT asserted for this car, and the 3.3T plug (own entry) is a different plug in a different quantity. Order by VIN and match the number on a plug removed from the car. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
 ], [23424,23454,23464,23534,23584,23614,23624,24276,24306,24316,24334]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'thermostat-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Thermostat O-Ring / Seal - 2016-2021 Honda Civic (HELD)',
@@ -475,7 +475,7 @@ rows: [
 companion: '<b>Held honestly:</b> the thermostat seal form differs by engine on this range and matches the thermostat housing of the engine fitted; it is a single-use seal - replace it whenever the thermostat housing is opened, and never reuse a flattened seal. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29883,31860]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'tailgate', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Tailgate — 1995–2004 Toyota Tacoma (HELD)',
@@ -497,4 +497,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tailgates split by bed form (fleetside vs stepside and dually marking forms differ); a tailgate is matched by bed form and judged with its cables, hinges and handle together. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33759,34765]);
+], [33751,34757]);

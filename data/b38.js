@@ -717,7 +717,7 @@ sizeNote: '<b>Thread:</b> M16 x 1.5 — the TR580 CVT drain plug is the same plu
 companion: 'The CVT drain plug — unusually, it is the same M16x1.5 plug as the engine on this car, so the magnetic upgrade path is the same hardware. Confirm thread length on the old plug before fitting any candidate; a plug that is too long can foul inside the case.'
 }
 ], [9281,26780,26783]);
-RPF_REGISTER("g|1058", [
+RPF_REGISTER("g|1057", [
 // Batch 713: Toyota Tundra 2025 gas — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
@@ -741,7 +741,7 @@ rows: [
 companion: 'Lexus GX 550 Owner Manual, Specifications, viewer p.563 (printed p.560), read first-hand: <b>model 3.5 L V6 (V35A-FTS)</b> — the book name for the engine Lexus markets as 3.4L — <b>6-cylinder V type, 4-cycle, gasoline, with turbocharger; bore and stroke 3.37 x 3.94 in. (85.5 x 100.0 mm); displacement 210.2 cu.in. (3445 cm3); valve clearance automatic adjustment; drive belt tension automatic adjustment</b>. Horsepower and torque are not printed in this table — HELD, not borrowed from press material. Grey rows.'
 }
 ], [11871,15071]);
-RPF_REGISTER("g|1239", [
+RPF_REGISTER("g|1238", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Ford Explorer (Pair, EPB)',
@@ -913,7 +913,7 @@ rows: [
 companion: '<b>Held honestly:</b> No rear rotor dimension or number was verified for the 2026 Trax in a primary source this run. The rear calipers work with the electric parking brake — use the service procedure, never force a piston. Measure and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
 ], [13340,13475,13511,13636,13684,13719,13818,13887,13922,13956,13989,14058,14670,14942,18184,18732,20604]);
-RPF_REGISTER("g|1255", [
+RPF_REGISTER("g|1254", [
 {
 partId: 'key-fob', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Smart Key Fob — 2025 Kia Telluride (Digital Key Separate)',
@@ -965,7 +965,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13458,14473,14708,15021,23074]);
-RPF_REGISTER("g|1844", [
+RPF_REGISTER("g|1843", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 Mercedes-Benz E-Class (LED Unit, Each Side By VIN — Number HELD)',
@@ -987,7 +987,7 @@ rows: [
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23003,23166]);
-RPF_REGISTER("g|1902", [
+RPF_REGISTER("g|1901", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Oil Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, Order By VIN — See Companion)',
@@ -1009,7 +1009,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24563,24583]);
-RPF_REGISTER("g|1919", [
+RPF_REGISTER("g|1918", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Differential Drain Plug — 2010–2015 Toyota Prius (Hybrid)',
@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25290,29107]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1492,8 +1492,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Venue has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604,41903,42202,42775,43348,43617,45111,45429,45765,46088,46407,46723,47039,47348,47655,47954,48254,48551,48843,49126,49282,49584,49964,50267,50575]);
-RPF_REGISTER("g|2052", [
+], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565]);
+RPF_REGISTER("g|2051", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',
@@ -1514,4 +1514,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> Honda catalogues the rigid brake lines as individual tubes by position, each with its own number - there is no single factory line-kit number for the range; a corroded line is matched by position and routing on the car fitted before any number is printed. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31944,32672]);
+], [31944,32666]);

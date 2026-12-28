@@ -59,11 +59,11 @@ title: 'Engine Air Filter — 2017–2024 Nissan Armada (5.6L V8)',
 oemBrand: 'Nissan (OEM)', oemPart: '16546-1LA0A',
 rows: [
 { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-1LA0A+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Nissan+Armada+Engine+Air+Filter+16546-1LA0A+Nissan&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10298', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/154728848675?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11002', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11002+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Nissan+Armada+Engine+Air+Filter+CA11002+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Champion', part: 'AF5193', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: maker JS Filters assigns its Armada (USA) Y62 application to this OE family (the later suffix 16546-1LK0E appears in the same OE lists), and the Service-Pro/Champion application table names the Armada 5.6L for WIX <b>WA10298</b> / FRAM <b>CA11002</b>. <b>Big warning:</b> the Titan\'s 16546-EZ31A / FRAM CA12168 does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 Armada.'
@@ -386,8 +386,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Sonata DN8 2020-2025 research, batches 2364-2368). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L NA / 1.6L Turbo / 2.5L Turbo N Line / 2.0L Hybrid), transmission (8-speed automatic vs 8-speed wet DCT vs 6-speed Hybrid automatic), drive (FWD vs AWD from 2024 on the 2.5L NA), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter and turbo types are REAL on this generation, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11116,42492,43064,43925,44229,44537,44839]);
-RPF_REGISTER("g|1067", [
+], [11116,42482,43054,43915,44219,44527,44829]);
+RPF_REGISTER("g|1066", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Ram 2500 6.4L HEMI (87 Octane, E15 Max, No E-85)',
@@ -429,7 +429,7 @@ rows: [
 companion: 'Manual pp.378-380 and p.384: <b>87 octane, 0-15% ethanol, do not use E-85</b>, no methanol/MMT, TOP TIER recommended, no CNG/LP conversions. No premium requirement printed. Grey rows.'
 }
 ], [11935,12117,12294,12475]);
-RPF_REGISTER("g|1409", [
+RPF_REGISTER("g|1408", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Lexus ES — HELD (2025 Fitment Not Verified This Run)',
@@ -471,7 +471,7 @@ rows: [
 companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
 }
 ], [14890,14948,14989,15033]);
-RPF_REGISTER("g|1422", [
+RPF_REGISTER("g|1421", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Honda Passport (3.5L V6, Honda 30520-5G0-A01, Superseded by 30520-5G0-S01)',
@@ -493,7 +493,7 @@ rows: [
 companion: 'Coil-on-plug, one coil per cylinder, sold singly. Honda <b>30520-5G0-A01, superseded by 30520-5G0-S01</b> — the number already verified for the 2017-2025 Ridgeline in this catalog\'s depth build; the 2025 Owner\'s Manual prints no coil number (disclosed), so this 2025-scope entry carries the catalog\'s existing Ridgeline verification forward at the new year scope and adds nothing new. Swap-test a suspect coil to another cylinder and see whether the misfire follows it before buying. Grey rows.'
 }
 ], [15148,15201]);
-RPF_REGISTER("g|1450", [
+RPF_REGISTER("g|1449", [
 {
 partId: 'ac-refrigerant', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Porsche Macan (R1234yf Class — Charge Amount HELD, Read the Underhood Label)',
@@ -515,7 +515,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15467,15539]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2077", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -676,4 +676,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no turbo oil feed o-ring. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33449,34188,34602,35848,36178,38395,38707,39014,39627,41143,42632,43487,44373,46556,49803,50416]);
+], [33441,34180,34594,35838,36168,38385,38697,39004,39617,41133,42622,43477,44363,46546,49793,50406]);

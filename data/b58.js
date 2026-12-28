@@ -17,7 +17,7 @@ title: 'Cabin Air Filter — 2022–2024 Subaru WRX',
 oemBrand: 'Subaru (OEM)', oemPart: '72880FL000',
 rows: [
 { brand: 'Subaru (OEM)', part: '72880FL000', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+72880FL000+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Subaru+WRX+Cabin+Air+Filter+72880FL000+Subaru&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Baldwin', part: 'PA10432', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406486987046?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP2242', price: '—', where: 'eBay', nolisting: true }
@@ -42,7 +42,7 @@ title: 'Engine Air Filter — 2019–2021 Volkswagen Jetta (1.4T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620-B+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Volkswagen+Jetta+Engine+Air+Filter+5QM-129-620-B+Volkswagen&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>5QM 129 620 B</b>, the Jetta 1.4T element in Volkswagen\'s own charts. <b>Traps:</b> the 5Q0-129-620-B/C/D and 5QM-129-620-A family (the Tiguan rows) does NOT cross to this B element, and the Taos chart\'s 5QM-129-629-B is a different part. OEM row only — no maker-catalog equivalent was verified for this exact number.'
 },
@@ -52,7 +52,7 @@ title: 'Engine Air Filter — 2019–2021 Volkswagen Golf (1.4T)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620-B',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5QM-129-620-B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620-B+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Volkswagen+Golf+Engine+Air+Filter+5QM-129-620-B+Volkswagen&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — VW <b>5QM-129-620-B</b> from the Golf charts\' own 1.4L sections (2020 + 2021). OEM row only: the FRAM/WIX/Bosch numbers circulating for this element rest on retailer pairings and a conflicting cross, so no aftermarket row is published until a maker catalog confirms one.'
 }
@@ -509,7 +509,7 @@ rows: [
 companion: 'Manual p.217 warning: cooling fan <b>may start at any time, including during charging</b>; when working near it disconnect fan motor lead and place start button OFF; temperature-controlled. Fuse <b>F07 100 Amp RAD FAN</b> (p.223). Keep radiator/condenser front clean, gently spray condenser vertically if dirty (pp.217/219). Active grille shutter shares F69 10 A among loads (p.227). Fan diameter, motor/module, shroud and part numbers HELD; 100 A fuse is circuit protection, not a motor rating to shop by. Grey rows.'
 }
 ], [10903,11243]);
-RPF_REGISTER("g|1146", [
+RPF_REGISTER("g|1145", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Blazer 3.6L V6 (LGX, VIN S, Automatic)',
@@ -541,7 +541,7 @@ rows: [
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>3.6L V6 (LGX), VIN code S, Automatic</b>, plug gap 0.80-0.90 mm. P.364: eighth VIN character is the engine code. Belt routing p.367. Towing p.276 is equipment-split: <b>without Trailer Package 1,000 lb, GCWR 6,001 lb, tongue 100 lb; with Trailer Package 4,000 lb (1,814 kg), GCWR 9,094 lb, tongue 400 lb</b> — verify the package by VIN/RPO, never by engine alone. Output, trims and gear count HELD; earlier-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12377,12649,12871]);
-RPF_REGISTER("g|1227", [
+RPF_REGISTER("g|1226", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Hyundai Sonata 2.5L (Set Of 4, Number Held)',
@@ -573,7 +573,7 @@ rows: [
 companion: 'Plan pp.323-326: <b>replace spark plugs — 2.0L, mileage-based only, yearly intervals do not apply</b> (footnote). Set of 4. No plug number, gap, heat range or torque in this book — HELD; never borrow the live 3.6L plug or a Wrangler 4xe plug, interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13228,13366,13369]);
-RPF_REGISTER("g|1294", [
+RPF_REGISTER("g|1293", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Rear Lamp Assemblies — 2025 Ford Bronco (By Side/Equipment)',
@@ -605,7 +605,7 @@ rows: [
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
 ], [13692,13779,13828]);
-RPF_REGISTER("g|1680", [
+RPF_REGISTER("g|1679", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -627,7 +627,7 @@ rows: [
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
 ], [19889,20029]);
-RPF_REGISTER("g|1709", [
+RPF_REGISTER("g|1708", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20559,20582,20644]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'timing-belt-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Belt Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -750,8 +750,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,38668,39588,41410,42007,42305,42595,42883,43719]);
-RPF_REGISTER("g|2001", [
+], [25961,38658,39578,41400,41997,42295,42585,42873,43709]);
+RPF_REGISTER("g|2000", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29715,30163]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'clutch-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1134,8 +1134,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> no manual-transmission Bronco Sport was sold in the US for this generation (8-speed automatic only) - there is no clutch fluid. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172,42464,42749,43037,43322,43593,43893,44199,44809,45729,46374,47009,47318,47625,47924,48226,48815,49932,50237]);
-RPF_REGISTER("g|2064", [
+], [31145,36290,36576,36851,38209,38522,38832,39134,39439,39752,40050,40352,40662,40960,41262,41564,41863,42162,42454,42739,43027,43312,43583,43883,44189,44799,45719,46364,46999,47308,47615,47914,48216,48805,49922,50227]);
+RPF_REGISTER("g|2063", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',
@@ -1216,4 +1216,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this GMT800 truck predates active grille shutters - the grille is a fixed opening with no shutter actuator or shutter assembly to buy. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32483,32873,32975,33076,33291,34017,34307,34617]);
+], [32479,32867,32967,33068,33283,34009,34299,34609]);

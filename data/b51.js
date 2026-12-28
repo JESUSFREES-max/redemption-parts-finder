@@ -5,11 +5,11 @@ title: 'Engine Air Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
 rows: [
 { brand: 'FRAM', part: 'CA12167', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12167+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Mazda+CX-9+Engine+Air+Filter+CA12167+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-13-3A0+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Mazda+CX-9+Engine+Air+Filter+PY8W-13-3A0+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9790', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9790+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Mazda+CX-9+Engine+Air+Filter+WA9790+WIX&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'FRAM\'s application list verifies <b>CA12167</b> for the CX-9 2016–2023 2.5L; WIX WA9790 and the genuine <b>PY8W-13-3A0</b> come from maker cross lists against the same OEM number.'
 },
@@ -54,7 +54,7 @@ title: 'Spark Plugs — 2021 Nissan Rogue (2.5L, T33)',
 oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
 rows: [
 { brand: 'DENSO', part: 'DXE22H11C', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2021+Nissan+Rogue+Spark+Plugs+DXE22H11C+DENSO&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. The 2021 car\'s 2.5L (PR25DD) takes the <b>DENSO DXE22H11C</b> (DENSO stock 3529), gap 0.043 in — that type and gap are printed in Nissan\'s own owner\'s-manual spec table. Nissan\'s 22401-series number for this plug is not printed yet: dealer-catalog candidates conflict, so it waits for a Nissan catalog session rather than a guess. <b>Warning:</b> the older Rogue\'s FXE20HE11C and NGK DILKAR6A-11 are widely listed for the 2021 — both are wrong for this engine.'
 },
@@ -358,7 +358,7 @@ rows: [
 companion: 'Every US 2025 Q8-family car — V6 and both V8s — runs the <b>ZF 8-speed Tiptronic torque-converter automatic</b> (8HP family); there is no S tronic in this family. Disclosure: the fluid number is carried from this catalog\'s verification for that same ZF 8HP gearbox in the live SQ5 entry — <b>G 060 162, ZF Lifeguard 8</b> — and is stated here as the gearbox-family fluid, to be confirmed by VIN before a service is sold. <b>Disclosure kept from the live entry:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. Never substitute dual-clutch (S tronic) fluid or generic ATF. Grey rows.'
 }
 ], [5419,15602,15753]);
-RPF_REGISTER("g|1310", [
+RPF_REGISTER("g|1309", [
 {
 partId: 'brake-booster', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Brake Booster / EBB — 2025 Honda Pilot (Design Needs Confirmation)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
 }
 ], [13769,13992]);
-RPF_REGISTER("g|1356", [
+RPF_REGISTER("g|1355", [
 {
 partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Fog Lamp Assembly — 2025 GMC Yukon (LED, If Equipped)',
@@ -402,7 +402,7 @@ rows: [
 companion: 'Manual p.414: <b>front fog lights (if equipped)</b> are on the list of lights to be replaced by a Toyota dealer — there is no owner fog bulb in the p.479 table and no wattage printed. Do not sell a fog bulb for this year. Lamp, bezel and switch splits by trim HELD by VIN. Grey rows.'
 }
 ], [14323,14399]);
-RPF_REGISTER("g|1513", [
+RPF_REGISTER("g|1512", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
 title: 'Headlamps — 2025 Toyota GR86 (LED Assemblies, No Bulb Swap — Verified Bulb Table in the 2025 Book)',
@@ -444,7 +444,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
 }
 ], [16369,16409,16485,16759]);
-RPF_REGISTER("g|1553", [
+RPF_REGISTER("g|1552", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
 }
 ], [17520,22425,22505,22545,22585]);
-RPF_REGISTER("g|1568", [
+RPF_REGISTER("g|1567", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
 ], [17823,17979]);
-RPF_REGISTER("g|1819", [
+RPF_REGISTER("g|1818", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',
@@ -560,7 +560,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
 ], [22759,22795,22835,22836]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Oil Pan Sealant (Spec) - 2016-2021 Honda Civic (HELD)',
@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29856,30056]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1178,8 +1178,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the Venue is an SUV, not a truck - there is no tailgate (truck). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832,40130,40434,40742,41041,41342,41646,41944,42532,42815,43104,43388,43651,43966,44271,44578,44880,45474,45810,46133,46449,46768,47081,47389,47696,47996,48295,48592,48885,49385,49698,50006,50309,50614]);
-RPF_REGISTER("g|2145", [
+], [32397,32499,32599,32701,32803,32905,33108,33217,33325,34864,34968,35047,35192,35306,35414,35522,36049,36642,36912,37971,38283,38595,38902,39204,39515,39822,40120,40424,40732,41031,41332,41636,41934,42522,42805,43094,43378,43641,43956,44261,44568,44870,45464,45800,46123,46439,46758,47071,47379,47686,47986,48285,48582,48875,49375,49688,49996,50299,50604]);
+RPF_REGISTER("g|2144", [
 {
 partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Main Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1200,4 +1200,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no rear main seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36170,39005]);
+], [36160,38995]);

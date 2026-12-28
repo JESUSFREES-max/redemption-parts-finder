@@ -469,7 +469,7 @@ rows: [
 companion: '2025 manual pp.330-332: <b>electric vehicle cooling system pressure caps are tamper-resistant and must be fully installed on coolant surge tanks at all times; coolant should only be serviced by a qualified technician</b>. Caps not secured = coolant loss/electrical damage. HV tank+cap and rear HVAC tank under covers (p.330). Not an ICE radiator-cap routine; pressure rating/count/numbers HELD. Grey rows.'
 }
 ], [10901,11038,11068]);
-RPF_REGISTER("g|1243", [
+RPF_REGISTER("g|1242", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Ford Explorer (Routings By Engine, p.366)',
@@ -491,7 +491,7 @@ rows: [
 companion: 'Companion to the drive belt entry: 2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-6 inspects the drive belts, and the book prints no tensioner number, travel check or replacement interval — HELD by VIN. Replace on measured wear or noise diagnosis, not on a guessed schedule. Grey rows.'
 }
 ], [13359,14599]);
-RPF_REGISTER("g|1395", [
+RPF_REGISTER("g|1394", [
 {
 partId: 'tire', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Tires — 2025 Mercedes-Benz GLC (Sizes And Pressures On The Vehicle Labels Only) — HELD',
@@ -533,7 +533,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 tire sizes or pressures, so neither is printed — the same hold as the 2025 layer, which recorded pressures as label-only (Tire and Loading Information placard on the B-pillar and the tire pressure table inside the fuel filler flap; carried X254 context). Equipment context read this run (Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run)): GLC 300 models come standard with 19-inch AMG wheels, with options up to 20 inches — wheel diameter alone does not pin a tire size. Read the size and pressures on the actual car\'s labels. Carried equipment trap: MOExtended run-flat cars carry no TIREFIT kit from the factory. Grey rows are placeholders only.'
 }
 ], [14710,15872,22989,23077]);
-RPF_REGISTER("g|1449", [
+RPF_REGISTER("g|1448", [
 {
 partId: 'drive-belt', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Porsche Macan (Ribbed Accessory Belt, All Gas Engines — Belt Number HELD, Order by VIN)',
@@ -585,7 +585,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 2025 Owner\'s Manual read this run prints no drive-belt number, routing or length for any engine in this batch, and no maker primary source read this run names a belt for the 2025 G70 — the B58, PHEV and S68 cars do not automatically share one belt, so no number is published rather than borrowed from another BMW model. Order by VIN and engine, lay any candidate against the old belt for rib count and length, and inspect the automatic tensioner and idlers with the belt off. Grey rows are placeholders only.'
 }
 ], [15466,15510,15542,15731,16609]);
-RPF_REGISTER("g|1505", [
+RPF_REGISTER("g|1504", [
 {
 partId: 'ac-refrigerant', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Jaguar F-Pace (Type and Charge on the Under-Hood Label — Read the Car)',
@@ -637,7 +637,7 @@ rows: [
 companion: '<b>HELD honestly:</b> this catalog held the refrigerant type and charge at the 2025 scope — <b>NEEDS CONFIRMATION from the underhood label</b> — and no 2026 BMW source read this run prints either, so neither is asserted here and no refrigerant type is headlined on inference from other BMW cars. Charge by weight from the label on the actual car, never by pressure alone. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
 ], [16044,16162,22658,22833,22920]);
-RPF_REGISTER("g|1534", [
+RPF_REGISTER("g|1533", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Hyundai Santa Fe — HELD',
@@ -679,7 +679,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru catalog line pinning a front pad number to this generation was verified for the 2025 car in this catalog, and none was verified for 2026, so none is printed — a pad number circulating in secondary roundups for this generation traces to other Subaru applications and is fenced out. Verified context for 2026 (Subaru USA): 4-wheel ventilated disc brakes, <b>12.4 in front / 11.8 in rear rotors</b> on the standard car and <b>12.6 in front</b> on the heavier-duty trims — pad shapes follow the caliper fitted, so compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car and confirm by VIN. The system runs DOT 3 / DOT 4 fluid — see the brake-fluid entry. Grey rows are placeholders only.'
 }
 ], [17139,17180,17265,17415]);
-RPF_REGISTER("g|1566", [
+RPF_REGISTER("g|1565", [
 {
 partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Honda Accord (Pair, EPB — Numbers HELD)',
@@ -721,7 +721,7 @@ rows: [
 companion: '<b>Held honestly:</b> same basis as the front entry, with the electric parking brake at the rear — sizes, minimum thickness and numbers held by VIN. Rotors are a <b>pair</b>. Grey rows are placeholders only.'
 }
 ], [17816,17986,18030,18116]);
-RPF_REGISTER("g|1737", [
+RPF_REGISTER("g|1736", [
 {
 partId: 'iccu', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ICCU — Integrated Charging Control Unit — 2026 Kia EV9 — HELD (No Number Verified for 2026)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an ICCU part number for the 2026 Ioniq 5. Charging context verified this run is the port/charge-time side only (native NACS, CCS adapter times — Hyundai USA and the catalog\'s 2026 battery-charger entry). The ICCU is a high-voltage charging unit: diagnose charging faults with Hyundai service data, never swap in an EV6/Ioniq 6/GV60 unit on E-GMP similarity, and never guess a number from recall-era coverage of earlier cars. Grey rows are placeholders only.'
 }
 ], [21049,22084]);
-RPF_REGISTER("g|1874", [
+RPF_REGISTER("g|1873", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Hyundai Venue 1.6L — HELD (No Plug Type Verified For 2026; Job Quantity Is A Set Of 4)',
@@ -765,7 +765,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23494,23514]);
-RPF_REGISTER("g|1943", [
+RPF_REGISTER("g|1942", [
 {
 partId: 'rear-cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Cabin Air Filter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (NOT EQUIPPED)',
@@ -866,8 +866,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) has a single cabin air filter - there is no separate rear cabin filter. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [25983,31189,31375,34162,34399,34702,37613,37913,38527,39443]);
-RPF_REGISTER("g|1983", [
+], [25983,31189,31375,34154,34391,34694,37603,37903,38517,39433]);
+RPF_REGISTER("g|1982", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -998,8 +998,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26887,27041,27263,27472,28400,29752,29967,30178,30399,31565,37336,45387,45723]);
-RPF_REGISTER("g|1990", [
+], [26887,27041,27263,27472,28400,29752,29967,30178,30399,31565,37326,45377,45713]);
+RPF_REGISTER("g|1989", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -1200,8 +1200,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Sonata DN8 2020-2025 research, batches 2364-2368). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L NA / 1.6L Turbo / 2.5L Turbo N Line / 2.0L Hybrid), transmission (8-speed automatic vs 8-speed wet DCT vs 6-speed Hybrid automatic), drive (FWD vs AWD from 2024 on the 2.5L NA), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter and turbo types are REAL on this generation, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28509,28911,30518,30898,36188,36476,36763,37505,37806,38093,39024,41458,41755,42053,42350,42641,42930,43768,44077,44690]);
-RPF_REGISTER("g|2136", [
+], [28509,28911,30518,30898,36178,36466,36753,37495,37796,38083,39014,41448,41745,42043,42340,42631,42920,43758,44067,44680]);
+RPF_REGISTER("g|2135", [
 {
 partId: 'intake-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Intake Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1222,4 +1222,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no intake manifold gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36156,38991]);
+], [36146,38981]);

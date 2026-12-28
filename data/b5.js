@@ -5,7 +5,7 @@ title: 'Oil Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
 oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-14-302',
 rows: [
 { brand: 'Mazda (OEM)', part: 'PY8W-14-302', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-14-302+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Mazda+CX-9+Oil+Filter+PY8W-14-302+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Turbo-specific filter. Mazda bulletin RF-16-03: the 2.5T requires the unique <b>PY8W-14-302</b> (two white bands), which is <b>NOT interchangeable</b> with the non-turbo SkyActiv filter PE01-14-302A — same thread size, different spec, and the wrong filter risks engine damage. US successor number 1WPY-14-302 is the same filter. No aftermarket cross is listed yet: maker crosses conflate the turbo and non-turbo filters, so only the genuine row is shown.'
 },
@@ -386,7 +386,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in both books</b>: the genuine 2026 owner\'s manual\'s Recommended Fluids table (p.374) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case and its Capacities table (p.377) prints <b>Transfer Case Fluid 2.3 L / 2.4 qt</b>; the 2026 Duramax supplement\'s Capacities table (p.64) prints the same 2.4 qt for diesel trucks. <b>Trap:</b> the transmission takes DEXRON ULV; the transfer case takes DEXRON-VI — do not swap them. 4WD trucks only. Grey rows.'
 }
 ], [11469,19657,19840]);
-RPF_REGISTER("g|1065", [
+RPF_REGISTER("g|1064", [
 {
 partId: 'lug-nuts', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Wheel Nuts — 2025 Lincoln Navigator (Torque HELD From Primary; Manual p.489)',
@@ -418,7 +418,7 @@ rows: [
 companion: 'Held entry: the 2026 manual carries a <b>Wheel Nuts</b> section, but it was <b>not directly read this run</b>. Secondary pages quote M14 x 1.5 at 150 lb-ft for this generation, but that stays <b>NEEDS CONFIRMATION</b> in the Ford book before it is published here as a torque spec — safety figures do not ride on blogs, exactly as this catalog treated the 2025 entry. Grey rows are placeholders only.'
 }
 ], [11922,12048,21525]);
-RPF_REGISTER("g|1129", [
+RPF_REGISTER("g|1128", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Trailblazer (1.2L Turbo, Set of 3, Gap 0.6-0.7 mm)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Gap and interval <b>verified for 2026</b>: 2026 manual p.297 prints gap <b>0.65-0.75 mm (0.025-0.030 in), preset — do not re-gap</b> (a DIFFERENT gap window from the 1.2L — do not merge the two engines\' plug jobs), and p.289 sets replacement at <b>60,000 mi</b>. Job quantity <b>set of 3</b>. <b>Held:</b> the plug number — none is printed in the 2026 book and none is carried from 2020-2024. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [12266,12267,12412,12413,20536,20537,20620,20621]);
-RPF_REGISTER("g|1245", [
+RPF_REGISTER("g|1244", [
 {
 partId: 'transmission-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Jeep Grand Cherokee (Contamination/Teardown Only Per Book)',
@@ -522,7 +522,7 @@ rows: [
 companion: 'Book names ZF 8 and 9 Speed ATF p.266 but <b>no transmission filter, pan, gasket or ATF interval</b> in pp.216-218. Serviceability and pan integration <b>NEEDS CONFIRMATION</b> from FCA service info before selling a kit. Seals and one-time hardware audited with any job. Grey rows.'
 }
 ], [13379,13874]);
-RPF_REGISTER("g|1302", [
+RPF_REGISTER("g|1301", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Hyundai Tucson 2.5L Gas',
@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> no catalyst part number for the 2025 Yukon was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual (GMNA-17942154) prints no catalyst data — so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Yukon\'s gasoline configurations as the 5.3L (Regular Gasoline) and 6.2L (Premium Gasoline) V8s with the 10-speed automatic — the exhaust/emissions hardware in this entry serves those two engines only; the EPA-listed 3.0L diesel Yukon is fenced out (its aftertreatment belongs to a diesel entry built from the Duramax supplement, not this book). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same catalyst on this same basis and records the caution carried here — converters are emissions-label parts, confirmed by VIN and the underhood emissions label (federal vs California), never by engine size alone. Grey rows are placeholders only.'
 }
 ], [13713,13749,13813,13882,13916,13950,13983,14008,14049,14158,14189,20597,20755,20845,20887,20926,25578,25641]);
-RPF_REGISTER("g|1524", [
+RPF_REGISTER("g|1523", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento Hybrid & Plug-In Hybrid (6-Speed Automatic — ATF SP4M-1, 6.0 L, Verified in the (P)HEV Manual)',
@@ -726,7 +726,7 @@ rows: [
 companion: '<b>Verified in the genuine US 2026 Sportage Hybrid owner’s manual: the hybrid 6-speed automatic takes 6.34 US qt (6.0 L) total of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — a conventional stepped automatic with the traction motor integrated, NOT a CVT or dual-clutch; never substitute CVT or DCT fluid. The book warns a non-specified fluid can cause shift deterioration and transmission failure. The printed figure is a total fill, not a drain amount. Grey rows.'
 }
 ], [16955,17039]);
-RPF_REGISTER("g|1749", [
+RPF_REGISTER("g|1748", [
 {
 partId: 'engine-air-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Lexus ES 350h — Number HELD',
@@ -758,7 +758,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no engine air filter number or change interval</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. Do not borrow the air filter number from the UX 200 gas car, the Corolla M20A applications, or the NX/RX hybrid entries in this catalog: none was verified for the MXGH15 hybrid installation. Grey rows.'
 }
 ], [21743,23093,23753]);
-RPF_REGISTER("g|1784", [
+RPF_REGISTER("g|1783", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Toyota bZ4X (Verified on Toyota sources)',
@@ -780,7 +780,7 @@ rows: [
 companion: '<b>HELD honestly:</b> companion to the mobility-kit entry — the factory fitment is <b>self-sealing tires (285/45R21 / 295/40R22 / 305/35R23)</b> per US specs read this run, and no GM source read this run prints a repair-kit number. Plug/patch repair on a self-sealing/noise-foam tire follows the tire maker and GM guidance for the actual tire, HELD here. Grey rows.'
 }
 ], [22240,22360]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1830", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22851,22929,22951,23189]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1073,8 +1073,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the Venue is front-wheel drive only with no separate rear driveline - there is no e-lsd fluid. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260,43311,43582,49087,49222,49521,49920,50538]);
-RPF_REGISTER("g|2034", [
+], [31181,31368,34149,34383,34687,35957,37595,37895,38196,38509,38819,39425,39739,40038,40339,40650,40948,41250,43301,43572,49077,49212,49511,49910,50528]);
+RPF_REGISTER("g|2033", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1335,8 +1335,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Venue has no EV reduction gear - there is no reduction gear fluid. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059,40671,40969,41271,47008,47317,47624,47923,48225,48520,48814,49931,50236,50548]);
-RPF_REGISTER("g|2127", [
+], [31187,31378,34150,34394,34697,37605,37905,38208,38521,38831,39438,39751,40049,40661,40959,41261,46998,47307,47614,47913,48215,48510,48804,49921,50226,50538]);
+RPF_REGISTER("g|2126", [
 {
 partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Valve Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1357,4 +1357,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no valve cover gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36145,38980]);
+], [36135,38970]);

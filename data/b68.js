@@ -127,7 +127,7 @@ url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Lexus+ES+Oil+Filter+CH9972+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (production number 04152-31090) for the 2GR-FKS V6 — verified for the ES 350 by name; 0W-20, 5.7 qt with filter per the ES manual. <b>Traps:</b> 90915-YZZN1 is a spin-on for other Toyotas and does NOT fit this cartridge housing, and 90915-YZZF1 belongs to the older cars. The 2025 car is unchanged — confirm by VIN as always.'
 },
@@ -141,7 +141,7 @@ url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
 { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2013+Toyota+Avalon+Oil+Filter+CH9972+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element (same element as 04152-31090 / 04152-31110) for the 2GR-FE V6 — Toyota\'s Fast Moving Parts Catalog lists <b>04152-YZZA1</b> for the full 2013–2018 Avalon run with no split, with WIX 57047 and FRAM CH9972 as the maker crosses. <b>Trap:</b> this is a cartridge in a reusable housing, NOT the spin-on 90915-YZZN1 of newer 4-cylinder Toyotas.'
 },
@@ -157,7 +157,7 @@ url: 'https://www.ebay.com/itm/163335810320?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Lexus+GS+Oil+Filter+CH9972+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Is your GS 350 rear-wheel drive or all-wheel drive?',
@@ -167,7 +167,7 @@ options: [
 { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA5',
 rows: [
 { brand: "Toyota (OEM)", part: "04152-YZZA5", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Lexus+GS+Oil+Filter+04152-YZZA5+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873070795?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -186,7 +186,7 @@ url: "https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20" },
 { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/406487077197?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Lexus+IS+Oil+Filter+CH9972+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Cartridge element. A Lexus dealer oil guide tables <b>04152-YZZA1</b> by name for \'IS 200t, IS 300 RWD\'; WIX 57047 and FRAM CH9972 are the maker crosses for that element. <b>Note:</b> the V6 IS oil filter is NOT published yet — its short/long cartridge split is still being verified by VIN, so do not use this number on a V6 car.'
 },
@@ -448,29 +448,7 @@ rows: [
 companion: '<b>Held honestly, deferral verified:</b> the genuine 2026 Owner\'s Manual\'s Capacities table (p.320) states, for the air conditioning system: <b>for refrigerant type and charge amount, see the refrigerant label under the hood</b> — the book itself refuses to print them, so this entry does too. No refrigerant type or charge is asserted for 2026 from any earlier year or from the GMC Canyon (twin-truck trap). Read YOUR truck\'s underhood label before any A/C service; refrigerant and oil must match the label exactly. The desiccant service is its own entry. Grey rows are placeholders only.'
 }
 ], [6320,17362,19048]);
-RPF_REGISTER("g|1011", [
-{
-partId: 'windshield', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
-title: 'Windshield — 2025 Honda Civic Si (Camera Behind Mirror, Recalibrate After Replacement)',
-oemBrand: 'Honda spec', oemPart: 'Windshield — glass number HELD',
-rows: [
-{ brand: 'Honda spec', part: 'Windshield (by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda spec', part: 'Windshield (by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Manual, Front Wide View Camera: the Honda Sensing camera is <b>behind the rearview mirror</b>. Scratches, nicks or damage in its field of vision can make systems operate abnormally; Honda recommends a <b>genuine Honda replacement windshield</b>, warns even minor repairs in the camera field or an aftermarket windshield may cause abnormal operation, and says <b>have a dealer recalibrate the camera after replacement</b>. No film or objects obstructing the camera. Glass, molding and sensor bracket numbers HELD by VIN and equipment. Grey rows.'
-},
-{
-partId: 'windshield', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
-title: 'Windshield Glass — 2010–2015 Toyota Prius (Number HELD)',
-oemBrand: 'Toyota', oemPart: 'Windshield glass — number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Windshield glass — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Windshield glass — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
-}
-], [11506,25452]);
-RPF_REGISTER("g|1189", [
+RPF_REGISTER("g|1188", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Nissan Murano (In-Cabin Microfilter, 11,250-mi Steps)',
@@ -502,7 +480,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.488: in-cabin microfilter within the instrument panel, dealer service recommended, replace early if airflow drops or windows fog; the schedule replaces it at <b>11,250-mi steps</b>. Number HELD rather than carried from the V6 car\'s 27277-3JC1A; <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12816,20972,21858]);
-RPF_REGISTER("g|1276", [
+RPF_REGISTER("g|1275", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Engine Coolant Reservoir and Pressurized Cap — 2025 Toyota RAV4 Gas',
@@ -534,7 +512,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13566,13599,17857]);
-RPF_REGISTER("g|1595", [
+RPF_REGISTER("g|1594", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (5.3L V8 L84 — 355 hp / 383 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -557,7 +535,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
 ], [19131,21244]);
-RPF_REGISTER("g|1692", [
+RPF_REGISTER("g|1691", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Cooling Fan — 2026 GMC Sierra 3500HD (Clutched Fan Verified in Both 2026 Manuals; Number HELD)',
@@ -579,7 +557,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
 ], [20209,20242]);
-RPF_REGISTER("g|1694", [
+RPF_REGISTER("g|1693", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Universal Joint — 2026 GMC Sierra 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
@@ -601,7 +579,7 @@ rows: [
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
 ], [20225,20244]);
-RPF_REGISTER("g|1788", [
+RPF_REGISTER("g|1787", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 Genesis GV70 (Number HELD)',
@@ -623,7 +601,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22380,22422]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
 title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2016–2020 Kia Sorento AWD',

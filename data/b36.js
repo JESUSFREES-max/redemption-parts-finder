@@ -39,9 +39,9 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10486', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01LWM3AMJ?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '17220-5J6-A10', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Honda+Ridgeline+Engine+Air+Filter+17220-5J6-A10+Honda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12061', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Honda+Ridgeline+Engine+Air+Filter+CA12061+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -55,9 +55,9 @@ rows: [
 { brand: 'ECOGARD', part: 'XA10486', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01LWM3AMJ?tag=redemptionm06-20' },
 { brand: 'Honda (OEM)', part: '17220-5J6-A10', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5J6-A10+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Honda+Passport+Engine+Air+Filter+17220-5J6-A10+Honda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12061', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Honda+Passport+Engine+Air+Filter+CA12061+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -73,7 +73,7 @@ url: 'https://www.amazon.com/dp/B01LWM3AMJ?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: '17220-5J6-A10', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/292897310828?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12061', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12061+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Acura+MDX+Engine+Air+Filter+CA12061+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA10339', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/377170222177?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -311,7 +311,7 @@ rows: [
 companion: 'Manual p.368: electronic key <b>CR2032 lithium</b>, plus terminal up, same or equivalent type only. <b>Card key battery (if equipped) is available only at Lexus dealers</b> — a CR2032 does not fix a card key. Fob numbers HELD. Grey rows.'
 }
 ], [11448,11574,11597,11621,11859]);
-RPF_REGISTER("g|1100", [
+RPF_REGISTER("g|1099", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Chevrolet Silverado 1500 (22,500 mi / 24 Months, Gas Schedule)',
@@ -503,7 +503,7 @@ rows: [
 companion: 'Interval <b>verified for 2026, number held</b>: the 2026 schedule (p.289) sets <b>passenger compartment air filter replacement every 22,500 mi or 24 months</b>, sooner with heavy traffic, poor air quality, high dust, allergens, reduced airflow, fogging or odors. The 2026 book prints no filter number, so the 2020-2024 CF185 verification is <b>NOT carried to 2026</b> — confirm by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [12071,12217,12237,12274,12357,12389,12419,12451,12602,12625,12663,12720,12885,17508,19279,20455,20496,20544,20629]);
-RPF_REGISTER("g|1148", [
+RPF_REGISTER("g|1147", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Chevrolet Blazer (Filter-Life System, Five-Screw Cover, Both Engines Shown)',
@@ -615,7 +615,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed for any 2026 G60 engine, so none is printed — the same hold as the 2025 layer. The G30 elements verified through 2023 belong to the previous generation\'s airboxes and are NOT carried forward, and the B48 and B58 cars do not automatically share one element. (The i5 is a separate electric model — it has no engine air filter and nothing here is asserted for it.) Grey rows are placeholders only.'
 }
 ], [12388,12510,12662,12884,14662,15858,16539,18146,22615,22975,23015]);
-RPF_REGISTER("g|1188", [
+RPF_REGISTER("g|1187", [
 {
 partId: 'fuses-relays', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Chevrolet Malibu (Engine + Instrument Panel Blocks)',
@@ -657,7 +657,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Equinox entry, documented there from the owner\'s manual — an <b>engine compartment fuse block</b> (with the fuse puller) and an <b>instrument panel fuse block</b>; fit only the identical size and rating, never exceed the specified amperage, and read individual ratings and positions from YOUR car\'s block labels, not from a generic chart — labelled carried for 2026, confirm against your car\'s covers. No rating table is printed here, and the book may show fuses for features a given car lacks. Grey rows.'
 }
 ], [12738,12768,12899,17932]);
-RPF_REGISTER("g|1200", [
+RPF_REGISTER("g|1199", [
 {
 partId: 'washer-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Volkswagen Tiguan',
@@ -689,7 +689,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.30: <b>windshield wiper/washer system freeze protection and filling fluid checked</b> at every 20,000-mile Standard service; the 2026 guide again lists heated washer nozzles. Reservoir capacity and any VW fluid number unprinted: <b>HELD</b>. Use proper washer fluid rated for your winter temperatures, never plain water in freezing weather. Grey rows.'
 }
 ], [12953,14291,21912]);
-RPF_REGISTER("g|1787", [
+RPF_REGISTER("g|1786", [
 {
 partId: 'wiper-motor', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Wiper Motor — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -711,7 +711,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a wiper-motor number for the 2026 car. The 2026 owner book\'s fuse list (read this run) shows a dedicated <b>Rear Wiper</b> circuit, confirming front and rear motors are separate service questions, each HELD by VIN and position. A gas-Equinox motor never applies. Grey rows are placeholders only.'
 }
 ], [22317,22436]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1799", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -753,7 +753,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hoses part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> hose length and fittings split by position and corner; confirm by position and VIN and match the hose removed — never substitute a hose by approximate length. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22506,22546,22586,25677]);
-RPF_REGISTER("g|1850", [
+RPF_REGISTER("g|1849", [
 {
 partId: 'tire', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 BMW 530i (2026 Sizes And Pressures HELD — See Companion)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints 2026 U11 tire sizes or pressures, so none is headlined and none is carried — the live F48 layer carries no tire entry to carry from, and no X2/X3 size is borrowed. The governing source for YOUR car is the <b>tire pressure label on the driver\'s door pillar</b>: read the size and pressures there before ordering or inflating, and check whether the fitment is staggered before ordering four identical tires. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [23028,23029,23030,23185]);
-RPF_REGISTER("g|1870", [
+RPF_REGISTER("g|1869", [
 {
 partId: 'engine-air-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mazda MX-5 Miata (Replace Every 37,500 Miles / 3 Years Carried — Mazda Element Number HELD For 2026)',
@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23423,23453,23463,23473,23533,23573,23613,23623,24274,24304,24314,24324]);
-RPF_REGISTER("g|1956", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electric Parking Brake Actuator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (NOT EQUIPPED)',
@@ -988,8 +988,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2010-2024 4Runner uses a cable-operated drum-in-hat parking brake - there is no electric parking brake actuator. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [26150,31325,33527,33846,34326,34643,38441]);
-RPF_REGISTER("g|2018", [
+], [26150,31325,33519,33838,34318,34635,38431]);
+RPF_REGISTER("g|2017", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1300,4 +1300,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Venue has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548,40851,41150,41753,42051,44991,45262,45924,46247,46563,46882,47195,47503,47808,48110,48704,49810,50120,50423]);
+], [31112,31309,31451,33834,34291,34600,38080,38392,38704,39313,39624,39931,40538,40841,41140,41743,42041,44981,45252,45914,46237,46553,46872,47185,47493,47798,48100,48694,49800,50110,50413]);

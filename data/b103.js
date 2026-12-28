@@ -87,7 +87,7 @@ title: 'Oil Filter — 2023–2025 Nissan Z (3.0L VR30DDTT)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1B',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Nissan+Z+Oil+Filter+15208-65F1B+Nissan&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -99,7 +99,7 @@ title: 'Oil Filter — 2019–2024 Nissan Altima (2.0L VC-Turbo)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1B',
 rows: [
 { brand: "Nissan (OEM)", part: "15208-65F1B", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Nissan+Altima+Oil+Filter+15208-65F1B+Nissan&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Nissan Value Advantage", part: "A5208-65F1PNW", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/198815768734?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -137,7 +137,7 @@ url: 'https://www.ebay.com/itm/357751149093?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "WIX", part: "WA11687", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/318916368122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12931", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12931+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Nissan+Pathfinder+Engine+Air+Filter+CA12931+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the air box. Nissan <b>16546-6TA0A</b> — WIX WA11687 and FRAM CA12931 cross families agree on this number for the 2022–2025 Pathfinder (shared with the Infiniti QX60 3.5L). <b>Traps:</b> 16546-6CA0A is a Nissan Cube filter (one letter off) and 16546-3TA0A fits the older Murano-based car — neither fits this Pathfinder.'
 },
@@ -572,7 +572,7 @@ rows: [
 companion: 'Manual pp.406 and 412-413: unleaded only, premium <b>91 octane (RON 96) or higher required</b> for optimum performance; <b>below 91 engine damage may occur and may void warranty</b>. Up to <b>15% ethanol</b> only, no E30/E50/E85, no leaded, methanol and MMT not recommended, Top Tier strongly recommended. Light brief knock accelerating/uphill can be normal, persistent heavy knock is not. This is not an 87-octane regular Corolla. Grey rows.'
 }
 ], [11439,11509]);
-RPF_REGISTER("g|1072", [
+RPF_REGISTER("g|1071", [
 {
 partId: 'key-fob-battery', make: 'Ram', model: '2500', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Ram 2500 (One CR2032)',
@@ -604,7 +604,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Durango in this catalog\'s Batch 717 from the 2025 manual 25_WD_OM_EN_E2, same WD generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book keys section: <b>recommended replacement battery is one CR2032</b> per fob. (A 2026-manual Q&A summary read this run also states CR2032 for the 2026 fob, but the batch keeps the stricter CARRIED label since the 2026 book page itself was not opened.) Fob/emergency-key numbers HELD. Grey rows.'
 }
 ], [11956,13894,22000]);
-RPF_REGISTER("g|1136", [
+RPF_REGISTER("g|1135", [
 {
 partId: 'radiator-cap', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Coolant Surge-Tank Pressure Cap — 2025 Buick Envision (Either of Two Caps — Verify)',
@@ -646,7 +646,7 @@ rows: [
 companion: 'Disclosure: the service context here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual pp.230-234: DEX-COOL system, never turn the cap hot, and the <b>automatic coolant service fill procedure if equipped</b>), the cooling system and capacities are verified unchanged for 2026 in the 2026 book (pp.293/296), and no 2026 page read this run prints a cap number or a change — carried, not re-verified for 2026. Cap rating and number HELD; engine interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12351,12424,20513,20634]);
-RPF_REGISTER("g|1287", [
+RPF_REGISTER("g|1286", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Wiper Blade Rubbers — 2025 Honda Accord 1.5L Turbo (Maintenance Position First)',
@@ -668,7 +668,7 @@ rows: [
 companion: 'Manual pp.528-530: maintenance position before lifting, then the <b>rubber slides out of the holder and end cap</b>; flat side down, holder locks back on, one MIST cycle returns the arms. Do not drop an arm on the windshield. Lengths/numbers not printed and HELD; gas-car sameness <b>NEEDS CONFIRMATION</b>, not assumed. Grey rows.'
 }
 ], [13642,13656]);
-RPF_REGISTER("g|1577", [
+RPF_REGISTER("g|1576", [
 {
 partId: 'fuel-tank', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Nissan Sentra (12.4 US gal, Verified for 2026 in Nissan Specifications)',
@@ -690,7 +690,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026</b>: Hyundai USA\'s 2026 Kona specifications list <b>fuel tank capacity 12.4 gal for the 2.0L trims (SE, SEL Sport)</b>, FWD and AWD alike. The genuine 2026 global book\'s single fuel line (47 L / 12.4 US gal) agrees with this figure but does not describe the turbo cars. Tank, pump module and sender numbers are by VIN and HELD. Grey rows are placeholders only.'
 }
 ], [18863,20710]);
-RPF_REGISTER("g|1596", [
+RPF_REGISTER("g|1595", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Yukon (5.3L V8 L84 — SAE 0W-20 dexos1 Full Synthetic, 8.0 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -742,7 +742,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL owner\'s manual specifies the same gasoline-V8 fill for the 6.2L as for the 5.3L — <b>full-synthetic SAE 0W-20 meeting dexos1, 8.0 US qt (7.6 L) with filter</b>, printed by engine, not by wheelbase. Never substitute a heavier grade on a forum\'s say-so. Grey rows are placeholders only.'
 }
 ], [19132,19137,19273,21247,21248]);
-RPF_REGISTER("g|1639", [
+RPF_REGISTER("g|1638", [
 {
 partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Exterior Bulbs — 2026 Chevrolet Silverado 2500HD (Base Bulbs Serviceable, Uplevel Tail Lamps LED — Structure Verified for 2026 in the 2026 Owner\'s Manual, Bulb Numbers HELD)',
@@ -764,7 +764,7 @@ rows: [
 companion: 'Lamp structure <b>verified for 2026</b> in the genuine 2026 manual\'s lighting chapter (pp.300-303): the <b>base headlight assembly has serviceable turn signal, low-beam and high-beam bulbs</b> (owner replacement procedure printed); <b>midlevel headlight and uplevel turn signal replacement are dealer service</b>; the <b>uplevel taillights, turn signals, stoplights and back-up lights are LEDs</b> (dealer replacement), while the base taillight assembly has serviceable bulbs; and the book warns <b>do not replace incandescent bulbs with aftermarket LED replacement bulbs</b>. The 2026 book prints <b>no bulb part numbers</b>, so none are headlined — match the bulb coming out and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19631,19799]);
-RPF_REGISTER("g|1717", [
+RPF_REGISTER("g|1716", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Upstream Oxygen Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota catalog line pinning an upstream sensor number to the 2026 Tacoma was verified this run. Upstream and downstream sensors are different parts on this truck and are never swapped by connector similarity; confirm position and number from the old sensor\'s label or by VIN. Other T24A applications\' sensors are <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [20759,22038]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 7 Series (LC-18 / HT-12 Green, 83192468442 CARRIED From The Live 2025 Layer — See Companion)',
@@ -808,7 +808,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
 ], [23281,23358]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Engine Oil Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -830,7 +830,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [26385,27200]);
-RPF_REGISTER("g|1998", [
+RPF_REGISTER("g|1997", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front control arms on this car are covered in the front-control-arm entry - order from that entry. This general view exists so the arm is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29675,29900,30101]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'rear-transaxle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Rear Transaxle / e-Motor Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1073,4 +1073,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the Venue is front-wheel drive only with no separate rear driveline - there is no rear transaxle / e-motor fluid. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31178,31364,34156,34388,34692,35962,37603,37903,38203,38515,38826,39431,39746,40045,40656,40954,41256,49082,49349,49659,50533]);
+], [31178,31364,34148,34380,34684,35952,37593,37893,38193,38505,38816,39421,39736,40035,40646,40944,41246,49072,49339,49649,50523]);

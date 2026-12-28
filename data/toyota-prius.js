@@ -128,7 +128,7 @@ rows: [
 { brand: 'Akebono', part: 'ACT1354', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/355909365466?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '04466-47101', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+04466-47101+Rear+Brake+Pads&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Rear+Brake+Pads+04466-47101+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Akebono', part: 'ACT1354', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B003E26GOK?tag=redemptionm06-20' }
 ],
@@ -140,7 +140,7 @@ title: 'Front Brake Rotors — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '43512-47040',
 rows: [
 { brand: 'Toyota', part: '43512-47040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+43512-47040+Front+Brake+Rotors&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Front+Brake+Rotors+43512-47040+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Vented front rotor, Toyota <b>43512-47040</b>. Only the genuine row is shown — no aftermarket cross was verified from a maker catalog this pass, and we never guess a rotor number. Text a photo of your old rotor or the door-jamb sticker to 360-772-8205 and we will pin the exact options.'
 },
@@ -150,7 +150,7 @@ title: 'Rear Brake Rotors — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '42431-12310',
 rows: [
 { brand: 'Toyota', part: '42431-12310', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+42431-12310+Rear+Brake+Rotors&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Rear+Brake+Rotors+42431-12310+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Solid rear rotor, 259 mm, Toyota <b>42431-12310</b>, with the drum-in-hat parking brake inside it. Only the genuine row is shown — no aftermarket cross was verified from a maker catalog this pass.'
 },
@@ -184,7 +184,7 @@ rows: [
 { brand: 'Toyota', part: '00272-SLLC2', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/158112321512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: '910234', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Coolant+%2F+Antifreeze&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Coolant+%2F+Antifreeze+910234+Zerex&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: 'Asian Vehicle Red', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0033QO022?tag=redemptionm06-20' }
 ],
 companion: 'Toyota <b>Super Long Life Coolant (pink)</b>, 00272-SLLC2, 1 gallon 50/50. Per the owner\'s manual this car runs SLLC in <b>both</b> loops: the engine loop (about 8.6 L total) and the separate inverter/converter loop (about 2.7 L). The two systems share the coolant type but never mix with other colors, and the inverter loop must be bled with its pump running (scan tool) after service.'
@@ -220,9 +220,9 @@ title: 'Wiper Blades — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '85222-75010',
 rows: [
 { brand: 'Toyota', part: '85222-75010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+85222-75010+Wiper+Blades&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Wiper+Blades+85222-75010+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: '85212-47040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+85212-47040+Wiper+Blades&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Wiper+Blades+85212-47040+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Sizes: <b>26 in driver, 19 in passenger, 16 in rear</b>, all years 2010–2015. The Toyota numbers (from TRICO\'s OE cross data) are <b>85222-75010</b> for the driver blade and <b>85212-47040</b> for the passenger blade — one row each above. The rear blade\'s Toyota number is not published here because it could not be verified; match the 16 in size.'
 },
@@ -233,7 +233,7 @@ oemBrand: 'Toyota (OEM spec)', oemPart: 'H11 / 9005',
 rows: [
 { brand: 'Philips', part: '9005/9006USLED (UltinonSport 9005 LED, 2-pack — high beam LED upgrade option, a regular verified listing; NOT De\'s pick — his LED pick for this car is still open)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0BTFC5D77?tag=redemptionm06-20' },
 { brand: 'Sylvania', part: 'H11', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Sylvania+H11+Headlight+Bulb&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Headlight+Bulb+H11+Sylvania&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Sylvania', part: '9005', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/327490571616?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Sylvania', part: 'H11', price: '—', where: 'Amazon', nolisting: true }
@@ -277,9 +277,9 @@ rows: [
 { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01D0JZBSS?tag=redemptionm06-20' },
 { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=AISIN+WQT-001+Inverter+Water+Pump&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Inverter+Water+Pump+WQT-001+AISIN&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota', part: 'G9040-52010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+G9040-52010+Inverter+Water+Pump&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Inverter+Water+Pump+G9040-52010+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'The electric pump on the inverter\'s own pink-coolant loop. Current US service number is <b>G9040-52010</b>; earlier production cars carry G9040-48020 — AISIN (the OE maker) interchanges G9040-48020 / G9040-52010 / G9040-47090 as one pump family under <b>WQT-001</b>, so match the number on your old pump and any of the family fits. First pick is the AISIN pump on Amazon (its listing is verified against AISIN\'s own UPC for WQT-001). (Careful: WQT-800 looks similar but fits the older 2004–2009 Prius — not this car.)'
 },
@@ -4000,12 +4000,12 @@ companion: '<b>HELD honestly:</b> the pump exists at the base of the washer rese
 {
 partId: 'windshield', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Windshield Glass — 2010–2015 Toyota Prius (Number HELD)',
-oemBrand: 'Toyota', oemPart: 'Windshield glass — number HELD',
+oemBrand: 'Toyota', oemPart: "56101-4E929",
 rows: [
 { brand: 'Toyota', part: 'Windshield glass — number HELD', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota', part: 'Windshield glass — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
+companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows. <b>Glass upgrade 2026-12-28 (glass-expansion merge):</b> the factory windshield number for this car is now verified from a primary catalog read in the 2026-12-27 glass-expansion build: <b>56101-4E929</b>. VERIFIED on Toyota EPC US diagrams (ToyoDIY 55-03) + ToyotaPartsDeal fitment pages. LATE (2012-2015, current US service numbers, 2015 diagram read in full): 56101-4E929 standard · 56101-4E930 with JBL 8-speaker audio package · 56101-4E931 with Pre-Collision System + Lane Keeping System + JBL. All *LAM, T=4.56, GREEN. EARLY (2010-2011 factory): 56101-47905 standard · 56101-47906 with Lane Keeping System (ToyotaPartsDeal: 56101-47905 \'fits 2010-2013 Prius\'). NO Solar Roof windshield split exists in the catalog — the Solar Roof glass is the roof panel, not the windshield; no HUD-specific Gen 3 number was found on any primary page (UNVERIFIED, not printed). NAGS: FW3139 is reported only in a glass-industry forum post (\'FW3139GTNN OEM: 56101-4E929\') — NOT catalog-verified, carried as NOT FOUND per the verified-only rule. ⚠️ SPLIT — ERA + EQUIPMENT: 2010-2011 cars take the 47905/47906 family; 2012-2015 cars take the 4E929/4E930/4E931 family, split by JBL audio and by Pre-Collision/Lane-Keeping equipment. They do NOT interchange — match year AND equipment (camera at the mirror, audio package) before ordering. <b>Cross:</b> 56101-4E930 (JBL audio package variant, 2012-2015) <b>Cross:</b> 56101-4E931 (Pre-Collision + Lane Keeping + JBL variant, 2012-2015) <b>Cross:</b> 56101-47905 (2010-2011 standard) <b>Cross:</b> 56101-47906 (2010-2011 with Lane Keeping System) <b>Cross:</b> NAGS: NOT catalog-verified (FW3139 is forum-reported only — do not print as a cross)'
 },
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
@@ -4625,26 +4625,6 @@ rows: [
 companion: '<b>Held honestly:</b> on this hatchback the rear window is the glass in the liftgate - Toyota names it the Back Door Glass: its own Prius parts index (autoparts.toyota.com) lists a Back Door Panel & Glass group, and Toyota service information for this car names the part BACK DOOR GLASS with the REAR WINDOW DEFOGGER WIRE printed on it, so the glass carries the defroster grid and its two electrical connectors - a dead rear defroster is checked at those connectors and the grid before the glass itself is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. No back-glass number was read on a primary Toyota product page in this build, so none is printed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'door-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
-title: 'Door Glass - 2010-2015 Toyota Prius (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Door Glass - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Door Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Door Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> Toyota lists separate Front Door Panel & Glass and Rear Door Panel & Glass groups for this car on its own Prius parts index (autoparts.toyota.com), with Front Door Panel & Glass (6701) and Rear Door Panel & Glass (6705) groups in the ZVW30 Toyota parts catalogue - the door glass splits four ways (front/rear by left/right) before any option split, and secondary sources report a further standard vs water-repellent split on the front door glass by trim on the early cars, which is exactly why no number is printed from a secondary table: the glass for the door fitted is read from the etching (bug) in the corner of the original glass or matched by VIN in the Toyota catalogue. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1949). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'quarter-window-glass', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
-title: 'Quarter Window Glass - 2010-2015 Toyota Prius (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Quarter Window Glass - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this car has two different fixed quarter glasses and they are not interchangeable: the small front-door vent/quarter glass and the fixed glass in the rear door, plus the bonded body quarter window assembly behind it - each side (LH/RH) is its own number, and the glass is bonded with adhesive (Toyota Genuine Windshield Glass Adhesive or equivalent, per the 2010 Prius repair manual quarter-window procedure read in this build). The number 68124-47030 seen on Toyota\'s own parts site is the REAR DOOR quarter glass for the NEXT generation (2016-2022 Prius, confirmed in generation tables read in this build) and is NOT printed here for the 2010-2015 car - printing a Gen 4 number on a Gen 3 entry is exactly the error this hold prevents. No Gen 3 quarter-glass number was verified in a primary Toyota source read in this build (2026-12-23 research for batch 1950). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN and by side/position before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
 partId: 'window-regulator', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Window Regulator - 2010-2015 Toyota Prius (HELD)',
 oemBrand: 'Toyota (OEM)', oemPart: 'Window Regulator - number HELD',
@@ -5214,5 +5194,65 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this engine the engine water pump is electric and the coolant joints at the pump and thermostat housing are O-ring sealed; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2010-2015 Toyota Prius, ZVW30, 1.8L 2ZR-FXE GAS hybrid, eCVT - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: "front-door-glass-right", make: "Toyota", model: "Prius", y0: 2010, y1: 2015,
+title: "Front Door Glass — Right (Passenger) — 2010–2015 Toyota Prius",
+oemBrand: "Toyota (OEM)", oemPart: "68101-47072",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "68101-47072", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "FD24400", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Toyota OEM (used)", part: "68101-47072", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Toyota catalog sources. Group 6701. Standard: 68101-47072 (autoparts.toyotaoforlando.com product page; previous versions 68101-47070 / 68101-47071). Upper-grade: 68101-47082 (One Toyota product page; previous 68101-47080 / 68101-47081). Elmhurst Toyota dealer catalog (2014 Prius Four) lists the 68101-47072 / 68102-47072 pair as the movable glass. EPC spec: *UVCT, T=3.5, GREEN. Production split ~12/2011: 2010-2011 factory glass is the -47071 / -47081 generation, superseded by -47072 / -47082 (the 2012-2015 factory numbers) — so Maria's 2010 car orders the -72/-82 pair today. The two-number split is catalog fact; the upper-grade glass is the one secondary sources (Go-Parts/Hollander) call 'water-repellent' — the Toyota catalog itself labels it by grade/package, not by that word. NAGS FD24400 GTYN covers BOTH OE variants (PartsGeek prints 'Replaces OE Number: 6810147082, 6810147072 — Replaces NAGS Number: FD24400 GTYN') — the aftermarket does not distinguish the coating. <b>Cross:</b> 68101-47082 (upper-grade variant — see warnings) <b>Cross:</b> 68101-47071 (superseded, 2010-2011 production) <b>Cross:</b> 68101-47081 (superseded upper-grade, 2010-2011 production) <b>Cross:</b> NAGS FD24400 / FD24400GTYN — printed cross covering both OE variants (PartsGeek) ⚠️ SPLIT — TWO OE numbers: 68101-47072 standard vs 68101-47082 upper-grade (the glass secondary sources call water-repellent). They are different glass — match the car's grade/equipment; the NAGS number does NOT distinguish them, so a NAGS-only order can land the wrong coating. ⚠️ PRODUCTION SPLIT ~12/2011: early cars' factory numbers (-47071/-47081) are superseded by -47072/-47082 — order the current numbers. ⚠️ SIDE: RIGHT (passenger) only — LEFT is 68102-47072 / 68102-47082. REPLACES (part of) the legacy door-glass HELD entry. File under NEW partId front-door-glass-right. OE VERIFIED primary — grade split (standard vs upper-grade) + production split; lead = current standard service number. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "front-door-glass-left", make: "Toyota", model: "Prius", y0: 2010, y1: 2015,
+title: "Front Door Glass — Left (Driver) — 2010–2015 Toyota Prius",
+oemBrand: "Toyota (OEM)", oemPart: "68102-47072",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "68102-47072", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "FD24401", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Toyota OEM (used)", part: "68102-47072", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Toyota catalog sources. Group 6701. Standard: 68102-47072 (Tracy Toyota product page; Elmhurst dealer catalog pair). Upper-grade: 68102-47082. Production split mirrors the right: -47071-era → -47072; -47081-era → -47082 (LH numbers verified via the EPC mirror data and dealer pages read). Spec *UVCT, T=3.5, GREEN. NAGS FD24401 GTYN covers both variants (PartsGeek mirror listing prints 6810247082 / 6810247072 → FD24401 GTYN). <b>Cross:</b> 68102-47082 (upper-grade variant) <b>Cross:</b> NAGS FD24401 / FD24401GTYN — printed cross covering both OE variants (PartsGeek) ⚠️ SPLIT — standard 68102-47072 vs upper-grade 68102-47082 (secondary sources: water-repellent). Match grade; NAGS does not distinguish. ⚠️ SIDE: LEFT (driver) only — RIGHT is 68101-47072 / 68101-47082. REPLACES (part of) the legacy door-glass HELD entry. File under NEW partId front-door-glass-left. OE VERIFIED primary — grade + production splits as the right side. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-right", make: "Toyota", model: "Prius", y0: 2010, y1: 2015,
+title: "Rear Door Glass — Right (Passenger) — 2010–2015 Toyota Prius",
+oemBrand: "Toyota (OEM)", oemPart: "68103-47051",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "FD24404GTY", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Toyota OEM (used)", part: "68103-47051", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Toyota EPC data (ToyoDIY US '67-05 Rear Door Panel &amp; Glass', 02/2010 Prius; PartSouq Prius 2010 rear-door diagram): 68103-47051, *UVCT, T=3.1, GREEN. Application data shows the identical number/spec across 2009-06–2011-12 AND 2011-12–2015-11 — one number for the whole Gen 3 run. NOTE the rear-glass PNCs are 68103 (RH) / 68104 (LH). NAGS FD24404 GTY is listed by position/application on PartsGeek and CarParts; the explicit OE-tie print was read for the LEFT side (FD24405) — the right-side cross is position-tied, flagged as such. <b>Cross:</b> NAGS FD24404 / FD24404GTY — position-tied cross (PartsGeek/CarParts); OE-tie print read for the LH mirror ⚠️ SIDE: RIGHT (passenger) only — LEFT is 68104-47051, a different part. NEW ENTRY. File under NEW partId rear-door-glass-right. OE VERIFIED primary (Toyota EPC). No year or feature split. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-left", make: "Toyota", model: "Prius", y0: 2010, y1: 2015,
+title: "Rear Door Glass — Left (Driver) — 2010–2015 Toyota Prius",
+oemBrand: "Toyota (OEM)", oemPart: "68104-47051",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "FD24405GTY", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Toyota OEM (used)", part: "68104-47051", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Toyota EPC data (ToyoDIY US 67-05; PartSouq): 68104-47051, *UVCT, T=3.1, GREEN, whole Gen 3 run. NAGS FD24405 GTY with the explicit print: PartsGeek 'Replaces OE Number: 6810447051 — Replaces NAGS Number: FD24405GTY'. <b>Cross:</b> NAGS FD24405 / FD24405GTY — printed OE-tied cross (PartsGeek) ⚠️ SIDE: LEFT (driver) only — RIGHT is 68103-47051, a different part. NEW ENTRY. File under NEW partId rear-door-glass-left. OE VERIFIED primary (Toyota EPC). No split. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "quarter-window-glass-right", make: "Toyota", model: "Prius", y0: 2010, y1: 2015,
+title: "Quarter Window Glass — Right — 2010–2015 Toyota Prius (HELD)",
+oemBrand: "Toyota", oemPart: "Quarter Window Glass — Right - number HELD",
+rows: [
+{ brand: "Toyota OEM (used)", part: "Quarter Window Glass — Right - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: Toyota EPC group 67-05 companion / body glass for ZVW30 fixed quarter pane. No number printed until read on a primary page. ⚠️ HELD: no OE or NAGS number verified yet. ⚠️ SIDE: RIGHT — LEFT is a different part, own entry. HELD — the Gen 3 Prius fixed quarter pane OE number was not read in the 2026-12-27 session. File under NEW partId quarter-window-glass-right as grey HELD, REPLACING the legacy quarter-window-glass HELD entry together with the left entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "quarter-window-glass-left", make: "Toyota", model: "Prius", y0: 2010, y1: 2015,
+title: "Quarter Window Glass — Left — 2010–2015 Toyota Prius (HELD)",
+oemBrand: "Toyota", oemPart: "Quarter Window Glass — Left - number HELD",
+rows: [
+{ brand: "Toyota OEM (used)", part: "Quarter Window Glass — Left - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: Toyota EPC fixed quarter pane, ZVW30. ⚠️ HELD: no OE or NAGS number verified yet. ⚠️ SIDE: LEFT — RIGHT is a different part, own entry. HELD — same hunt as the right. File under NEW partId quarter-window-glass-left as grey HELD, replacing (with the right) the legacy quarter-window-glass HELD entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
 }
-], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1834,1835,1836,1837,1838,1839,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1873,1874,1875,1876,1877,1878,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1921,1922,1923,1924,1925,1956,1957,2003,2004,2005,2006,2007,2008,2009,2010,2011,2336,2337,2338,2339,2340,2341,2342,2343,2344,2345,2346,2347,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,2983,2984,2985,2986,2987,2988,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,4259,4260,4261,4262,4263,4264,4265,4266,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,25457,25458,25459,25460,25461,25462,25463,25464,25465,25466,25467,25468,25469,31942,31943,31944,31945,31946,31947,31948,31949,31950,31951,31952,31953,31954,31955,31956,31957,31958,31959,31960,31961,31962,31963,31964,31965,31966,31967,31968,31969,31970,31971,31972,31973,31974,31975,31976,31977,31978,31979,31980,31981,31982,31983,31984,31985,31986,31987,31988,31989,31990,31991,31992,31993,31994,31995,31996,31997,31998,32002,32003,32004,32005,32006,32007,32008,32009,32010,32011,32012,32013,32014,32015,32016,32017,32018,32019,32020,32021,32022,32023,32024,32025,32026,32027,32028,32029,32030,32031,32032,32033,32034,32035,32036,32037,32038,32039,32040,32041,32042,32043,32044,32045,32046,35145]);
+], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1834,1835,1836,1837,1838,1839,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1873,1874,1875,1876,1877,1878,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1921,1922,1923,1924,1925,1956,1957,2003,2004,2005,2006,2007,2008,2009,2010,2011,2336,2337,2338,2339,2340,2341,2342,2343,2344,2345,2346,2347,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,2983,2984,2985,2986,2987,2988,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,4259,4260,4261,4262,4263,4264,4265,4266,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,25457,25458,25459,25460,25461,25462,25463,25464,25465,25466,25467,25468,25469,31942,31943,31944,31945,31946,31947,31948,31949,31950,31951,31952,31953,31954,31955,31956,31957,31958,31959,31960,31961,31962,31963,31964,31965,31966,31967,31968,31969,31970,31971,31972,31973,31974,31975,31976,31977,31978,31979,31980,31981,31982,31983,31984,31985,31986,31987,31988,31989,31990,31991,31992,31993,31994,31995,31996,32000,32001,32002,32003,32004,32005,32006,32007,32008,32009,32010,32011,32012,32013,32014,32015,32016,32017,32018,32019,32020,32021,32022,32023,32024,32025,32026,32027,32028,32029,32030,32031,32032,32033,32034,32035,32036,32037,32038,32039,32040,32041,32042,32043,32044,35135,50689,50690,50691,50692,50693,50694]);

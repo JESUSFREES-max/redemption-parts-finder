@@ -304,7 +304,7 @@ title: 'Spark Plugs — 2024–2025 Toyota Grand Highlander (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2024+Toyota+Grand+Highlander+Spark+Plugs+DILZKAR8E7H+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -316,7 +316,7 @@ title: 'Spark Plugs — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Crown+Hybrid+MAX+Spark+Plugs+DILZKAR8E7H+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -328,7 +328,7 @@ title: 'Spark Plugs — 2024–2026 Toyota Tacoma (2.4L Turbo / Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2024+Toyota+Tacoma+Spark+Plugs+DILZKAR8E7H+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -340,7 +340,7 @@ title: 'Spark Plugs — 2025–2026 Toyota 4Runner (2.4L Turbo / Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2025+Toyota+4Runner+Spark+Plugs+DILZKAR8E7H+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -352,7 +352,7 @@ title: 'Spark Plugs — 2024–2026 Toyota Land Cruiser (2.4L Turbo Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
 rows: [
 { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2024+Toyota+Land+Cruiser+Spark+Plugs+DILZKAR8E7H+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/257841278340?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -369,7 +369,7 @@ rows: [
 companion: 'Set of 4, iridium, gap <b>0.03 in. (0.7 mm)</b> — do NOT adjust. The 2025 Hybrid manual\'s Ignition table (§8-1, p.574) specifies <b>NGK DILZKAR8E7H</b> for the 2.4L T24A-FTS, and Toyota\'s Fast Moving Parts chart pairs it with Toyota-box <b>90919-A1008</b> for the T24A Grand Highlander (the same pairing verified for the Crown Hybrid MAX). Turbo plug interval on this engine family is short — about 40,000 miles. <b>Warnings:</b> DENSO makes no OE plug for this engine, and the 2.5L hybrid\'s DENSO FC16HR-Q8 (gap 0.8 mm) does NOT fit the MAX. No verified specific listing yet — grey rows.'
 }
 ], [612,632,843,848,857,6512]);
-RPF_REGISTER("g|1134", [
+RPF_REGISTER("g|1133", [
 // Batch 730: Buick Envision 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y0: 2025, y1: 2025,
@@ -415,7 +415,7 @@ rows: [
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>2.0L L4 (LSY), VIN code 4, Automatic</b>, plug gap 0.65-0.75 mm; p.268 calls it the 2.0L L4 Turbo. P.364: eighth VIN character is the engine code; service-parts barcode on the center pillar or under the cargo floor. Belt routing p.367. Towing p.276: <b>2.0L 1,000 lb (454 kg), GCWR 6,001 lb, tongue 100 lb</b> — no 4,000 lb rating for this engine in the chart. Output, trims, gear count and turbo/seal numbers HELD; 2021-2024 interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12346,12376,12648,12870]);
-RPF_REGISTER("g|1156", [
+RPF_REGISTER("g|1155", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Cadillac CT5 2.0L LSY (91+ Recommended, 87 May Be Used, Towing 89+)',
@@ -467,7 +467,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, wording kept exact</b>: the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Recommended Fuel (6.2L Engine) section (pp.295-296) states <b>premium unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 91 or greater is recommended</b> — recommended, not inflated to required; if unavailable, 87 may be used with reduced performance and driveability, and heavy knocking on 91+ means service. <b>No E85/FlexFuel, nothing over 15 percent ethanol.</b> TOP TIER recommended, ACDelco Fuel System Cleaner at every oil change or 7,500 mi where TOP TIER is unavailable. Grey rows.'
 }
 ], [12446,12596,12627,12880,19287]);
-RPF_REGISTER("g|1324", [
+RPF_REGISTER("g|1323", [
 {
 partId: 'tail-light-assembly', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Tail / Rear Combination Lights — 2025 Subaru Crosstrek 2.5L',
@@ -539,7 +539,7 @@ rows: [
 companion: 'The bulb chart is <b>verified for 2026</b>: the 2026 Owner\'s Manual (printed pp.430-431, read first-hand this run) prints <b>rear combination light stop/tail W21/5W, turn W21W, side marker W5W; backup assembly backup 921 and tail W5W; trunk light 158; license plate 5 W with no bulb number printed</b>, and notes bulb replacement requires removal of the rear combination light assembly, dealer service recommended. This entry is the ASSEMBLY, whose part numbers are HELD by side and VIN — nothing read this run names one for 2026. The live exterior-light-bulbs entry above covers the bulbs at 2026 scope. Grey rows.'
 }
 ], [13931,13965,13998,14021,14167,14202,18796]);
-RPF_REGISTER("g|1369", [
+RPF_REGISTER("g|1368", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Electronic Key — 2025 Toyota Highlander (By VIN; Mechanical Key And Number Plate)',
@@ -571,7 +571,7 @@ rows: [
 companion: 'The 2024 Venza Owner Manual pages read print <b>no electronic key part number, frequency or programming procedure</b> — all HELD by VIN and dealer. The fob cell is covered by the live key-fob-battery entry at 2021-2024 scope (CR2450 — NOT CR2032); that cell type was not re-read in the 2024 book this run, so open the fob on the exact car and read the cell before buying one. Grey rows.'
 }
 ], [14401,14777,14835]);
-RPF_REGISTER("g|1492", [
+RPF_REGISTER("g|1491", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Audi SQ8 / RS Q8 (Audi 4M0133843D Family, MAHLE LX 3295/8)',
@@ -597,7 +597,7 @@ rows: [
 companion: 'V8 cars only — a DIFFERENT element from the V6 car\'s. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, verified for those cars by name there (MAHLE cross data for <b>LX 3295/8</b> carries the V8 engine codes DCUE for the SQ8 and DHUB for the RS Q8; OE family <b>4M0133843D</b>, exact suffix by VIN). One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap (from the live entries):</b> 4M0133843C / MANN C 38 011 is the V6-only element and does NOT fit the V8. Grey rows.'
 }
 ], [15743,15744]);
-RPF_REGISTER("g|1707", [
+RPF_REGISTER("g|1706", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Chevrolet Trailblazer (13.2 gal / 50 L, Verified for 2026 in the 2026 Owner\'s Manual and Chevrolet Pressroom)',
@@ -629,7 +629,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026 twice over</b>: the 2026 manual\'s Capacities (p.296) print <b>fuel tank 50 L / 13.2 gal</b> and Buick Pressroom\'s 2026 sheet prints the same <b>13.2 / 50 for FWD and AWD</b> — one size for both engines and both drives. Tank, pump module and sender numbers are by VIN and HELD. Grey rows are placeholders only.'
 }
 ], [20555,20583,20641]);
-RPF_REGISTER("g|1860", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Cadillac CT5 (Numbers HELD For 2026, Order By VIN — See Companion)',
@@ -651,7 +651,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined and none is carried as a headline. This catalog\'s live 2025 Corvette layer held the filter numbers too — its LT6 and LT7 oil entries state the filter and seal numbers are HELD and LT6 interchange needs confirmation. Earlier-layer context, named ONLY as a do-not-carry warning: the 2020-2025 range entry gives the LT2 a spin-on ACDelco PF64 (its GM number superseded inside that range), and the 2024 Z06 entry gives the LT6 a cartridge ACDelco PF2269G under a removable cap with a new seal ring every change — <b>a spin-on and a cartridge cannot swap, and neither number is carried forward to 2026 on habit</b>; no LT7 filter number appears in the live layer at all. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
 ], [23317,23327]);
-RPF_REGISTER("g|1882", [
+RPF_REGISTER("g|1881", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Mercedes-Benz EQE Sedan (MB-Approval 331.0 Only — CARRIED From The Live 2023–2025 Layer)',
@@ -673,7 +673,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual is absolute: \' <b>Only use a brake fluid according to MB-Freigabe or MB-Approval 331.0</b> approved by Mercedes-Benz\', renewed at the specified intervals at a qualified specialist workshop. The manual never prints a generic DOT grade for this SUV, so this entry does not convert 331.0 into a plain \'any DOT 4\' claim — the bottle must carry the MB 331.0 approval inscription. Brake fluid absorbs moisture continuously, lowering its boiling point — the change interval applies even though regenerative braking does most of the slowing. The approved-fluid list lives in the Mercedes-Benz Specifications for Operating Fluids. No Mercedes-Benz bottle part number is published in the owner\'s literature, so none is printed. Grey rows.'
 }
 ], [24103,24153]);
-RPF_REGISTER("g|1894", [
+RPF_REGISTER("g|1893", [
 {
 partId: 'engine-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Porsche Panamera (Number HELD For 2025, Order By VIN)',
@@ -705,7 +705,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 element number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2600940300</b> is the panel element (277 x 188 x 47 mm, chassis 247.646 / 247.647, engine M260.920) verified in this catalog for the GLB 250 at 2020-2024, with MANN C 28 034, MAHLE LX 4783 and Bosch F 026 400 721 recorded there as maker crosses of that OE number. It is not asserted for 2025. <b>Trap carried from the live layer:</b> A2820940004 is the 1.3L M282 filter (GLB 180 / 200 / 250e) and does NOT fit the 2.0L GLB 250. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24424,24444,24554]);
-RPF_REGISTER("g|1922", [
+RPF_REGISTER("g|1921", [
 {
 partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Tensioner Follows Engine and Belt Routing)',
@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
 ], [25757,25777]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'fuel-injector', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Injector — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -748,4 +748,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no fuel injector. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36248,39088]);
+], [36238,39078]);

@@ -7,7 +7,7 @@ rows: [
 { brand: 'ACDelco', part: 'A3212C', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'A3212C (GM 23321606)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Chevrolet+Traverse+Engine+Air+Filter+A3212C+ACDelco&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM\'s manual tables list <b>23321606 / ACDelco A3212C</b> unchanged across 2019–2023. No aftermarket number is verified from a maker catalog yet, so only the genuine rows are shown.'
 },
@@ -20,7 +20,7 @@ rows: [
 url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
 { brand: 'FRAM', part: 'CA12166', price: '—', where: 'eBay', nolisting: true },
 { brand: 'ACDelco', part: 'A3212C (GM 23321606)', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+GMC+Acadia+Engine+Air+Filter+A3212C+ACDelco&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'GM’s manuals list <b>23321606 / ACDelco A3212C</b> — the same filter as the Traverse. <b>Warning:</b> the 2017–2019 Acadia manuals print A3083C for the 3.6L — that is a GM carryover error (A3083C fits the old 2007–2016 Acadia); do not order it for this truck.'
 },
@@ -32,7 +32,7 @@ rows: [
 { brand: "ACDelco", part: "A3212C", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
 { brand: "ACDelco", part: "A3212C (GM 23321606)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2018+Buick+Enclave+Engine+Air+Filter+A3212C+ACDelco&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. GM\'s Enclave manual tables list <b>23321606 / ACDelco A3212C</b> unchanged across 2018–2024 (the same filter the Traverse uses). <b>Trap:</b> A3083C is the FIRST-generation (2013–2017) Enclave filter — some manual-mirror sites serve the 2012 manual under 2018–2024 labels. No aftermarket number is verified from a maker catalog yet, so only the genuine rows are shown.'
 }
@@ -397,7 +397,7 @@ rows: [
 companion: 'Manual pp.567-568 RX500h: <b>5.6 qt (5.3 L) with filter, 5.3 qt (5.0 L) without</b>, reference; Toyota Genuine or equivalent <b>ILSAC GF-6A SAE 0W-20</b>. If 0W-20 unavailable 5W-20 may be used but must be replaced with 0W-20 next change. Pp.471-472: low-to-refill-upper <b>1.6 qt (1.5 L)</b>, reset oil maintenance in center display. TRAP: RX350h on same pages is GF-6B 0W-16, 4.5 qt \u2014 not this car. Grey rows.'
 }
 ], [11438,11532]);
-RPF_REGISTER("g|1046", [
+RPF_REGISTER("g|1045", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'A/C Refrigerant — 2024 Ford F-350 (R-134a 27 oz — Not R-1234yf)',
@@ -419,7 +419,7 @@ rows: [
 companion: 'Manual Air Conditioning section, variant All: <b>R-134a, 27 oz (0.765 kg), WSH-M17B19-A, YN-19</b>. Heavy-truck trap: do not assume late-model R-1234yf from F-150/passenger cars. Qualified personnel, high pressure. Grey rows.'
 }
 ], [11718,11766]);
-RPF_REGISTER("g|1101", [
+RPF_REGISTER("g|1100", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Chevrolet Silverado 1500 (8-Speed DEXRON-HP vs 10-Speed DEXRON ULV)',
@@ -461,7 +461,7 @@ rows: [
 companion: 'Verified for 2024 from the trucks\' own books, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (p.431) prints <b>Automatic Transmission (8-Speed): DEXRON-HP; Automatic Transmission (10-Speed): DEXRON ULV</b> — two different fluids, not interchangeable, and the wrong fluid may damage the transmission. The <b>2024 Chevrolet/GMC 3.0L Duramax Diesel Engine Supplement (GMNA-Localizing-U.S./Canada/Central America-17382976) - 2024</b> (p.42) prints <b>DEXRON ULV only</b> for the diesel truck\'s automatic. The books read do <b>not</b> print an engine-to-gearbox pairing table, so gearbox-to-truck pairing <b>NEEDS CONFIRMATION</b> by VIN/RPO before ordering. No dipstick — special check/change procedure, dealer-level (main book p.350; supplement p.28). Severe service (p.429): <b>change fluid and filter every 45,000 mi</b>. Capacities and filter number HELD — neither book prints them in the pages read. Grey rows are placeholders only.'
 }
 ], [12072,12218,18214,25000]);
-RPF_REGISTER("g|1110", [
+RPF_REGISTER("g|1109", [
 {
 partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Parking-Brake Procedure HELD)',
@@ -503,7 +503,7 @@ rows: [
 companion: 'Ford 2026: <b>12.1 in outer / 7.9 in inner rear rotor, single caliper 2.13 in diameter, 133 sq in swept area, rear integrated-caliper parking brake</b> (Technical Specifications). The Order Guide sharpens the parking-brake split for 2026: <b>Electric on SRW configurations only; Mechanical on 9,950 lb DRW GVWR; Push Down Mechanical on 11,000 lb GVWR</b> — know which brake the van carries before ordering or servicing, and use service mode where the brake is electric, never force pistons back. Axle set, HELD by VIN and SRW/DRW. Grey rows, hunts owed.'
 }
 ], [12092,12177,12345,22723]);
-RPF_REGISTER("g|1112", [
+RPF_REGISTER("g|1111", [
 {
 partId: 'ac-desiccant', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 GMC Acadia (Replace Every Seven Years; Number HELD)',
@@ -534,8 +534,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12161,31303,37314]);
-RPF_REGISTER("g|1330", [
+], [12161,31303,37304]);
+RPF_REGISTER("g|1329", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '1.6L Turbo', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Hyundai Elantra N Line 1.6L Turbo (Number Held)',
@@ -567,7 +567,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker (Brembo / Akebono / TRW) line pinning a front pad set number or FMSI shape to the Prologue was verified in any year. Regenerative braking does most of the slowing, so pads wear slowly — but wear is not a part number. Read the number off the old pads or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14029,21052,21224]);
-RPF_REGISTER("g|1479", [
+RPF_REGISTER("g|1478", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi SQ7 (VW 511 00, SAE 0W-40, 9.5 L With Filter)',
@@ -599,7 +599,7 @@ rows: [
 companion: 'V8 cars only. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, which verified for those cars by name: <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong. The same underhood-sticker rule from the 2025 manual applies: the sticker on your car is the final word. Grey rows.'
 }
 ], [15627,15737,15738]);
-RPF_REGISTER("g|1764", [
+RPF_REGISTER("g|1763", [
 {
 partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Hub / Bearing Assemblies — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -691,7 +691,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
 }
 ], [22034,22067,22111,22191,22226,22265,22309,22344,22486]);
-RPF_REGISTER("g|1766", [
+RPF_REGISTER("g|1765", [
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Feature Splits by Trim)',
@@ -813,7 +813,7 @@ rows: [
 companion: 'Volkswagen Newsroom 2026-lineup release (read this run): <b>S Plus models receive a factory-installed HomeLink mirror</b> — that is the INTERIOR rearview mirror, not a door mirror, and it is verified here only so the two are never confused on a parts order. <b>HELD:</b> no VW primary source read this run prints a 2026 door-mirror number; mirrors on this car can carry signal, camera and folding equipment, so they are bought by side, trim and VIN. Grey rows.'
 }
 ], [22045,22073,22124,22166,22286,22300,22328,22385,22415,22521,22561,22601]);
-RPF_REGISTER("g|1785", [
+RPF_REGISTER("g|1784", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -835,7 +835,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a smart-key or transmitter part number for the 2026 N car. Key numbers HELD by VIN; a new key is a programming job, not just a part sale. (The key-fob BATTERY is its own entry in this batch.) Grey rows are placeholders only.'
 }
 ], [22296,22474]);
-RPF_REGISTER("g|1851", [
+RPF_REGISTER("g|1850", [
 {
 partId: 'headlight-assembly', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 BMW 5 Series (Each Side By VIN — Number HELD)',
@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 lamp assembly number or lighting type, so neither is printed. The assembly splits by side and by lighting equipment, so confirm by VIN and by the lamp fitted to the actual car before ordering. Carried context from the 2025 layer, labelled as such: that layer records LED units serviced at the assembly level. This scope is new in the 2026 layer (the 2025 layer carried lighting under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23045,23125]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',
@@ -908,8 +908,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the trunk seal is the sedan deck-lid seal; water in the trunk is the seal, the tail-light gaskets and the lid alignment proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32031,32344,32443,32752,33378]);
-RPF_REGISTER("g|2153", [
+], [32029,32340,32439,32746,33370]);
+RPF_REGISTER("g|2152", [
 {
 partId: 'starter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Starter Motor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -930,4 +930,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no combustion engine to crank or charge from - there is no starter motor (the low-voltage system is fed by a DC-DC converter). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36236,39073]);
+], [36226,39063]);

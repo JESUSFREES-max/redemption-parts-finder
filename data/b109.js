@@ -250,7 +250,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
 { brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Chevrolet+Malibu+Spark+Plugs+12673527+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, factory gap 0.024–0.028 in. The GM 2017 and 2018 Malibu manuals list GM <b>12673527</b> / ACDelco <b>41-153</b> for the 1.5L. The 2016 car takes 41-123 and the 2019 car takes 41-157 — use the entry for your year.'
 },
@@ -261,7 +261,7 @@ oemBrand: 'ACDelco (GM OEM)', oemPart: '41-153',
 rows: [
 { brand: 'ACDelco', part: '41-153', price: '—', where: 'eBay', nolisting: true },
 { brand: 'GM', part: '12673527', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12673527+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Chevrolet+Cruze+Spark+Plugs+12673527+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: '91970 (ILNAR8B7G)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -277,7 +277,7 @@ rows: [
 { brand: "Premium Guard", part: "PG99676EX", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/128059823533?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Kia (OEM)", part: "26320-3N000", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3N000+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Kia+Carnival+Oil+Filter+26320-3N000+Kia&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Top-mounted CARTRIDGE service kit — not a spin-on. Kia <b>26320-3N000</b> from the genuine Kia EPC (PartSouq Carnival catalog, 3.5L Lambda-III); Premium Guard\'s PG99676EX application data names the Carnival 2022–2025 and leads here as the maker row covering the full run. <b>Traps:</b> the older Lambda spin-on filters (26300-35505 family) do NOT fit, and the 26350-2S000 cartridge is a different family. The Carnival\'s cabin filters and spark plugs are not published yet — neither could be verified in a Kia or maker catalog, so they are held rather than guessed.'
 },
@@ -632,7 +632,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid — see your dealer</b>, and its Capacities table (p.377) prints <b>Hydraulic Power Steering Fluid 2.0 L / 2.1 qt</b>; the 2026 Duramax supplement prints the same fluid and capacity for diesel trucks (pp.61, 64). This HD truck keeps hydraulic steering — there IS a reservoir and a fluid to service, unlike GM\'s electric-steering half-tons. Grey rows.'
 }
 ], [11473,11670,11742,19660,19842]);
-RPF_REGISTER("g|1047", [
+RPF_REGISTER("g|1046", [
 {
 partId: 'ac-compressor-oil', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'A/C Compressor Oil — 2024 Ford F-350 (PAG YN-12-D, 3.7 fl oz System)',
@@ -654,7 +654,7 @@ rows: [
 companion: 'Manual Air Conditioning section, variant All: refrigerant oil <b>3.7 fl oz (110 ml), Motorcraft PAG WSH-M1C231-B, YN-12-D</b>, paired with R-134a 27 oz. System quantity, not automatically a top-off after every component change — oil balance HELD to service procedure. Grey rows.'
 }
 ], [11719,11767]);
-RPF_REGISTER("g|1097", [
+RPF_REGISTER("g|1096", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (5.3L V8, 87; E85 Only If Yellow Sticker)',
@@ -696,7 +696,7 @@ rows: [
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.304 prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded ASTM D4814, 87 or greater</b>, and (pp.304-306) <b>E85/FlexFuel only if the truck has the yellow sticker on the fuel door — E85-capable 5.3L engine only</b>, up to 85% ethanol meeting ASTM D5798, unsuitable below -18 C (0 F); no sticker means <b>15% ethanol max</b>. Equipment by VIN <b>NEEDS CONFIRMATION</b>. <b>EPA gate:</b> the EPA\'s 2024 2WD class page lists 2024 Sierra 2WD 5.3L 10-spd cars at <b>18 MPG combined (16/20)</b> on Regular (13 combined on E85) with further 5.3L configurations at 18 (16/21) and 16 (15/19) — splits exist, so no single MPG is headlined as universal. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
 ], [12067,12213,18212,25002]);
-RPF_REGISTER("g|1128", [
+RPF_REGISTER("g|1127", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Trailblazer (1.3L Turbo, SAE 0W-20 dexos1, 4.8 qt)',
@@ -738,7 +738,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: same 2026 book — <b>SAE 0W-20, full synthetic dexos1</b> (pp.216/293), and Capacities (p.296) print <b>4.8 qt (4.5 L) with filter</b> for the 1.3L — over half a quart more than the 1.2L, so a 1.2L oil order leaves this car short. Change on the Oil Life System, at least yearly, within 600 mi of the message. Same grade as the 1.2L does NOT prove the same oil filter — filter interchange is <b>NEEDS CONFIRMATION</b> and the filter entry is held. Grey rows.'
 }
 ], [12264,12409,20533,20617]);
-RPF_REGISTER("g|1312", [
+RPF_REGISTER("g|1311", [
 {
 partId: 'exhaust-manifold', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Exhaust Manifolds — 2025 Honda Pilot V6 (Bank 1 And Bank 2 Held)',
@@ -760,7 +760,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifolds part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this is a twin-turbo engine (Ford 2025 tech specs, batch 1311 run): manifold and turbo mounting split by bank; confirm by bank and VIN and match the manifold removed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13774,25686]);
-RPF_REGISTER("g|1350", [
+RPF_REGISTER("g|1349", [
 {
 partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Valve Cover Gasket — 2025 Chevrolet Equinox 1.5L Turbo LSD (Set, By VIN)',
@@ -802,7 +802,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — gasket material, bolt-hole count and any integrated ventilation/cover design are <b>not printed</b> in the 2025 owner book — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book valve-cover page was read first-hand this run</b> (the 2024 pages read this run print no gasket figure). If the cover carries integrated crankcase-ventilation functions on this engine (see the PCV entry — NEEDS CONFIRMATION), that is confirmed from Kia service information before a gasket-only sale. Spark plug tube seals and every disturbed seal join the audit; plugs are 96,000 mi schedule items in the 2024 book, so cover work and plug work are planned together. Number HELD by VIN. Grey rows.'
 }
 ], [14196,14227,20762,25606]);
-RPF_REGISTER("g|1358", [
+RPF_REGISTER("g|1357", [
 {
 partId: 'key-fob', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Remote Key — 2025 GMC Yukon (Key Pocket Backup Start; Programming By Dealer)',
@@ -834,7 +834,7 @@ rows: [
 companion: '<b>Held honestly:</b> key and remote part numbers and programming are not printed in the owner\'s book and no 2026 Ford line pinning a remote number was verified this run — HELD by VIN / dealer; a replacement remote is never sold as a self-program part on this book. The fob battery is the key-fob-battery entry (CR2450, carried). Grey rows.'
 }
 ], [14333,14576,18449]);
-RPF_REGISTER("g|1912", [
+RPF_REGISTER("g|1911", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25215,25241,25254]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1218,8 +1218,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the Venue is not a hybrid for this generation - there is no hybrid battery pack. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204,42777,43350,45113,45431,46090,46409,46725,47041,47350,47657,47956,48256,48845,49281,49583,49966,50269,50577]);
-RPF_REGISTER("g|2037", [
+], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567]);
+RPF_REGISTER("g|2036", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1400,8 +1400,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no turbocharger. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121,42611,43467,44351,45895,46534,49781,50394]);
-RPF_REGISTER("g|2059", [
+], [31227,33415,33832,34003,35817,36147,38363,38675,38982,39595,41111,42601,43457,44341,45885,46524,49771,50384]);
+RPF_REGISTER("g|2058", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1422,8 +1422,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32365,32569]);
-RPF_REGISTER("g|2066", [
+], [32361,32563]);
+RPF_REGISTER("g|2065", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
@@ -1684,4 +1684,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the US BD Forte is a sedan with a trunk - there is no liftgate / hatch. (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32706,32910,33013,33115,33332,34068,34468,34764,34871,35056,35315,35638,35746,37028,37136,37682,37980,39213,40741,44879,45473,45809,47995,48294,48591,49302]);
+], [32700,32904,33005,33107,33324,34060,34460,34756,34863,35046,35305,35628,35736,37018,37126,37672,37970,39203,40731,44869,45463,45799,47985,48284,48581,49292]);

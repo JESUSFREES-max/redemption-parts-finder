@@ -155,7 +155,7 @@ rows: [
 sizeNote: 'Same DOT 3 bottle serves brake and clutch reservoirs.',
 companion: 'Clutch section, 2004 Tacoma Owner\'s Manual OM35814U (carmanualsonline mirror, pp.325-328, 348) and 1998 manual: \'Fluid type: SAE J1703 or FMVSS No.116 DOT 3\'. Shares DOT 3 spec with brakes. No verified specific listing was verified for this entry yet - grey rows.'
 }
-], [3984,5058,9473,10142,16355,16356,16745,16746,33661,33662]);
+], [3984,5058,9473,10142,16355,16356,16745,16746,33653,33654]);
 RPF_REGISTER("g|671", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Accent', y0: 2012, y1: 2022,
@@ -320,7 +320,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front blade length or part number was verified for the ADX in any year, so none is printed — lengths from the Integra were not borrowed. <b>Carried procedure (2025 manual):</b> within 10 seconds of switching the vehicle OFF, hold the wiper switch in MIST over two seconds to set the maintenance position before lifting the arms, and never open the hood with the arms raised. The MY26 Fact Sheet adds a Smart Windshield Wiper System as standard (rain-sensing on A-Spec with Advance). Match the blades coming off YOUR car. Grey rows are placeholders only.'
 }
 ], [11496,21357]);
-RPF_REGISTER("g|1296", [
+RPF_REGISTER("g|1295", [
 {
 partId: 'radiator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Radiator — 2025 Hyundai Tucson Gas (Active Air Flap Ahead Of It)',
@@ -352,7 +352,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual ch.8 explanation: check the <b>radiator, coolant reservoir, hoses and connections for leakage and damage</b>; reservoir p.2-8, coolant pp.8-16-8-17 — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book radiator page was read first-hand this run</b>. The coolant behind it IS verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol, 9.62 US qt (9.1 L)</b> — not the 9.72 qt figure in the live wide-range coolant entry. <b>Held honestly:</b> core size, fan/condenser stack, FWD/AWD and equipment splits and the radiator part number stay HELD by VIN. 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13702,13736,25563]);
-RPF_REGISTER("g|1321", [
+RPF_REGISTER("g|1320", [
 {
 partId: 'alternator', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Subaru Crosstrek 2.5L (Output Conflict HELD)',
@@ -414,7 +414,7 @@ rows: [
 companion: '<b>Held honestly:</b> A dealer inventory feed line claiming 130 amps was seen in earlier research and rejected as generic feed data, not an Acura specification. No output or part number is printed here. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13907,13941,13976,14041,20808,20809]);
-RPF_REGISTER("g|1377", [
+RPF_REGISTER("g|1376", [
 {
 partId: 'key-fob', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
 title: 'Intelligent Key — 2025 Nissan Versa (1.6L, By VIN) — HELD',
@@ -436,7 +436,7 @@ rows: [
 companion: '2025 Armada Owner Manual p.548 prints the Intelligent Key battery replacement procedure (the cell itself is the separate live key-fob-battery entry, CR2032 at 2025 scope) with the warning to replace only with the same or equivalent type. The book prints no key part number, button-count split or programming procedure — all HELD by VIN and dealer. A replacement key is a programming job, not a parts swap. Grey rows.'
 }
 ], [14539,14796]);
-RPF_REGISTER("g|1477", [
+RPF_REGISTER("g|1476", [
 {
 partId: 'ac-refrigerant', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Volvo XC60 (Type and Charge on the Hood Label — No Table Figure in the 2025 Books)',
@@ -468,7 +468,7 @@ rows: [
 companion: '2025 RC book, printed p.229, read first-hand this run: <b>a label regarding the refrigerant of the air conditioning system is attached to the hood</b>, and the book decodes its symbols — including <b>air conditioning system lubricant type, “requires registered technician to service air conditioning system,” and flammable refrigerant</b>. The books tabulate no refrigerant name, gram charge or compressor-oil spec, so none is headlined rather than guessed: the hood label on the actual car is the authority for type, charge and oil. Flammable-refrigerant system — trained and certified technicians only. Grey rows.'
 }
 ], [15567,15897,16014]);
-RPF_REGISTER("g|1571", [
+RPF_REGISTER("g|1570", [
 {
 partId: 'cv-axle', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Front CV Axle Shafts — 2026 Mazda CX-5 2.5L (Number HELD)',
@@ -490,7 +490,7 @@ rows: [
 companion: '<b>Held honestly:</b> no axle length, spline count or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. The drive split is the trap, verified for 2026: <b>FWD cars are front-drive only (CVT); AWD cars (8-speed automatic) add a transfer case and rear drive</b> — a rear CV axle sold for a FWD car is a wrong part, and transfer case capacity (0.53 qt) is an AWD-only figure verified in the 2026 manual. Boots, clamps, axle seals and one-time-use hardware are audited with the job. Confirm by side, drivetrain and VIN. Grey rows are placeholders only.'
 }
 ], [17904,17949]);
-RPF_REGISTER("g|1586", [
+RPF_REGISTER("g|1585", [
 {
 partId: 'lug-nuts', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Lug Nuts / Wheel Nut Torque — 2026 GMC Yukon (140 lb-ft / 190 Nm, Verified for 2026 in the 2026 Owner\'s Manual — Nut Number HELD)',
@@ -542,7 +542,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s capacities table prints <b>wheel nut torque 190 Nm (140 lb-ft)</b> — read in the XL\'s own combined book, not assumed from the short truck. Tighten firmly in a crisscross sequence. The manual does not print the nut thread size and no nut number was verified, so none is printed — match the nuts on the truck. Grey rows are placeholders only.'
 }
 ], [19108,19248,19306,20503,21257]);
-RPF_REGISTER("g|1648", [
+RPF_REGISTER("g|1647", [
 {
 partId: 'catalytic-converter', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Diesel Aftertreatment (DPF / SCR) — 2026 GMC Sierra 2500HD Duramax (Diesel Particulate Filter Plus DEF Selective Catalytic Reduction — Numbers HELD)',
@@ -564,7 +564,7 @@ rows: [
 companion: '<b>System verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement covers the <b>Diesel Particulate Filter</b> (p.12 — self-cleaning regeneration, keep-driving and parked-regeneration messages) and the <b>SCR system fed by Diesel Exhaust Fluid</b> (pp.15-18, with the speed-limitation ladder when DEF runs out or goes bad). There is no gasoline-style catalytic converter on this truck — this entry exists so a Duramax owner is not sold one. DPF, SCR catalyst, injector and sensor numbers are not printed in the books read and are HELD by VIN. Grey rows.'
 }
 ], [19663,19836]);
-RPF_REGISTER("g|1790", [
+RPF_REGISTER("g|1789", [
 {
 partId: 'ac-condenser', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'A/C Condenser — 2026 Genesis GV70 (Number HELD)',
@@ -596,7 +596,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a condenser number or dimension for the 2026 N car, whose front fascia and cooling package are redesigned. Numbers HELD by VIN; a standard-car condenser is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [22393,22440,22480]);
-RPF_REGISTER("g|1797", [
+RPF_REGISTER("g|1796", [
 {
 partId: 'headlight-assembly', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Hyundai Ioniq 6 N (Number HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22476,22641,22672]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1974", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -879,4 +879,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Soul 2020-2025 research, batches 2445-2449). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.6L Turbo GAS), transmission (IVT vs 6MT vs 7-speed DCT), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, manual/clutch, sunroof and rear-brake types are REAL on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26588,26938,27155,27333,27598,27769,27981,28239,28447,28609,29255,29570,30230,30451,31617,34133,34557,36029,37317,45443,45779,46102,46737,48857,49452]);
+], [26588,26938,27155,27333,27598,27769,27981,28239,28447,28609,29255,29570,30230,30451,31617,34125,34549,36019,37307,45433,45769,46092,46727,48847,49442]);

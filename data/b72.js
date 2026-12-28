@@ -19,7 +19,7 @@ rows: [
 { brand: 'Motorcraft', part: 'FP-70', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/304200827622?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11920', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11920+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2012+Ford+Focus+Cabin+Air+Filter+CF11920+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24419', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/353792698615?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -710,7 +710,7 @@ rows: [
 companion: 'Manual pp.195-196: EPB switch, red status + amber service lights, applies even off if power sufficient, insufficient power means it cannot apply or release, auto-apply in some situations and auto-release on drive-away. P.320 dead battery: EPB cannot be released, tire skates/dollies, do not drag. Whether actuator is separate or caliper-integrated <b>NEEDS CONFIRMATION</b> in GM catalog; numbers HELD. Grey rows.'
 }
 ], [11411,11553,12149]);
-RPF_REGISTER("g|1022", [
+RPF_REGISTER("g|1021", [
 // Batch 702: Lexus IS 500 2025 depth — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
@@ -734,7 +734,7 @@ rows: [
 companion: '2025 Lexus LC500/LC500h manual OM11709U pp.439-440, LC500 by name: <b>5.0 L 8-cylinder (2UR-GSE)</b>, V type 4-cycle gasoline, bore x stroke <b>94.0 x 89.5 mm</b>, <b>4969 cm3</b>, drive belt tension automatic. P.438: 187.4 in. long, 75.6 in. wide, wheelbase 113.0 in., height 53.0 in. coupe / 53.1 in. Convertible, 4 seats, capacity weight 720 lb. <b>Design split:</b> the LC500h in this same book is a 3.5 L 8GR-FXS hybrid — nothing hybrid applies here, and nothing is borrowed from the IS 500. Horsepower/torque HELD from this book. Grey rows.'
 }
 ], [11610,11847]);
-RPF_REGISTER("g|1147", [
+RPF_REGISTER("g|1146", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Blazer 3.6L V6 (Set of 6, 97,500 mi)',
@@ -786,7 +786,7 @@ rows: [
 companion: 'Manual p.366: gap <b>0.80-0.90 mm (0.031-0.035 in)</b>, preset, re-gapping not recommended. P.357: <b>3.6L replace every 97,500 mi</b> — not the 2.0L 60,000 mi interval — inspect wires and/or boots. Job quantity <b>set of 6</b>. Number HELD, <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12381,12442,12593,12655,12877]);
-RPF_REGISTER("g|1470", [
+RPF_REGISTER("g|1469", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 BMW X7 (Front Pair + Rear, Book Procedure pp.391-392 — Sizes and Number HELD)',
@@ -808,7 +808,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.375 gives the front-blade procedure (fold-out position, press the button, turn the blade slightly clockwise and pull it forward and out; the new blade must snap in audibly). <b>Held honestly:</b> the book prints NO blade lengths and NO part number, and no maker source read this run ties a blade set to the 2025 X6 by name — so no size is published rather than borrowed from the G05 X5 or an earlier G06 listing. Measure the blades fitted before ordering. Grey rows.'
 }
 ], [15505,15726]);
-RPF_REGISTER("g|1727", [
+RPF_REGISTER("g|1726", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifolds — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -830,7 +830,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Expedition was verified this run. On this twin-turbo V6 the manifolds feed the turbochargers — order by side and VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20888,20927]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'cabin-air-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Mitsubishi Outlander (7803A112 — CARRIED From The Live 2022-2025 Layer)',
@@ -852,7 +852,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 Mitsubishi primary source read this run prints a cabin-filter number; the carry rests on MMNA\'s statement that the 2026 car carries over unchanged. CARRIED CONTEXT (labelled): this catalog\'s live Eclipse Cross layer carries <b>7803A112</b> behind the glove box (head of the FRAM CF10140 / WIX 49363 family; supersession chain 7803A004 → 7803A109 → 7803A112, the same chain as the Outlander entry); the owner manuals do not print its number, so none is sourced from them. Note the airflow arrow on the old filter before it comes out and match it on the new one. Confirm by VIN before buying. Grey rows.'
 }
 ], [23432,23502]);
-RPF_REGISTER("g|1878", [
+RPF_REGISTER("g|1877", [
 {
 partId: 'cabin-air-filter', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 MINI Countryman Gas (Number HELD For 2026, Order By VIN)',
@@ -874,7 +874,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined — and the quantity is not headlined either, because the new-generation HVAC case is unverified this run. The earlier-year number is named here only as do-not-carry context: <b>64116835404</b> is verified in this catalog for the 2014-2024 F56 Cooper Hardtop, where it is <b>sold as a PAIR</b> (MANN CUK 23 015-2 carbon pair / MAHLE LA 1156/S crosses; a single-element listing is the wrong product for that car). The F66/F65 is a new body with a new HVAC case, so neither the number nor the pair quantity is asserted for 2026. Match the element removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23612,24305]);
-RPF_REGISTER("g|1929", [
+RPF_REGISTER("g|1928", [
 {
 partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Power Steering Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (system data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>Steering, Recirculating Ball with smart flow power steering system</b> for this truck — a hydraulic system, not electric-only. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records <b>GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity</b> from the 2025 manual, and the live 2026 layer repeats that same fluid and capacity in both its books, for the diesel as well as the gas truck — both carried as system context only, never as a 2025 pump source. Pump fitment follows steering and brake-assist configuration; confirm by VIN, and do not assume an electric-steering part by car habit. Grey rows are placeholders only.'
 }
 ], [25801,25819]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'hood-latch', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Hood Latch / Hood Lock - 2010-2015 Toyota Prius (HELD)',
@@ -918,8 +918,8 @@ rows: [
 sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
 companion: 'Hood lock assembly on the radiator support with cable release. No primary-source number retrieved - held. Lubricate and check secondary catch; a stretched release cable mimics a failed latch. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31964,33736]);
-RPF_REGISTER("g|2101", [
+], [31964,33728]);
+RPF_REGISTER("g|2100", [
 {
 partId: 'pump-union-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Water Pump Union O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -940,4 +940,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the GMT800 water pumps in this range do not use the separate union-pipe O-ring form this slot describes - pump sealing is by its mounting gasket. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34141,34315]);
+], [34133,34307]);

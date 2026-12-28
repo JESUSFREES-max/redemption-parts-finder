@@ -19,7 +19,7 @@ rows: [
 { brand: 'Toyota', part: '00272-SLLC2', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/158112321512?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: '910234', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Zerex+910234+Coolant+%2F+Antifreeze&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Coolant+%2F+Antifreeze+910234+Zerex&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Zerex', part: 'Asian Vehicle Red', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0033QO022?tag=redemptionm06-20' }
 ],
 companion: 'Toyota <b>Super Long Life Coolant (pink)</b>, 00272-SLLC2, 1 gallon 50/50. Per the owner\'s manual this car runs SLLC in <b>both</b> loops: the engine loop (about 8.6 L total) and the separate inverter/converter loop (about 2.7 L). The two systems share the coolant type but never mix with other colors, and the inverter loop must be bled with its pump running (scan tool) after service.'
@@ -803,7 +803,7 @@ rows: [
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: front differential gear oil — factory fill SUBARU Extra MT, API classification GL-5 (75W-90), capacity 1.4 US qt (1.3 L)</b>; the book notes the quantity is a guideline and the level is checked after refilling. On the CVT car the front differential is serviced as its own unit — do not confuse its oil with CVT fluid (own entries). No verified specific listing yet — grey rows.'
 }
 ], [5984,6929,8199,16669]);
-RPF_REGISTER("g|1204", [
+RPF_REGISTER("g|1203", [
 {
 partId: 'rear-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Buick Enclave (Pair, EPB)',
@@ -945,7 +945,7 @@ rows: [
 companion: 'Held entry — <b>no number printed</b>: same position as the front — no Escalade-specific rear rotor size is printed in the 2026 sources read, and no sibling figure is borrowed. EPB holding check per the book. Front/rear, L87/LT4 and prior-year interchange <b>NEEDS CONFIRMATION</b>. Sizes, minimum thickness and numbers HELD. Grey rows.'
 }
 ], [12978,13142,13144,13246,13312,13381,14316,14341,14386,14557,14586,18151,18936,19423]);
-RPF_REGISTER("g|1413", [
+RPF_REGISTER("g|1412", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus GX 550 (DENSO EC22HPR-D7, Gap 0.028 in / 0.7 mm, Iridium)',
@@ -977,7 +977,7 @@ rows: [
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1, OM0C085U, read first-hand): <b>DENSO EC22HPR-D7, gap 0.027 in (0.7 mm)</b>, iridium-tipped — use only iridium plugs and do not adjust the gap. The Toyota-box number 90919-01295 is <b>carried</b> from this catalog\'s live 2022-2024 Tundra entry, confirm by VIN. Plugs are due at 40,000-mile intervals per the 2026 maintenance-guide summaries read this run. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [15075,17570,17586]);
-RPF_REGISTER("g|1475", [
+RPF_REGISTER("g|1474", [
 {
 partId: 'alternator', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Porsche Cayenne (All Gas Engines — Part Number HELD, Order by VIN)',
@@ -999,7 +999,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the alternator part number and output rating for the 2026 car — no Porsche primary source read this run publishes one for this year, so none is printed. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>regenerative alternator</b> working with the AGM battery and its registration requirement. Order by VIN, and test the battery and its registration before condemning the alternator. Grey rows are placeholders only.'
 }
 ], [15544,23121]);
-RPF_REGISTER("g|1530", [
+RPF_REGISTER("g|1529", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V 1.5L Turbo (Set of 4 — NGK DILKAR8P8SY, Honda 12290-6A0-A01 — Verified in the 2026 Owner\'s Manual; Gap HELD)',
@@ -1021,7 +1021,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord owner manual Specifications (read first-hand this run) print <b>NGK DILKAR8P8SY</b>. The Honda number <b>12290-6A0-A01</b> is <b>carried</b> from this catalog\'s live 2023–2025 entry, where it is documented as that NGK type\'s Honda part — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b> (four-cylinder engine; order 4). Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller and check the floor was genuine before fitting. Grey rows.'
 }
 ], [17067,17803]);
-RPF_REGISTER("g|1549", [
+RPF_REGISTER("g|1548", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Chevrolet Traverse 2.5L Turbo (Set of 4 — Gap 0.026-0.030 in and 60,000-Mile Interval Verified for 2026; Plug Number HELD)',
@@ -1043,7 +1043,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
 }
 ], [17355,17491]);
-RPF_REGISTER("g|1745", [
+RPF_REGISTER("g|1744", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Lyriq (HELD — No Compressor Number Verified)',
@@ -1065,7 +1065,7 @@ rows: [
 companion: '<b>Held honestly: no A/C compressor part number was verified for the 2026 RZ in any source read this run, so none is printed.</b> This is an electric (high-voltage-driven) BEV compressor, not a belt-driven gas-car unit — no Lexus gas-model compressor number is borrowed, and the refrigerant itself is a hood-label item on this car (see this layer\'s refrigerant entry, which notes the book\'s flammable-refrigerant symbol). Compressor service is registered-technician work per the hood label. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [21602,21669]);
-RPF_REGISTER("g|1841", [
+RPF_REGISTER("g|1840", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 BMW X7 (2026 Sizes and Numbers HELD)',
@@ -1087,7 +1087,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22918,23183]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1139,7 +1139,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26614,29150,29677,29902,30103]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1622,8 +1622,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the Venue is a hatchback SUV with a liftgate - there is no trunk lid. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291,38603,38910,39523,39830,40128,40432,41039,41340,41644,41942,42530,42813,43102,43386,43649,43964,44269,44576,45146,46447,47079,47387,47694,48883,49724,50004,50307,50612]);
-RPF_REGISTER("g|2083", [
+], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602]);
+RPF_REGISTER("g|2082", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',
@@ -1654,4 +1654,4 @@ rows: [
 ],
 companion: 'VERIFIED SPEC: DEX-COOL 50/50 for both GAS and DIESEL GMT800 HD trucks per GM manuals; diesel capacities and supplement details differ - confirm in the Duramax Supplement for a diesel truck. Spec entry.'
 }
-], [33835,33891,33895]);
+], [33827,33883,33887]);

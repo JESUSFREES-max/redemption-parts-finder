@@ -5,7 +5,7 @@ title: 'Engine Air Filter — 2018–2021 Volkswagen Atlas (3.6L VR6)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2018+Volkswagen+Atlas+Engine+Air+Filter+CA12293+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -17,7 +17,7 @@ title: 'Engine Air Filter — 2018–2021 Volkswagen Atlas (2.0L Turbo)',
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2018+Volkswagen+Atlas+Engine+Air+Filter+CA12293+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -29,7 +29,7 @@ title: 'Engine Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (3.6L VR6
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Volkswagen+Atlas+Cross+Sport+Engine+Air+Filter+CA12293+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -41,7 +41,7 @@ title: 'Engine Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (2.0L Tur
 oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
 rows: [
 { brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Volkswagen+Atlas+Cross+Sport+Engine+Air+Filter+CA12293+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227597110841?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -598,7 +598,7 @@ note: '2.0 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the 2020 manual
 companion: 'Spec entry — 2.4L capacity <b>8.24 US qt (7.8 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water (ethylene-glycol with phosphate-based coolant)</b>. No bottle part number or "long life" branding is printed — none is published here. Scoped to the verified 2020 table like the other Sportage fluid entries. No verified specific listing yet — grey rows.'
 }
 ], [3802,3823]);
-RPF_REGISTER("g|1367", [
+RPF_REGISTER("g|1366", [
 {
 partId: 'radiator-cap', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Radiator Cap — 2025 Toyota Highlander 2.4L Turbo (Rating By Label, HELD)',
@@ -620,7 +620,7 @@ rows: [
 companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, verifies the cooling system (SUBARU SUPER COOLANT, 11.7 US qt) but prints no cap pressure rating in the pages read, so none is claimed. Match the rating printed on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
 ], [14376,14495]);
-RPF_REGISTER("g|1560", [
+RPF_REGISTER("g|1559", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Honda Accord Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
@@ -652,7 +652,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
 ], [17785,17952,17953]);
-RPF_REGISTER("g|1773", [
+RPF_REGISTER("g|1772", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -684,7 +684,7 @@ rows: [
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
 ], [22074,22235,22353]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
 title: 'Spark Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL) (NOT EQUIPPED)',
@@ -705,4 +705,4 @@ rows: [
 ],
 companion: 'The 6.6L Duramax DIESEL has no spark plugs - it uses glow plugs (see the 62G/63G/9G glow-plug entries by LB7/LLY/LBZ). GAS versions of this truck take spark plugs instead. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33960,33981]);
+], [33952,33973]);

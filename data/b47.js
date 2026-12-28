@@ -7,7 +7,7 @@ rows: [
 { brand: 'NGK', part: '94124 (ILKAR7L11)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mazda (OEM)', part: 'PE5R-18-110-A', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Mazda+CX-30+Spark+Plugs+PE5R-18-110-A+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 qualifier: {
 question: 'Does your CX-30 have cylinder deactivation?',
@@ -17,7 +17,7 @@ options: [
 { label: 'With cylinder deactivation — P5SP-18-110', oemBrand: 'Mazda (OEM)', oemPart: 'P5SP-18-110',
 rows: [
 { brand: 'Mazda (OEM)', part: 'P5SP-18-110', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+P5SP-18-110+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Mazda+CX-30+Spark+Plugs+P5SP-18-110+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'Cars WITH cylinder deactivation take Mazda <b>P5SP-18-110</b> per the 2023–2024 CX-30 manuals. No NGK or DENSO cross for this number has been verified in a maker catalog yet, so only the genuine row is shown.' }
 ]
@@ -32,7 +32,7 @@ rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2024+Mazda+CX-90+Spark+Plugs+PE5R-18-110-A+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium — replace at 75,000 miles on the PHEV. Mazda\'s CX-90 owner\'s manual specifies <b>PE5R-18-110-A</b> (or PE5S-18-110) for the e-SKYACTIV PHEV 2.5L; NGK\'s ILKAR7L11 (94124) is the verified plug-maker equivalent of the PE5R plug and leads here. <b>Trap:</b> the 3.3L Turbo six takes H302-18-110 — a completely different plug.'
 },
@@ -44,7 +44,7 @@ rows: [
 { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/127863904679?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2025+Mazda+CX-70+Spark+Plugs+PE5R-18-110-A+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium — replace at 75,000 miles on the PHEV. Mazda\'s CX-70 Plug-In Hybrid manual data names <b>PE5R-18-110-A</b> for the 2.5L PHEV; NGK\'s ILKAR7L11 (94124) is the verified plug-maker equivalent and leads here. <b>Trap:</b> the 3.3L Turbo six takes H302-18-110 — a completely different plug.'
 }
@@ -266,7 +266,7 @@ rows: [
 companion: '2026 manual pp.318-319: with front camera sensor for Advanced Driver Assistance Systems, <b>a GM replacement windshield is recommended</b>, installed to GM specifications for proper alignment or systems may not work/display messages. Three-wiper upright glass; calibration, HUD/acoustic variants and number HELD. Grey rows.'
 }
 ], [11023,11051]);
-RPF_REGISTER("g|1057", [
+RPF_REGISTER("g|1056", [
 {
 partId: 'headlight-assembly', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
 title: 'Headlight Assembly — 2025 Lexus LC 500 (LED, Two Aim Bolts; Numbers HELD)',
@@ -298,7 +298,7 @@ rows: [
 companion: 'Manual p.470: low and high beam headlights are lettered <b>LED type, consult dealer for replacement</b> — no headlight bulb to sell. Aim adjustment p.455. Equipment-level interchange NEEDS CONFIRMATION; numbers/modules HELD. Grey rows.'
 }
 ], [11869,11897,11985]);
-RPF_REGISTER("g|1086", [
+RPF_REGISTER("g|1085", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (5.3L V8 L84, VIN D)',
@@ -351,7 +351,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>5.3L V8 (L84), VIN code D</b> — the ONLY 5.3L in the 2024 book (no L82 line) — spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12054,12200,12617,18203,24982]);
-RPF_REGISTER("g|1152", [
+RPF_REGISTER("g|1151", [
 {
 partId: 'serpentine-belt', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Buick Encore GX (Separate 1.2L and 1.3L Routings)',
@@ -413,7 +413,7 @@ rows: [
 companion: 'Routings <b>verified for 2026, number held</b>: Technical Data (p.298) prints <b>separate Engine Drive Belt Routing diagrams for the 1.2L L3 and the 1.3L L3</b> — separate diagrams do not by themselves prove every pulley differs, and shared appearance would not prove the same belt, so interchange is <b>NEEDS CONFIRMATION</b> by VIN. Belt, tensioner and idler numbers and any inspection interval are HELD. This is the ACCESSORY belt — not the 1.2L\'s internal timing/oil-pump belts (own entry). Grey rows are placeholders only.'
 }
 ], [12431,12927,13317,14598,19428,20650]);
-RPF_REGISTER("g|1233", [
+RPF_REGISTER("g|1232", [
 {
 partId: 'engine-oil', make: 'Cadillac', model: 'Escalade', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Cadillac Escalade L87 (dexos1 SAE 0W-20, 8.0 qt)',
@@ -455,7 +455,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual (p.313) prints <b>Use SAE 0W-20 viscosity grade engine oil for the 6.2L L87 Engine</b> with full synthetic oils meeting the <b>dexos1</b> specification, and its Capacities table (p.398) prints <b>engine oil with filter 7.6 L / 8.0 qt</b> (one row, both V8s). Check the level every 400 mi; change on the Oil Life System, at least once a year; no additives or flushes. Do not use this dexos1/0W-20 entry for the LT4 — the V takes dexosR 0W-40 (separate entry). Grey rows.'
 }
 ], [13295,14306,14307,19398]);
-RPF_REGISTER("g|1519", [
+RPF_REGISTER("g|1518", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Kia Sorento 2.5L Turbo (Full Synthetic SAE 0W-30, 5.8 L / 6.13 US qt — Verified in the 2026 Owner\'s Manual)',
@@ -497,7 +497,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2027</b> from Kia\'s official 2027 Telluride Hybrid owner\'s manual (LQ2AH) Recommended lubricants and capacities page on ownersmanual.kia.com (read first-hand): <b>Smartstream G2.5 T-GDi HEV, full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L) drain and refill</b> — identical grade and capacity to the gas car, verified in the Hybrid\'s own book, not assumed from it. Never add oil additives. Confirm the final level on the dipstick. Grey rows.'
 }
 ], [16941,17105,17436,17453]);
-RPF_REGISTER("g|1536", [
+RPF_REGISTER("g|1535", [
 {
 partId: 'engine-oil', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Subaru Outback 2.5L (Full Synthetic SAE 0W-16, 4.7 US qt — Verified in the 2026 Manual; NEW Grade for 2026)',
@@ -529,7 +529,7 @@ rows: [
 companion: '<b>Verified for the 2026 Hybrid:</b> Subaru\'s official 2026 Getting Started Guide — one book covering both cars — prints the single oil specification for the model: <b>only use 0W-16 synthetic engine oil, 4.7 US quarts during an oil and filter change</b>, with 0W-20 conventional allowed for replenishment only; and a Subaru retailer\'s study of the <b>2026 Forester Hybrid owner\'s manual (printed pp.536-539)</b>, read first-hand this run, confirms the Hybrid manual\'s oil entry is <b>identical: 0W-16 synthetic, 4.7 qt with filter, 4.4 qt oil only, 1.1 qt L-to-F</b>. Interval per the 2026 Hybrid booklet: <b>every 6,000 mi or 6 months</b> (3,000 / 3 months severe). The certification marks (GF-6B / GF-6A / API SP Resource Conserving) are the gas manual\'s printed wording (2026 gas book, p.550) — the Hybrid book\'s marks page was not paged, so they are stated as the shared specification, not quoted from the Hybrid book. No verified specific listing yet — grey rows.'
 }
 ], [17145,17395,17427]);
-RPF_REGISTER("g|1540", [
+RPF_REGISTER("g|1539", [
 {
 partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
 title: 'PCV Valve — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: '<b>Held honestly:</b> no pcv valve part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> confirm by VIN; no PCV number or service interval is printed in the 2025 owner manual read first-hand in the batch 1311 run. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17202,20883,20922,21015,21114,21965,25694]);
-RPF_REGISTER("g|1584", [
+RPF_REGISTER("g|1583", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '1500', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Ram 1500 (Mopar ZF 8 and 9 Speed ATF Only, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -643,7 +643,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L Chassis Fluids table (p.352) states for the <b>8-Speed Automatic 8HP75: use only Mopar ZF 8 & 9 Speed ATF, or equivalent</b>, warning the wrong fluid may affect function or performance. <b>Not ATF+4 and not ATF 818</b> — the book assigns ATF 818 to the diesel\'s TorqueFlite (own entry). Capacity, pan and filter numbers HELD. Grey rows.'
 }
 ], [19087,19363,19533,19575]);
-RPF_REGISTER("g|1641", [
+RPF_REGISTER("g|1640", [
 // Batch 932: GMC Sierra 2500HD 2026 completion layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -666,7 +666,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
 ], [19648,19826]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'sunroof-glass', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
 title: 'Sunroof Glass Panel — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
@@ -708,4 +708,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the S550 Mustang has no factory sunroof - there is no sunroof glass panel. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34482,37696,45161,45487]);
+], [34474,37686,45151,45477]);

@@ -169,7 +169,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 6 for the V6, 8 for the V8)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2021+Chevrolet+Express+Spark+Plugs+12622441+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, listed for BOTH engines in every 2021–2024 Express manual read (2022, 2023 and 2024 tables read in full). Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Trap:</b> the old 6.0L’s 41-110 does NOT carry to the 6.6L. Set of 6 (4.3L) or 8 (6.6L).'
 },
@@ -183,7 +183,7 @@ url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'ACDelco', part: '41-114 (ONE plug — buy 6 for the V6, 8 for the V8)', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12622441+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2021+GMC+Savana+Spark+Plugs+12622441+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, listed for BOTH engines in every 2021–2024 Savana manual read (2022, 2023 and 2024 tables read in full). Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Trap:</b> the old 6.0L’s 41-110 does NOT carry to the 6.6L. Set of 6 (4.3L) or 8 (6.6L).'
 },
@@ -713,7 +713,7 @@ rows: [
 companion: 'Manual p.347: reservoir under the hood, check at regular intervals, fill with <b>windshield washer solvent only (not radiator antifreeze)</b>; wipe blades clean with washer fluid on a cloth when refilling. Bay diagrams pp.344-346 locate it on gas and both diesel layouts. Capacity, pump and reservoir numbers HELD. Grey rows.'
 }
 ], [11308,11364]);
-RPF_REGISTER("g|1151", [
+RPF_REGISTER("g|1150", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Chevrolet Blazer (CR2032)',
@@ -805,7 +805,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book pp.496-497: remove the mechanical key, twist a small flathead in the corner slit over a cloth, <b>CR2032 or equivalent, + side facing the bottom of the lower part</b>, hold by the edges only. The schedule replaces it with the cabin filter at the 11,250-mi steps. Grey rows.'
 }
 ], [12405,12435,12678,12737,12834,12869,13119,18838,21879]);
-RPF_REGISTER("g|1438", [
+RPF_REGISTER("g|1437", [
 {
 partId: 'hybrid-battery-pack', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Hybrid (Traction) Battery — 2025 Volvo XC90 T8 Plug-in Hybrid (Lithium-Ion, 18.8 kWh — Pack Number HELD)',
@@ -827,7 +827,7 @@ rows: [
 companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>traction battery specifications — type lithium-ion, total energy 18.8 kWh</b>. The same section: the traction battery powers electric propulsion and starts the engine, it is a high-voltage component for authorised technicians only, and long-term parking is recommended at a 25-50 percent battery level. US combined output with this pack is 455 hp / 523 lb-ft and US specification data gives about 35 miles of EPA electric range for model year 2025. The book prints no pack part number, so the number stays HELD, order by VIN. Dealer-level service only. Grey rows are placeholders only.'
 }
 ], [15382,15556]);
-RPF_REGISTER("g|1522", [
+RPF_REGISTER("g|1521", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Kia Sorento 2.5L (Set of 4 — Replace at 96,000 Miles Verified; Plug Number & Gap HELD)',
@@ -869,7 +869,7 @@ rows: [
 companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Number and gap held honestly:</b> Hyundai\'s manuals print no plug number for this engine and the candidates in circulation conflict (retailer listings variously push NGK 96496 / 9723, and a blog-sourced 18846-10060 belongs to a non-turbo engine the US MX5 does not offer), so no number is headlined — exactly as this catalog\'s live 2024-2025 entry holds it. <b>Interval carried</b> from that live entry (Hyundai\'s published normal schedule for the Smartstream 2.5 T-GDi): replace every <b>48,000 mi</b> — half the old non-turbo interval. Read the number off a plug coming out of YOUR engine and match it exactly. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [16948,16949,17042,17108]);
-RPF_REGISTER("g|1691", [
+RPF_REGISTER("g|1690", [
 {
 partId: 'radiator-cap', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Coolant Surge Tank Pressure Cap — 2026 GMC Sierra 3500HD (Pressure Cap Verified in the 2026 Owner\'s Manual; Rating and Number HELD)',
@@ -891,7 +891,7 @@ rows: [
 companion: 'Part <b>verified for 2026, rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.287-288) covers the <b>coolant surge tank pressure cap</b> in detail — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur. The book prints <b>no cap pressure rating or part number</b>, so none is claimed. This truck uses a surge-tank cap, not an old-style radiator-neck cap. Held by VIN. Grey rows.'
 }
 ], [20206,20241]);
-RPF_REGISTER("g|1890", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi SQ8 (4M — MANN CUK 31 003 — CARRIED From The Live 2020–2024 Layer)',

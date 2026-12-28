@@ -37,7 +37,7 @@ url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+F-150+Engine+Air+Filter+CA10262+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '49883', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -65,7 +65,7 @@ url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2018+Ford+F-150+Engine+Air+Filter+CA10262+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Ford\'s owner\'s-manual Motorcraft tables list <b>FA-1883</b> (Ford 7C3Z-9601-A) for the 3.0L diesel — the same element the gas F-150s of these years use.'
 },
@@ -79,7 +79,7 @@ url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Expedition+Engine+Air+Filter+CA10262+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -95,7 +95,7 @@ url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/157963347719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Ford+Expedition+Engine+Air+Filter+CA10262+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/145873004534?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -814,7 +814,7 @@ rows: [
 companion: 'Bulb wattage 9-7: front <b>high beam LED, low beam LED, side marker LED, position/daytime running/turn signal LED, mirror turn signal LED, fog lamp LED</b> — no serviceable front bulb number is printed at all. Replacing lights (LED type) 8-57 is assembly/dealer territory. <b>Trap:</b> do not buy an H11/9005-style bulb from a generic chart for this car. Type, side and trim assembly numbers HELD by VIN. Grey rows.'
 }
 ], [11234,11287]);
-RPF_REGISTER("g|1031", [
+RPF_REGISTER("g|1030", [
 {
 partId: 'transmission-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Automatic Transmission Fluid — 2026 Genesis G90 (ATF SP-IV-RR, 9.7 qt Total)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'Manual p.2-16, one line for both engines: <b>9.7 US qt (9.2 L), GS ATF SP-IV-RR, Genesis/HYUNDAI genuine ATF SP-IV-RR</b> or approved brands meeting that spec — <b>SP-IV-RR, not plain SP-IV or SP4-M by assumption</b>. P.9-13 normal: <b>no check, no service required</b>; p.9-14 severe: replace every <b>60,000 miles</b>. P.9-17: red when new, darkening alone is normal, only the specified fluid. 9.7 qt is the book volume, not a proven drain-and-fill amount; gear count, procedure and filter HELD. Grey rows.'
 }
 ], [11687,11805]);
-RPF_REGISTER("g|1098", [
+RPF_REGISTER("g|1097", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (6.2L V8, Premium 91+, No E85)',
@@ -898,7 +898,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel (6.2L V8 Engine) section (pp.304-305) prints <b>premium unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 91 or greater, recommended</b>; 87 may be used if premium is unavailable, with reduced performance and driveability; <b>do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15% ethanol</b>. TOP TIER recommended. <b>EPA disclosure:</b> the EPA\'s 2024 2WD class page read this run lists no 6.2L 2WD Sierra (the 6.2L is a 4WD application in this line), so no EPA MPG is headlined for this engine rather than borrowed from a 4WD page not read or from another engine. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
 ], [12068,12214,12658,12909,18213,25003]);
-RPF_REGISTER("g|1223", [
+RPF_REGISTER("g|1222", [
 {
 partId: 'engine-specs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Ford Bronco Sport 2.0L EcoBoost I4 (Badlands)',
@@ -921,7 +921,7 @@ rows: [
 companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) p.368: <b>2.0L EcoBoost, displacement 1,995 cm3 (121.7 in3), compression ratio 10.8:1, firing order 1-3-4-2, coil-on-plug ignition, spark plug gap 0.65-0.75 mm (0.026-0.030 in)</b>. The 2025 book is a facelift-year book (Maverick CFE, Edition date: 202410) and its figures are scoped to 2025 only; 2022-2024 EcoBoost figures in the earlier entries are not assumed to carry over. Grey rows.'
 }
 ], [13159,14407]);
-RPF_REGISTER("g|1714", [
+RPF_REGISTER("g|1713", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',
@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20613,22512,22552,22592,22635]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'dipstick', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Engine Oil Dipstick — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -994,4 +994,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no engine oil - there is no engine oil dipstick (drive-unit oil is catalogued as reduction-gear fluid). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36174,39009]);
+], [36164,38999]);

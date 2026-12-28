@@ -15,9 +15,9 @@ title: 'Spark Plugs — 2015–2017 Ford Expedition (3.5L EcoBoost)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-534',
 rows: [
 { brand: "Motorcraft", part: "SP-534", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-534+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Expedition+Spark+Plugs+SP-534+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "SP-580 (current service form of SP-534)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Ford+Expedition+Spark+Plugs+SP-580+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.030–0.033 in. The 2015–2016 Expedition manuals list <b>SP-534</b> (2017 is the same manual family); Ford now sells this plug as <b>SP-580 / SP-580X</b> — same plug, current number. <b>Do NOT use SP-550 or SP-578 here</b> — those are the later Expedition plugs. No Amazon listing was verified by name for this plug, so these rows are eBay only.'
 }
@@ -55,7 +55,7 @@ rows: [
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today’s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Ford+F-150+Spark+Plugs+SP-578+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.028–0.031 in. Ford’s 2020 owner’s manual lists <b>SP-578</b> for the 2.7L EcoBoost — a new number for 2020, replacing the SP-542 used through 2019. Do not mix the two.'
 },
@@ -67,7 +67,7 @@ rows: [
 { brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Ford+Escape+Spark+Plugs+SP-578+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4. Ford\'s 2020 manual lists <b>SP-578</b> for the 2.0L; NGK\'s manufacturer data names their <b>ILTR6S8 (stock 95927)</b> Laser Iridium for the 2020–2022 Escape 2.0L. The 2023 plug is held until that year\'s manual table is verified — by 2024 both EcoBoosts take SP-597-X.'
 },
@@ -79,7 +79,7 @@ rows: [
 { brand: 'NGK', part: '95927 (4-pack)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2021+Ford+Bronco+Sport+Spark+Plugs+SP-578+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, gap 0.028–0.031 in. The 2021 Bronco Sport manual lists <b>SP-578</b> for the 2.0L — one year only; from 2022 the manual plug is SP-594 (next entry). NGK 95927 (ILTR6S8) is the verified equivalent, mirroring this catalog\'s Escape 2.0L entry. Rows follow that entry\'s order (NGK first).'
 },
@@ -93,7 +93,7 @@ url: 'https://www.ebay.com/itm/188807402399?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20" },
 { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Ford+Expedition+Spark+Plugs+SP-578+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "Motorcraft", part: "SP-594 (current service form of SP-578)", price: "See today's price", where: "Amazon",
 url: "https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20" }
 ],
@@ -762,7 +762,7 @@ rows: [
 companion: 'Capacities p.299: <b>for air conditioning refrigerant charge type and amount, see the refrigerant label under the hood</b>; dealer for more information. Cooling p.240 adds why it matters: the A/C compressor also cools HV battery coolant when pack temperature rises. Book names no refrigerant, grams or oil, so none assumed. Read your car label before recovery/charging. Grey rows.'
 }
 ], [11036,11157,11206]);
-RPF_REGISTER("g|1029", [
+RPF_REGISTER("g|1028", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Full-Size Spare — 2025 Silverado 3500HD (If Equipped; No TPMS Sensor)',
@@ -794,7 +794,7 @@ rows: [
 companion: '<b>Held on size:</b> no spare size or pressure was read as a verified 2026 record for this truck this run, so none is headlined. The spare and its hoist live under the rear of the truck; a dually\'s spare position and wheel finish differ from a single-rear-wheel truck\'s — confirm what YOUR truck carries, and its pressure, against the door-jamb placard before a trip. Grey rows are placeholders only.'
 }
 ], [11679,11751,19853]);
-RPF_REGISTER("g|1480", [
+RPF_REGISTER("g|1479", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Audi Q7 45 TFSI (Set of 4 — Plug Number HELD, Order by VIN)',
@@ -826,7 +826,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [15634,15781,15782]);
-RPF_REGISTER("g|1581", [
+RPF_REGISTER("g|1580", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Colorado (NONE — Electric Power-Assisted Rack-and-Pinion Steering, Verified for 2026)',
@@ -858,7 +858,7 @@ rows: [
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19030,19115,21260]);
-RPF_REGISTER("g|1689", [
+RPF_REGISTER("g|1688", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 GMC Sierra 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20204,20239]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Diverter Valve (Turbo Bypass) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1051,8 +1051,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no diverter valve (turbo bypass). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31228,33845,34012,34273,34581,35828,36158,38374,38686,38993,39606,41122,42612,43468,44352,49782,50395]);
-RPF_REGISTER("g|2048", [
+], [31228,33837,34004,34265,34573,35818,36148,38364,38676,38983,39596,41112,42602,43458,44342,49772,50385]);
+RPF_REGISTER("g|2047", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Mobility Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1083,4 +1083,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> there is no factory tire-mobility (sealant/compressor) kit on this vehicle - these trucks carry a real full-size spare tire (the spare-tire entry), so there is no mobility kit to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31406,34255,34449]);
+], [31406,34247,34441]);

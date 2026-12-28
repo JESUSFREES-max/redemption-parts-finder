@@ -5,7 +5,7 @@ title: 'Spark Plugs — 2019–2023 Jeep Wrangler JL (2.0L Turbo)',
 oemBrand: 'Mopar (OEM)', oemPart: '68292346AA',
 rows: [
 { brand: 'NGK', part: '90219 (ILZKR7G7G)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+90219+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Jeep+Wrangler+Spark+Plugs+90219+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Mopar (OEM)', part: '68292346AA', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/285465675265?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -43,7 +43,7 @@ url: 'https://www.ebay.com/itm/306792892747?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'NGK', part: '1501 (DFH6B-11A)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/125877377728?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Lexus (OEM)', part: '90919-01249', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Lexus+IS+Spark+Plugs+90919-01249+Lexus&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3473 (FK20HBR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3473' }
 ],
@@ -59,7 +59,7 @@ url: 'https://www.ebay.com/itm/306792892747?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'NGK', part: '1501 (DFH6B-11A)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/125877377728?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Lexus (OEM)', part: '90919-01249', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2013+Lexus+GS+Spark+Plugs+90919-01249+Lexus&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3473 (FK20HBR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3473' }
 ],
@@ -342,7 +342,7 @@ rows: [
 companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> no genuine A-number and no maker\'s-own-catalog size for the H247 was retrieved this pass, and the commonly quoted 26 in / 19 in front pair traces to non-primary sources whose OE cross (A2468201345) belongs to the previous-generation X156 car — it is not carried over. <b>Measure your front and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mercedes dealer. No verified specific listing yet — grey rows.'
 }
 ], [4072,4097,4119]);
-RPF_REGISTER("g|1279", [
+RPF_REGISTER("g|1278", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota RAV4 Gas',
@@ -364,7 +364,7 @@ rows: [
 companion: 'Middle core of the radiator/condenser/intercooler stack pp.522/526. Manual and automatic A/C systems pp.442/447; refrigerant type/charge are a live held entry (underhood label only) — no charge figure invented here. Desiccant integration and seals HELD. Grey rows.'
 }
 ], [13587,13625]);
-RPF_REGISTER("g|1429", [
+RPF_REGISTER("g|1428", [
 // Batch 818: Toyota Grand Highlander 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
@@ -397,7 +397,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>engine model T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U, Specifications p.521); the 2026 gas book pages read this run did not include its engine table, so the table is labelled carried for 2026, confirm by VIN. No output figure is headlined — the owner books print none on this page. This is the Grand Highlander — do NOT use regular Highlander figures. Grey rows.'
 }
 ], [15252,15284,18292]);
-RPF_REGISTER("g|1465", [
+RPF_REGISTER("g|1464", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 BMW X7 (8-Speed Steptronic — Fluid Spec and Capacity HELD)',
@@ -459,7 +459,7 @@ rows: [
 companion: 'Verified existence, held specification — the same posture as the Batch 1258 S68 entry and the live 2025/2026 engine-null layers. The gearbox itself is verified for the 2024 xDrive40i: <b>EPA FuelEconomy.gov certifies the 2024 xDrive40i with an Automatic (S8)</b> and BMW\'s technical data prints an <b>8-speed automatic</b> for the car. But <b>no 2024 primary source names an ATF specification, a fluid number or a capacity</b> — the 2024 Owner\'s Manual contains no transmission-fluid specification — so none is headlined and none is carried from 2025, 2026 or any other year. Service is by VIN through BMW channels; do not fill on a generic ATF claim. Grey rows are placeholders only.'
 }
 ], [15488,15709,16586,22901,25024,25040]);
-RPF_REGISTER("g|1587", [
+RPF_REGISTER("g|1586", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 GMC Yukon 4WD (Capacity 1.6 qt / 1.5 L Verified for 2026 — Fluid Spec HELD, Manual Defers to Dealer)',
@@ -501,7 +501,7 @@ rows: [
 companion: '<b>4WD trucks only. Split verdict, stated plainly:</b> the 2026 combined Yukon/Yukon XL manual verifies the <b>capacity — 1.6 US qt (1.5 L)</b> — but its Recommended Fluids table lists the transfer case as <b>see your dealer</b>: GM names no fluid specification in this book, so <b>none is printed here</b>. Do not pour a generic ATF or gear oil on a forum\'s say-so; confirm the fluid by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
 ], [19114,19250,19299,21256]);
-RPF_REGISTER("g|1711", [
+RPF_REGISTER("g|1710", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 Chevrolet Trailblazer (Seven-Year Replacement Verified for 2026 in the 2026 Owner\'s Manual — Number HELD)',
@@ -533,7 +533,7 @@ rows: [
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
 ], [20564,20581,20649]);
-RPF_REGISTER("g|1791", [
+RPF_REGISTER("g|1790", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Genesis GV70 (Number HELD)',

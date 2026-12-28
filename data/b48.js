@@ -5,13 +5,13 @@ title: 'Engine Air Filter — 2023–2025 Toyota Corolla Cross Hybrid (2.0L)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F2060',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F2060', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F2060+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Corolla+Cross+Hybrid+Engine+Air+Filter+17801-F2060+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: '17801-24040', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-24040+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Corolla+Cross+Hybrid+Engine+Air+Filter+17801-24040+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12654', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12654+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Corolla+Cross+Hybrid+Engine+Air+Filter+CA12654+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9938', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9938+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Corolla+Cross+Hybrid+Engine+Air+Filter+WA9938+WIX&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — the hybrid takes its OWN element: Toyota\'s chart lists <b>17801-F2060</b> and <b>17801-24040</b> for the hybrid (a build-source split — <b>match the number printed on your old filter</b>; the FRAM/WIX crosses are verified against 24040). <b>The gas car\'s 17801-F0020 does NOT fit the hybrid</b> — the opposite of the RAV4 family pattern.'
 },
@@ -33,7 +33,7 @@ title: 'Engine Air Filter — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
 oemBrand: 'Toyota (OEM)', oemPart: '17801-F0080',
 rows: [
 { brand: 'Toyota (OEM)', part: '17801-F0080', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0080+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Crown+Hybrid+MAX+Engine+Air+Filter+17801-F0080+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Toyota <b>17801-F0080</b>, listed for the Crown Hybrid MAX (TZSH35) in Toyota\'s own Fast Moving Parts chart. OEM row only — no WIX/FRAM cross for this number has been verified in a maker catalog yet. <b>Big warning:</b> 17801-F0050 is the Highlander/Grand Highlander GAS 2.4T element and does NOT fit the Crown MAX despite the same engine family; 17801-F0020 is the 2.5L Hybrid\'s filter and does not fit either.'
 },
@@ -59,7 +59,7 @@ url: 'https://www.ebay.com/itm/133441587522?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49746', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198715401127?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11257', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Dodge+Charger+Engine+Air+Filter+CA11257+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>04861746AB</b> (supersedes 04861746AA). WIX\'s own application list names the Charger 3.6L for its 49746 across the full 2015–2023 run, with this OEM number. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> Grand Cherokee/Durango air numbers (04861756AA family) do NOT transfer to this car, and 68172459AA is the 6.2L Hellcat filter.'
 },
@@ -73,7 +73,7 @@ url: 'https://www.ebay.com/itm/133441587522?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'WIX', part: '49746', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198715401127?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11257', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11257+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Dodge+Challenger+Engine+Air+Filter+CA11257+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Mopar <b>04861746AB</b> (supersedes 04861746AA). WIX\'s own application list names the Challenger 3.6L for its 49746 across the full 2015–2023 run, with this OEM number. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> Grand Cherokee/Durango air numbers (04861756AA family) do NOT transfer to this car, and 68172459AA is the 6.2L Hellcat filter.'
 },
@@ -218,7 +218,7 @@ rows: [
 companion: 'Spec entry — there is no transmission and no ATF on this car; each drive unit is an eAxle, and the RZ Owner\'s Manual covers both directly: <b>front eAxle fluid capacity 4.1 qt. (3.9 L)</b>, <b>rear eAxle (AWD models) 3.3 qt. (3.1 L)</b>, and the fluid type for both is \' <b>Toyota Genuine e-Transaxle fluid TE</b>\'. The manual\'s notice is part of the spec: using a transaxle fluid other than this type may cause abnormal noise or vibration, or ultimately damage the eAxle. The RZ 300e (2WD) has only the front eAxle — the rear figure applies to the AWD RZ 450e. Capacities are reference quantities and Lexus directs replacement to a dealer; no change interval was published in the sections retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
 }
 ], [2252,2261,3336]);
-RPF_REGISTER("g|1043", [
+RPF_REGISTER("g|1042", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Front Axle Fluid — 2024 Ford F-350 4WD (80W-90; 9.25 vs 10.08 Axle)',
@@ -240,7 +240,7 @@ rows: [
 companion: 'Manual Front Axle tables in the shared Super Duty book: <b>80W-90 WSP-M2C197-A XY-80W90-QL</b> both; 9.25 <b>2.20 qt</b> (limited slip: 4.4 fl oz XL-3 included in total), 10.08 <b>2.75 qt</b>. HONEST SCOPE: pages read do not map either axle to a given F-250 trim — identify axle/VIN first, mapping HELD, do not assume the larger axle is yours. Grey rows.'
 }
 ], [11714,11762]);
-RPF_REGISTER("g|1196", [
+RPF_REGISTER("g|1195", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Volkswagen Tiguan (3 Years, Then Every 2 Years)',
@@ -272,7 +272,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31 Additional Maintenance: <b>brake fluid changed 3 years after registration, then every 2 years, regardless of mileage</b>, all vehicles. <b>Fluid standard HELD</b> for the US car — VW 501 14 is verified here only through 2024, <b>NEEDS CONFIRMATION</b> before printing; never DOT 5 silicone. Grey rows.'
 }
 ], [12938,14279,21902]);
-RPF_REGISTER("g|1199", [
+RPF_REGISTER("g|1198", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Cabin (Dust and Pollen) Filter — 2025 Volkswagen Tiguan (40,000 Miles or 2 Years)',
@@ -304,7 +304,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>dust and pollen filter every 40,000 miles or 2 years</b> — the 2-year clock usually wins. No number printed: <b>HELD</b> by VIN; previous-generation cabin filters <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12944,14276,21908]);
-RPF_REGISTER("g|1242", [
+RPF_REGISTER("g|1241", [
 {
 partId: 'catalytic-converter', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Ford Explorer (By Engine And VIN)',
@@ -326,7 +326,7 @@ rows: [
 companion: 'Catalytic Converter p.170; fuel rules pp.164-165 ban leaded fuel and MMT that damage emissions hardware. Converter count, close-coupled/underfloor positions, 2.3L/2.7L/3.0L and emissions certification not printed in pages read — all HELD by VIN, both positions confirmed before selling one. Cross-engine interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13358,13673]);
-RPF_REGISTER("g|1306", [
+RPF_REGISTER("g|1305", [
 {
 partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spare Tire / Tire Mobility Kit — 2025 Hyundai Tucson Gas (If Equipped)',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Tires and wheels table, read first-hand this run: <b>compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, LI 104, speed M, 60 psi</b>; the <b>compact spare (alloy wheel) size is based on the full-size tire equipped on the vehicle</b>. The same 2024 book carries both flat-tire procedures — with spare tire and with Tire Mobility Kit — so equipment varies by car: what YOUR car carries is read off the cargo floor, never guessed by trim. Spare wheel/tire and TMK part numbers are not printed in the owner book — HELD by VIN. Grey rows.'
 }
 ], [13727,13761,25590]);
-RPF_REGISTER("g|1880", [
+RPF_REGISTER("g|1879", [
 {
 partId: 'wiper-blades', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 MINI Countryman SE ALL4 (Sizes HELD For 2026)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'HELD honestly for 2026 — blade lengths and part numbers are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the replacement procedure the i4 Owner\'s Manual verifies: bring the wipers into the <b>fold-out position</b>, fold out and hold the arm firmly, <b>squeeze the retaining spring and fold up the wiper blade</b>, remove it forward from the detent, and insert the new blade in reverse order until it locks in place — never fold in or switch on a wiper with no blade installed, and make sure folded-out wipers are back on the windshield before opening the hood. No BMW source behind the live layer publishes the blade lengths, and no 2026 primary source read this run does either, so wiper-size aggregator figures are NOT printed here as fact — measure the blades coming off the car before ordering. Grey rows are placeholders only.'
 }
 ], [23642,23977]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'exhaust-pipe', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Exhaust Pipe / Resonator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -401,4 +401,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no exhaust pipe / resonator. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36266,39106]);
+], [36256,39096]);

@@ -50,7 +50,7 @@ url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/840093472122?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2021+Toyota+Venza+Cabin+Air+Filter+CF12157+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Behind the glove box — Toyota <b>87139-0E040</b> (service number 87139-YZZ37 in maker crosses), verified for the Venza 2021–2024; FRAM <b>CF12157</b> names the Venza in FRAM\'s own application data and is first pick. <b>Warning:</b> the older CF10285 / 87139-YZZ08 size does NOT fit this generation.'
 },
@@ -64,7 +64,7 @@ url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Lexus+RX+350+Cabin+Air+Filter+CF12157+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/353792719597?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -80,7 +80,7 @@ url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/407354076563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2016+Lexus+RX+450h+Cabin+Air+Filter+CF12157+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/353792719597?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -577,7 +577,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Durango in this catalog\'s Batch 717 from the 2025 manual 25_WD_OM_EN_E2, same WD generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book: cable winch under the rear if equipped, jack-wrench extension only (power tools can damage the winch), SRT run-flat note. Whether a given 2026 car carries a spare NEEDS CONFIRMATION on the car. Size/wheel/winch numbers HELD. Grey rows.'
 }
 ], [11233,12006,22004]);
-RPF_REGISTER("g|1082", [
+RPF_REGISTER("g|1081", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Automatic Transmission Fluid — 2025 Ford F-150 (p.268; Fluid/Capacity HELD)',
@@ -609,7 +609,7 @@ rows: [
 companion: 'Ford 2026 Transit Technical Specifications (Ford media site, fromtheroad.ford.com, read first-hand this run) verify the gearbox: <b>electronically controlled hydraulic 10-speed automatic overdrive with Selectable Drive Modes, ratios 4.696 / 2.985 / 2.146 / 1.769 / 1.520 / 1.275 / 1.1 / 0.854 / 0.689 / 0.636, reverse -4.866</b> — the same ratio set Ford printed for 2025. The sheet names no fluid and no 10R80 code for 2026, so fluid specification and capacity are HELD — the earlier MERCON ULV evidence in the live 2020-2024 entry is pointed at, not silently extended. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12035,12326,22696]);
-RPF_REGISTER("g|1177", [
+RPF_REGISTER("g|1176", [
 {
 partId: 'brake-master-cylinder', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Brake Master Cylinder — 2025 Buick Envista (DOT 4 Reservoir, Do Not Top Off)',
@@ -641,7 +641,7 @@ rows: [
 companion: 'DOT 3 only per Brake Fluid topic (DOT 3/4 sealed container temporary only, flush to Honda DOT 3 ASAP; level between MIN/MAX on reserve tank). Honda Sensing CMBS/low-speed braking (EX-L) equipment may split booster/master hardware — <b>NEEDS CONFIRMATION</b>, reservoir integration HELD. Grey rows.'
 }
 ], [12573,13417,13537]);
-RPF_REGISTER("g|1349", [
+RPF_REGISTER("g|1348", [
 {
 partId: 'timing-chain', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Timing Chain — 2025 Chevrolet Equinox 1.5L Turbo LSD (Design Not Printed)',
@@ -673,7 +673,7 @@ rows: [
 companion: '<b>Held honestly:</b> no timing chain kit part number — and no chain, guide, tensioner or phaser number — naming the 2025 Yukon was verified from a primary GM/ACDelco catalog source in this run, and the genuine 2025 Owner Manual (GMNA-17942154) prints no timing data, so no number and no kit contents are asserted. The quantity label is <b>set</b>: a timing job is priced and ordered as one complete kit/set for the engine, never as a bare chain alone. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Specifications, p.412), read first-hand this run, scopes this truck\'s gasoline engines as the <b>5.3L V8 (L84), VIN code D, and the 6.2L V8 (L87), VIN code L</b> — confirm which engine is in front of you by the eighth VIN character before ordering any timing parts. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same kit number on this same basis and records, carried here as corroboration only, that both V8s are overhead-valve with variable valve timing and that this is a full front-of-engine job — plan every seal and one-time-use fastener it touches, all by VIN. A specific torque-to-yield (TTY) bolt claim for this job was NOT verified for 2025 in this run, so none is printed as a fact; treat every fastener the job disturbs as confirm-by-VIN in GM service data before reuse. Do NOT borrow an earlier-generation GM V8 timing kit (L83/L86-era listings were seen this run and rejected). Grey rows are placeholders only.'
 }
 ], [14195,20861,25656]);
-RPF_REGISTER("g|1364", [
+RPF_REGISTER("g|1363", [
 {
 partId: 'radiator-cap', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Coolant Pressure Cap — 2025 Honda HR-V (2.0L, Rating By Label) — HELD',
@@ -695,7 +695,7 @@ rows: [
 companion: '2025 Chevrolet Blazer Owner Manual 87844715 B pp.261-263: the coolant surge tank pressure cap is removed only when the system is cool — <b>never turn the cap when the cooling system is hot</b>; turn slowly a quarter turn and wait for any hiss to stop, and p.262 warns coolant loss and engine damage if the cap is not tightly installed. No cap pressure rating is printed in the pages read, so none is claimed — match the rating on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
 ], [14360,14562]);
-RPF_REGISTER("g|1446", [
+RPF_REGISTER("g|1445", [
 {
 partId: 'ignition-coils', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Porsche Macan (Coil-on-Plug, All Gas Engines — Coil Number HELD, Order by VIN)',
@@ -727,7 +727,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no coil part number is printed for the 2026 car — no Porsche primary source read this run names one. Both 2026 gasoline engines use individual coil-on-plug ignition (4 coils on the 2.0L, 6 on the 2.9L; engine counts verified for 2026 in the engine-specs entries). Porsche has revised these coils repeatedly and a superseded number is a misfire waiting to happen (carried warning from the 2025 layer). Order by VIN and match the number on the coil removed. Grey rows are placeholders only.'
 }
 ], [15447,15520,23097]);
-RPF_REGISTER("g|1591", [
+RPF_REGISTER("g|1590", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 GMC Yukon (Full-Size Spare Provision Verified for 2026 in the 2026 Owner\'s Manual — Spare Size HELD)',
@@ -749,7 +749,7 @@ rows: [
 companion: '<b>Held on the size, stated plainly:</b> no spare size is printed for the 2026 XL — the short Yukon\'s 2025-layer spare figure (P265/70R17) is a SHORT-wheelbase figure and is <b>never used as XL verification</b> in this batch; no 2026 GM source read this run pins the XL\'s spare size. What IS <b>verified for 2026</b>: the 2026 manual\'s full-size spare provision on the under-frame carrier. Read the size on YOUR spare before ordering anything. Grey rows are placeholders only.'
 }
 ], [19120,21285]);
-RPF_REGISTER("g|1677", [
+RPF_REGISTER("g|1676", [
 {
 partId: 'alternator', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Ford F-250 Super Duty (Output Ladder Verified for 2026 in Ford Media Specifications; Part Numbers HELD)',
@@ -781,7 +781,7 @@ rows: [
 companion: '<b>Outputs verified for 2026, numbers held:</b> Ford Media\'s 2026 Technical Specifications print the diesel alternator ladder: <b>250-amp (diesel) optional on XL/XLT and standard on Lariat, King Ranch and Platinum; 410-amp dual alternators (250 + 160) optional across the line</b> — the gasoline 160/190-amp units never apply to this diesel-only truck. The 2026 book\'s belt-routing sections split by single-generator vs dual-generator fitment, so the count fitted changes the belts too. No alternator part number was read in a primary source this run, so none is printed — confirm output and number by VIN. Grey rows are placeholders only.'
 }
 ], [19730,19772,19938]);
-RPF_REGISTER("g|1713", [
+RPF_REGISTER("g|1712", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Trax (EPB Verified for 2026 in the 2026 Manual — Actuator Numbers HELD)',
@@ -803,7 +803,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1134,4 +1134,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the catalogued IVT automatic is serviced by the dealer fill/check procedure with no consumer transmission dipstick - there is no transmission dipstick. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700,46026,46350,46664,46984,47296,47603,47900,48205,48497,48792,49909,50213,50526]);
+], [34838,34944,35116,35166,35280,35388,35496,35711,36268,36829,37586,37886,38186,39108,39415,42139,43561,45056,45354,45690,46016,46340,46654,46974,47286,47593,47890,48195,48487,48782,49899,50203,50516]);

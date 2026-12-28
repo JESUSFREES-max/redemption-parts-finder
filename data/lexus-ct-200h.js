@@ -2011,12 +2011,12 @@ companion: '<b>Held honestly:</b> a windshield washer pump IS fitted; its number
 {
 partId: 'windshield', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
 title: 'Windshield — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Windshield - number HELD',
+oemBrand: 'Lexus (OEM)', oemPart: "56101-76312",
 rows: [
 { brand: 'Lexus (OEM)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Lexus (OEM)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced on proven cracking or damage, and the glass fitted to the specific car (sensors/camera options) is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Held honestly:</b> a windshield IS fitted; its number was not verified in this build - glass is replaced on proven cracking or damage, and the glass fitted to the specific car (sensors/camera options) is matched by VIN before ordering. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records. <b>Glass upgrade 2026-12-28 (glass-expansion merge):</b> the factory windshield number for this car is now verified from a primary catalog read in the 2026-12-27 glass-expansion build: <b>56101-76312</b>. VERIFIED on parts.lexus.com product pages: 56101-76312 (previous version 56101-76311; LexusPartsNow: fits 2011-2017 CT200h) — EPC factory form *EHL (electrically heated laminated), T=4.76, GREEN, COLD AREA SPEC family, factory 2011-08 – 2013-07, replaced by -76312. And 56101-76351 (previous 56101-76350) — *EHL, GREEN, WINDSHIELD DEICER-WITH &amp; INTERMITTENT WIPER-AUTO family. EPC data for the 2013-12 – 2017-08 range shows FURTHER variants (e.g. a plain *LAM form) that were NOT verified on a US dealer page — so for Geoffrey\'s 2015 car the exact number is a VIN lookup, stated plainly rather than guessed. NAGS: NOT FOUND in any glass catalog/listing read. ⚠️ VIN REQUIRED: the CT 200h windshield splits by deicer, auto intermittent wiper, cold-area spec and production range, and not every variant is US-dealer-verified. Do NOT order a CT windshield off this entry without a VIN-level catalog check — the two verified numbers are the cold-area/deicer families, and a 2015 car may take a further variant. <b>Cross:</b> 56101-76351 (deicer + auto intermittent wiper variant, prev 56101-76350) <b>Cross:</b> 56101-76311 (superseded by 56101-76312) <b>Cross:</b> NAGS: NOT FOUND (hunt owed)'
 },
 {
 partId: 'side-mirror', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
@@ -2779,26 +2779,6 @@ rows: [
 companion: '<b>Held honestly:</b> the rear glass is bonded into the liftgate and carries the defroster grid and the wiper park area; glass work is a urethane job and the grid connectors are tested after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
-partId: 'door-glass', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Door Window Glass - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Door Window Glass - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> door glass splits by door and by tint/UV form; a glass is matched by door - front and rear glass are different shapes on this car. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'quarter-window-glass', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Quarter Window Glass - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Quarter Window Glass - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the small rear quarter glass is bonded fixed glass splitting by side; a leak at a quarter glass is its urethane seal, traced with a hose test. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
 partId: 'window-regulator', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
 title: 'Window Regulator - 2011-2017 Lexus CT 200h (HELD)',
 oemBrand: 'Lexus (OEM)', oemPart: 'Window Regulator - number HELD',
@@ -3337,5 +3317,67 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Lexus source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car shares its hybrid powertrain with the Gen 3 Prius - the engine water pump is electric and the coolant joints at the pump and thermostat housing are O-ring sealed; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE GAS hybrid, eCVT - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: "front-door-glass-right", make: "Lexus", model: "CT 200h", y0: 2011, y1: 2017,
+title: "Front Door Glass — Right (Passenger) — 2011–2017 Lexus CT 200h",
+oemBrand: "Lexus (OEM)", oemPart: "68101-76010",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "FD25094GTY", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "FD25094", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Lexus OEM (used)", part: "68101-76010", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: parts.lexus.com carries the current US dealer product page 'Right Hand Front Door Glass Sub-Assembly #68101-76010'; EPC diagrams (PartSouq CT200H 2012 Front Door Panel &amp; Glass; ToyoDIY 67-01) give 68101-76010, *UVCT, T=4.0, GREEN, ZWA10 production 2010-12 – 2013-12, with no second US number in the group (the only other pair on the diagram, -76040, is explicitly BRAZIL SPEC). Water-repellent front glass was a marketed CT feature, but the US catalog carries ONE glass — no separate US number exists to print. Caveat stated honestly: the EPC diagrams read were 2011/2012-production pages; no different number appears for later production in any source read and the dealer storefront carries -76010 without a year restriction. NAGS FD25094 GTY from CarParts.com CT200h door-glass listings by application/position — those listings did NOT print the OE number, so the cross is application-based, not OE-tied. <b>Cross:</b> NAGS FD25094 / FD25094GTY — application-based cross (CarParts), OE tie not printed on the listing ⚠️ SIDE: RIGHT (passenger) only — LEFT is 68102-76010, a different part. REPLACES (part of) the legacy door-glass HELD entry. File under NEW partId front-door-glass-right. OE VERIFIED primary — single US number, NO split. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "front-door-glass-left", make: "Lexus", model: "CT 200h", y0: 2011, y1: 2017,
+title: "Front Door Glass — Left (Driver) — 2011–2017 Lexus CT 200h",
+oemBrand: "Lexus (OEM)", oemPart: "68102-76010",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "FD25095GTY", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "FD25095", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Lexus OEM (used)", part: "68102-76010", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: EPC pair to the right side — 68102-76010, *UVCT, T=4.0, GREEN (PartSouq / ToyoDIY 67-01, ZWA10). No US split. NAGS FD25095 GTY from CarParts.com CT200h listings by application/position (application-based cross, OE tie not printed). <b>Cross:</b> NAGS FD25095 / FD25095GTY — application-based cross (CarParts) ⚠️ SIDE: LEFT (driver) only — RIGHT is 68101-76010, a different part. REPLACES (part of) the legacy door-glass HELD entry. File under NEW partId front-door-glass-left. OE VERIFIED primary — single US number. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-right", make: "Lexus", model: "CT 200h", y0: 2011, y1: 2017,
+title: "Rear Door Glass — Right (Passenger) — 2011–2017 Lexus CT 200h",
+oemBrand: "Lexus (OEM)", oemPart: "68113-76010",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "68113-76010", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Lexus OEM (used)", part: "68113-76010", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: PartSouq CT200H 2012 Rear Door Panel &amp; Glass + ToyoDIY 67-05: 68113-76010, *UVCT, T=3.5, GREEN, ZWA10 production 2010-12 – 2013-12. NOTE the CT rear-glass PNCs are 68113 (RH) / 68114 (LH) — different from the Prius's 68103/68104; do not cross the two cars' numbers. NAGS: NOT FOUND for CT rear door glass (no listing prints one; not inferred from the front sequence). <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ PRIVACY VARIANT — EUROPE ONLY SO FAR: the global catalog lists 68113-76020 (*TEM, DARK GRAY, rear privacy glass) on a European-market diagram. US applicability is UNVERIFIED — do not order the -76020 for a US car until a US source confirms it. ⚠️ SIDE: RIGHT (passenger) only — LEFT is 68114-76010. NEW ENTRY. File under NEW partId rear-door-glass-right. OE VERIFIED primary (EPC). US green glass; a privacy variant exists in the EUROPEAN catalog only — US applicability UNVERIFIED (see warnings). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-left", make: "Lexus", model: "CT 200h", y0: 2011, y1: 2017,
+title: "Rear Door Glass — Left (Driver) — 2011–2017 Lexus CT 200h",
+oemBrand: "Lexus (OEM)", oemPart: "68114-76010",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "68114-76010", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Lexus OEM (used)", part: "68114-76010", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: 68114-76010, *UVCT, T=3.5, GREEN (PartSouq / ToyoDIY 67-05, ZWA10). Privacy pair 68114-76020 exists in the European catalog only — US unverified, see the right entry's warning. NAGS NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ SIDE: LEFT (driver) only — RIGHT is 68113-76010, a different part. NEW ENTRY. File under NEW partId rear-door-glass-left. OE VERIFIED primary (EPC). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-quarter-glass-right", make: "Lexus", model: "CT 200h", y0: 2011, y1: 2017,
+title: "Quarter Window Glass — Right (Rear Door Fixed Glass) — 2011–2017 Lexus CT 200h",
+oemBrand: "Lexus (OEM)", oemPart: "68123-76010",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "68123-76010", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Lexus OEM (used)", part: "68123-76010", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: fixed rear-door quarter glass RH = 68123-76010 (PartSouq CT200H rear-door diagram). Small fixed pane in the rear door, behind the movable glass. NAGS NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ FIXED pane — not the movable rear door glass (68113-76010). ⚠️ SIDE: RIGHT only — LEFT is 68124-76010. NEW ENTRY. File under NEW partId quarter-window-glass-right. OE VERIFIED primary (EPC diagram, same 67-05 group). Rows grey — listing hunt owed. REPLACES (with the left) the legacy quarter-window-glass HELD entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-quarter-glass-left", make: "Lexus", model: "CT 200h", y0: 2011, y1: 2017,
+title: "Quarter Window Glass — Left (Rear Door Fixed Glass) — 2011–2017 Lexus CT 200h",
+oemBrand: "Lexus (OEM)", oemPart: "68124-76010",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "68124-76010", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Lexus OEM (used)", part: "68124-76010", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: fixed rear-door quarter glass LH = 68124-76010 (PartSouq CT200H rear-door diagram). NAGS NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ FIXED pane — not the movable rear door glass (68114-76010). ⚠️ SIDE: LEFT only — RIGHT is 68123-76010. NEW ENTRY. File under NEW partId quarter-window-glass-left. OE VERIFIED primary (EPC). Rows grey — listing hunt owed. Replaces (with the right) the legacy quarter-window-glass HELD entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
 }
-], [1840,1841,1842,1843,1844,1845,1846,10070,10071,10072,10073,10074,10075,10076,10077,10078,10079,10080,10081,10082,10083,10084,10085,10086,10087,10088,10089,10090,10091,29070,29071,29072,29073,29074,29075,29076,29077,29078,29079,29080,29081,29082,29083,29084,29085,29086,29087,29088,29089,29090,29091,29092,29093,29094,29095,29096,29097,29098,29099,29100,29101,29102,29103,29104,29105,29106,29107,29108,29109,29110,29111,29112,29113,29114,29115,29116,29117,29118,29119,29120,29121,29122,29123,29124,29125,29126,29127,29128,29129,29130,29131,29132,29133,29134,29135,29136,29137,29138,29139,29140,29141,29142,29143,29144,29145,29146,29147,29148,29149,29150,29151,29152,29153,29154,29155,29156,29157,29158,29159,29160,29161,29162,29163,29164,29165,29166,29167,29168,29169,29170,29171,29172,29173,29174,29175,29176,29177,29178,29179,29180,29181,29182,29183,29184,29185,29186,29187,29188,29189,29190,29191,29192,29193,29194,29195,29196,29197,29198,29199,29200,29201,29202,29203,29204,29205,29206,29207,29208,29209,29210,29211,29212,29213,29214,29215,29216,29217,29218,29219,29220,29221,29222,29223,29224,29225,29226,29227,29228,29229,29230,29231,29232,29233,29234,29235,29236,29237,29238,29239,29240,29241,29242,29243,29244,29245,29246,29247,29248,29249,29250,29251,29252,29253,29254,29255,29256,29257,29258,29259,29260,29261,29262,29263,29264,29265,29266,29267,29268,32258,32259,32260,32261,32262,32263,32264,32265,32266,32267,32268,32269,32270,32271,32272,32273,32274,32275,32276,32277,32278,32279,32280,32281,32282,32283,32284,32285,32286,32287,32288,32289,32290,32291,32292,32293,32294,32295,32296,32297,32298,32299,32300,32301,32302,32303,32304,32305,32306,32307,32308,32309,32310,32311,32312,32313,32314,32315,32316,32317,32318,32319,32320,32321,32322,32323,32324,32325,32326,32327,32328,32329,32330,32331,32332,32333,32334,32335,32336,32337,32338,32339,32340,32341,32342,32343,32344,32345,32346,32347,32348,32349,32350,32351,32352,32353,32354,32355,32356,32357,32358,32359,35147]);
+], [1840,1841,1842,1843,1844,1845,1846,10070,10071,10072,10073,10074,10075,10076,10077,10078,10079,10080,10081,10082,10083,10084,10085,10086,10087,10088,10089,10090,10091,29070,29071,29072,29073,29074,29075,29076,29077,29078,29079,29080,29081,29082,29083,29084,29085,29086,29087,29088,29089,29090,29091,29092,29093,29094,29095,29096,29097,29098,29099,29100,29101,29102,29103,29104,29105,29106,29107,29108,29109,29110,29111,29112,29113,29114,29115,29116,29117,29118,29119,29120,29121,29122,29123,29124,29125,29126,29127,29128,29129,29130,29131,29132,29133,29134,29135,29136,29137,29138,29139,29140,29141,29142,29143,29144,29145,29146,29147,29148,29149,29150,29151,29152,29153,29154,29155,29156,29157,29158,29159,29160,29161,29162,29163,29164,29165,29166,29167,29168,29169,29170,29171,29172,29173,29174,29175,29176,29177,29178,29179,29180,29181,29182,29183,29184,29185,29186,29187,29188,29189,29190,29191,29192,29193,29194,29195,29196,29197,29198,29199,29200,29201,29202,29203,29204,29205,29206,29207,29208,29209,29210,29211,29212,29213,29214,29215,29216,29217,29218,29219,29220,29221,29222,29223,29224,29225,29226,29227,29228,29229,29230,29231,29232,29233,29234,29235,29236,29237,29238,29239,29240,29241,29242,29243,29244,29245,29246,29247,29248,29249,29250,29251,29252,29253,29254,29255,29256,29257,29258,29259,29260,29261,29262,29263,29264,29265,29266,29267,29268,32256,32257,32258,32259,32260,32261,32262,32263,32264,32265,32266,32267,32268,32269,32270,32271,32272,32273,32274,32275,32276,32277,32278,32279,32280,32281,32282,32283,32284,32285,32286,32287,32288,32289,32290,32291,32292,32293,32294,32295,32296,32297,32298,32299,32300,32301,32302,32303,32304,32305,32306,32307,32308,32309,32310,32311,32312,32313,32314,32315,32316,32317,32318,32319,32320,32321,32322,32323,32324,32325,32326,32327,32328,32329,32330,32331,32332,32333,32334,32335,32336,32337,32338,32339,32340,32341,32342,32343,32344,32345,32346,32347,32348,32349,32350,32351,32352,32353,32354,32355,35137,50665,50666,50667,50668,50669,50670]);

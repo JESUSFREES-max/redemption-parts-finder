@@ -5,7 +5,7 @@ title: 'Cabin Air Filter — 2017–2022 Mazda CX-5 (2.5L)',
 oemBrand: 'Mazda (OEM)', oemPart: 'KD45-61-J6X',
 rows: [
 { brand: 'Mazda (OEM)', part: 'KD45-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KD45-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Mazda+CX-5+Cabin+Air+Filter+KD45-61-J6X+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11811', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/307209833069?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24103', price: 'See today\'s price', where: 'eBay',
@@ -19,9 +19,9 @@ title: 'Cabin Air Filter — 2014–2018 Mazda Mazda3 (2.0L / 2.5L SkyActiv)',
 oemBrand: 'Mazda (OEM)', oemPart: 'KD45-61-J6X',
 rows: [
 { brand: 'Mazda (OEM)', part: 'KD45-61-J6X', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KD45-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Mazda+Mazda3+Cabin+Air+Filter+KD45-61-J6X+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11811', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11811+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Mazda+Mazda3+Cabin+Air+Filter+CF11811+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: '24103', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/257809230442?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -33,11 +33,11 @@ title: 'Cabin Air Filter — 2014–2018 Mazda Mazda6 (2.5L SkyActiv-G)',
 oemBrand: 'Mazda (OEM)', oemPart: 'KD45-61-J6X',
 rows: [
 { brand: 'Mazda (OEM)', part: 'KD45-61-J6X', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+KD45-61-J6X+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Mazda+Mazda6+Cabin+Air+Filter+KD45-61-J6X+Mazda&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'MANN-FILTER', part: 'CU 24 009', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=MANN-FILTER+CU+24+009+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Mazda+Mazda6+Cabin+Air+Filter+CU+24+009+MANN-FILTER&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF11811', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11811+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Mazda+Mazda6+Cabin+Air+Filter+CF11811+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
 companion: 'Behind the glove box. Maker catalog data (WIX/Baldwin product listings) names <b>KD45-61-J6X</b> as the OE cabin element for the Mazda6 2.5L; MANN-FILTER’s product data crosses its CU 24 009 to that number. Do NOT use GE6T-61-J6X — that is the 1998–2002-era Mazda6 filter.'
 },
@@ -374,7 +374,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 manual specification pages read first-hand this run print no refrigerant type or charge figure for this car, and no R-1234yf or R-134a claim is published from secondary charts alone. Read the underhood refrigerant label on the actual car and charge by weight from it. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
 ], [9988,10121,10211,16202,16360,16391,16444,16750]);
-RPF_REGISTER("g|1453", [
+RPF_REGISTER("g|1452", [
 {
 partId: 'starter', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Porsche Macan (Stop-Start Duty, All Gas Engines — Part Number HELD, Order by VIN)',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no starter part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines use automatic stop-start, so the starter is a stop-start-duty unit and the 12V battery\'s state and registration (see the battery entry) are checked first in any no-crank diagnosis (carried context from the 2025 layer). Order by VIN and match the number on the unit removed. Grey rows are placeholders only.'
 }
 ], [15472,15545,23122]);
-RPF_REGISTER("g|1462", [
+RPF_REGISTER("g|1461", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 xDrive40i (LCI B58, Set of 6 — Plug Number HELD, Order by VIN)',
@@ -438,7 +438,7 @@ rows: [
 companion: 'HELD for 2024, exactly as the live catalog already holds it for the LCI car: the pre-LCI plug BMW <b>12122455258</b> (NGK SILZKGR8E8S / 96206) is verified in this catalog FOR THE X7 xDrive40i BY NAME only through 2022, and the live 2019-2022 plug entry states the LCI car is a newer B58 generation whose plug no primary source names for this car. The 2024 car is that LCI car, the 2024 book prints no plug number, and no source read this run names one — so <b>12122455258 is NOT carried forward to 2024</b>. The job quantity on any hunt is a <b>set of 6</b> — a single plug is never the job. Order by VIN and match the number on a plug removed from the car. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
 ], [15484,15705,25028]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'headlight-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Toyota Tacoma 2.4L Turbo (LED Assembly; Only the 7444NA Turn Bulb Is Owner-Serviceable — Verified in the 2026 Owner\'s Manual; Numbers HELD)',

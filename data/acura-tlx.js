@@ -21,7 +21,7 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '17220-5A2-A00', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/181567650073?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA11476', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11476+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2015+Acura+TLX+Engine+Air+Filter+CA11476+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — Acura <b>17220-5A2-A00</b> with FRAM CA11476, named for the TLX 2.4L (K24W7) in maker data. OEM kept first — no verified option clearly separates on price/shipping. <b>Traps:</b> the V6 TLX takes 17220-5J6-A10, and this number does NOT fit the ILX despite the shared 2.4L engine family.'
 },
@@ -526,5 +526,99 @@ rows: [
 { brand: 'Honda / Acura (OEM)', part: '17130-5A2-A01', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'PCV valve — Honda <b>17130-5A2-A01</b>, living in the cylinder head cover (head-cover diagram item #7), the same work area as the plugs and coils. Its vacuum hose lands on top of the intake manifold — give the hose a visual check whenever the manifold is off. No verified specific listing yet — grey rows.'
+},
+{
+partId: "front-door-glass-right", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Front Door Glass — Right (Passenger) — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73300-TZ3-A00",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "73300-TZ3-A00", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "FD26437", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73300-TZ3-A00", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Honda DreamShop (American Honda's own catalog): 'GLASS ASSY., R. FR. DOOR (GREEN)(PILKINGTON)' — Part Number 73300-TZ3-A00, part #9 in diagram TZ34B5300, MSRP $169.58. Corroborated on the 2015 dealer catalog page 'Glass - Front Door' (AllDiscountParts): 'Glass Assembly, R Front Door (Green)(Pilkington) — 73300-TZ3-A00 — Positions: Front Right'. One number serves the whole 2015-2020 TLX range; green tint, Pilkington-made. The Acura catalog lists NO acoustic/heated variant under a second number for this position — aftermarket guides claiming an acoustic door-glass split are NOT catalog fact and are not printed. <b>Cross:</b> NAGS FD26437 / FD26437GT (full tint) — VERIFIED printed cross: Tom's Foreign Auto Parts listing for this exact glass prints 'OEM Part Numbers: 73300TZ3A00, FD26437, FD26437GT' ⚠️ SIDE: this is the RIGHT (passenger) front door glass only — the LEFT is a different part (73350-TZ3-A00) and a left-side listing never stocks this entry. NEW ENTRY (gap — TLX has 46 entries in the source and ZERO glass types). File under NEW partId front-door-glass-right. OE VERIFIED primary (DreamShop). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "front-door-glass-left", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Front Door Glass — Left (Driver) — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73350-TZ3-A00",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "73350-TZ3-A00", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "73350-TZ3-A00", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73350-TZ3-A00", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Honda DreamShop: 'GLASS ASSY., L. FR. DOOR (GREEN)(PILKINGTON)' — Part Number 73350-TZ3-A00, part #10 in diagram TZ34B5300, MSRP $169.58. Corroborated on the 2015 dealer catalog page (AllDiscountParts): 'Glass Assembly, L Front Door (Green)(Pilkington) — 73350-TZ3-A00 — Positions: Front Left'. One number, whole 2015-2020 range, green tint. NAGS cross NOT FOUND — searched the OE string and FD-pattern queries; no glass source prints a NAGS number against 73350-TZ3-A00. FD26436 was NOT assumed from the right side's FD26437 — the sequence is unverified and is not printed. <b>Cross:</b> NAGS: NOT FOUND (hunt owed — Mitchell/NAGS catalog or glass-distributor cross-reference is the route; do not infer from FD26437) ⚠️ SIDE: this is the LEFT (driver) front door glass only — the RIGHT is a different part (73300-TZ3-A00). NEW ENTRY (gap — no TLX glass entries existed). File under NEW partId front-door-glass-left. OE VERIFIED primary (DreamShop). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-right", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Rear Door Glass — Right (Passenger) — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73400-TZ3-A00",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "73400-TZ3-A00", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "73400-TZ3-A00", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73400-TZ3-A00", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Honda DreamShop: 'GLASS ASSY., R. RR. DOOR (GREEN)(PILKINGTON)' — Part Number 73400-TZ3-A00, part #8 in diagram TZ34B5400, MSRP $164.22. This is the MOVABLE rear door glass. The fixed rear-door quarter glass is a different part (73405-TZ3-A01) — separate entry in this batch. NAGS cross NOT FOUND (no printed cross against this OE number in sources read). <b>Cross:</b> NAGS: NOT FOUND (hunt owed; do not infer from FD26437) ⚠️ SIDE: RIGHT (passenger) rear door glass only — LEFT is 73450-TZ3-A00, a different part. ⚠️ Do not confuse with the fixed rear-door QUARTER glass (73405-TZ3-A01) — different part, separate entry. NEW ENTRY. File under NEW partId rear-door-glass-right. OE VERIFIED primary (DreamShop). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-glass-left", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Rear Door Glass — Left (Driver) — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73450-TZ3-A00",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "73450-TZ3-A00", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "73450-TZ3-A00", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73450-TZ3-A00", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Honda DreamShop: 'GLASS ASSY., L. RR. DOOR (GREEN)(PILKINGTON)' — Part Number 73450-TZ3-A00, part #9 in diagram TZ34B5400, MSRP $164.22. Corroborated by AcuraPartsWarehouse ('Genuine 73450-TZ3-A00 Movable Glass fits 2015-2020 Acura TLX'). MOVABLE rear door glass; the fixed quarter is 73455-TZ3-A01 (separate entry). NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed; do not infer) ⚠️ SIDE: LEFT (driver) rear door glass only — RIGHT is 73400-TZ3-A00, a different part. ⚠️ Do not confuse with the fixed rear-door QUARTER glass (73455-TZ3-A01) — different part, separate entry. NEW ENTRY. File under NEW partId rear-door-glass-left. OE VERIFIED primary (DreamShop). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-quarter-glass-right", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Quarter Window Glass — Right (Rear Door Quarter) — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73405-TZ3-A01",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "73405-TZ3-A01", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73405-TZ3-A01", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Honda DreamShop (search extract of the factory catalog): 'GLASS, R. RR. DOOR QUARTER (GREEN)(PILKINGTON)' — Part Number 73405-TZ3-A01, MSRP $313.63. On the TLX the fixed quarter glass sits IN the rear door (there is no separate body quarter pane). NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ FIXED quarter glass in the rear door — not the movable door glass (73400-TZ3-A00) and not a body-mounted quarter pane. ⚠️ SIDE: RIGHT only — LEFT is 73455-TZ3-A01. NEW ENTRY. File under NEW partId quarter-window-glass-right. OE VERIFIED primary (DreamShop diagram family TZ34B5400). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-door-quarter-glass-left", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Quarter Window Glass — Left (Rear Door Quarter) — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73455-TZ3-A01",
+rows: [
+{ brand: "JC Whitney (aftermarket)", part: "73455-TZ3-A01", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73455-TZ3-A01", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED on Honda DreamShop (factory catalog): 'GLASS, L. RR. DOOR QUARTER (GREEN)(PILKINGTON)' — Part Number 73455-TZ3-A01, MSRP $313.63. Fixed quarter glass in the rear door. NAGS cross NOT FOUND. <b>Cross:</b> NAGS: NOT FOUND (hunt owed) ⚠️ FIXED quarter glass in the rear door — not the movable door glass (73450-TZ3-A00). ⚠️ SIDE: LEFT only — RIGHT is 73405-TZ3-A01. NEW ENTRY. File under NEW partId quarter-window-glass-left. OE VERIFIED primary (DreamShop). Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "windshield", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Windshield — 2015–2020 Acura TLX",
+oemBrand: "Honda / Acura (OEM)", oemPart: "73111-TZ3-A01",
+rows: [
+{ brand: "Aftermarket (glass)", part: "73111-TZ3-A01", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Aftermarket", part: "73111-TZ3-A01", price: '\u2014', where: "Amazon", nolisting: true },
+{ brand: "Acura OEM (used)", part: "73111-TZ3-A01", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "VERIFIED: TWO catalog numbers, split by RAIN SENSING, stated on the 2015 Base 2.4L catalog page itself (OEMAcuraParts 'Glass, Windows &amp; Related Components', item 1). WITHOUT rain sensing: 73111-TZ3-A01 — DreamShop 'GLASS SET, FR. WINDSHIELD (GREEN)(AGC)', MSRP $942.13. WITH rain sensing (without de-icer): 73111-TZ3-A11 — DreamShop same name, MSRP $829.97; AcuraPartsWarehouse corroborates fitment 2015-2020. Green tint, AGC-made, both. The catalog pages read do NOT print a separate lane-watch/camera or acoustic split — do not present one as catalog fact. Ben's Base 2.4L car takes the A01 unless it carries the rain sensor — confirm by equipment before ordering. <b>Cross:</b> 73111-TZ3-A11 (WITH rain sensing variant — see warnings) <b>Cross:</b> NAGS FW04067 / FW04067GTN — glass-source TLX windshield number (GlassRack), FEATURE-MATCHED to the non-rain-sensing family; no source read prints it against the OE number — NOT cross-verified <b>Cross:</b> NAGS FW04068 — glass-source TLX windshield number (LDWS + rain sensor form), FEATURE-MATCHED to the A11 family; NOT cross-verified ⚠️ SPLIT — RAIN SENSING: 73111-TZ3-A01 = WITHOUT rain sensing; 73111-TZ3-A11 = WITH rain sensing (without de-icer). The two do NOT interchange — match the car's equipment (sensor pod at the mirror) before ordering. NEW ENTRY. File under EXISTING partId windshield. OE VERIFIED primary (DreamShop + OEMAcuraParts 2015 Base 2.4L catalog page) — SPLIT by rain sensing; both numbers carried. Rows grey — listing hunt owed. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "rear-window-glass", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Rear Window Glass (Backlite) — 2015–2020 Acura TLX (HELD)",
+oemBrand: "Acura", oemPart: "Rear Window Glass (Backlite) - number HELD",
+rows: [
+{ brand: "Aftermarket (glass)", part: "Rear Window Glass (Backlite) - number HELD", price: '\u2014', where: "CarParts.com", nolisting: true },
+{ brand: "Acura OEM (used)", part: "Rear Window Glass (Backlite) - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: Honda DreamShop / Acura catalog, front windshield diagram family TZ34B5200 companion rear-glass group. No number printed — guessing a glass number is how a customer gets a wrong pane freight-shipped. ⚠️ HELD: no OE or NAGS number verified yet for this position. HELD — OE number NOT verified in the 2026-12-27 catalog session (the DreamShop back-glass diagram was not read). File under EXISTING partId rear-window-glass as a grey HELD entry. Do NOT infer a 73121-prefix number. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: "sunroof-glass", make: "Acura", model: "TLX", y0: 2015, y1: 2020,
+title: "Sunroof Glass Panel — 2015–2020 Acura TLX (HELD)",
+oemBrand: "Acura", oemPart: "Sunroof Glass Panel - number HELD",
+rows: [
+{ brand: "Acura OEM (used)", part: "Sunroof Glass Panel - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: Honda DreamShop roof-glass group for 2015-2020 TLX. No number printed until a primary catalog page is read. ⚠️ HELD: moonroof fitted, glass panel number not yet verified. HELD — TLX carries a power moonroof, but the glass panel OE number was NOT verified in the 2026-12-27 catalog session. File under EXISTING partId sunroof-glass as a grey HELD (option-fitted) entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
 }
-], [684,685,686,687,3769,3770,3771,3772,3773,3774,3775,3776,3777,3778,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516,9517,9518,9519,9520,9521,9522,9523,9524,45540,45541,45542,45543,45544,45545,45546,45547,45548,45549]);
+], [684,685,686,687,3769,3770,3771,3772,3773,3774,3775,3776,3777,3778,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516,9517,9518,9519,9520,9521,9522,9523,9524,45530,45531,45532,45533,45534,45535,45536,45537,45538,45539,50695,50696,50697,50698,50699,50700,50701,50702,50703]);

@@ -57,7 +57,7 @@ url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2014+Acura+MDX+Spark+Plugs+VFXUHC22FG+DENSO&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6. The MDX factory owner\'s manual specifies <b>NGK DILZKR7B11G</b> — Acura <b>12290-R9P-A01</b> (NGK stock 95350); DENSO\'s own cross catalog ties this OEM number to its VFXUHC22FG. The NGK row is the factory plug itself, so it is first pick. Mind the <b>G</b> suffix — DILZKR7B11GS is a different plug.'
 },
@@ -69,7 +69,7 @@ rows: [
 { brand: 'NGK', part: 'DILZKR7B11G', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Acura+MDX+Spark+Plugs+VFXUHC22FG+DENSO&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/126049088924?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -103,7 +103,7 @@ url: 'https://www.ebay.com/itm/176269289420?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: 'MANN-FILTER', part: 'C 28 035', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/267595066280?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WA9834', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9834+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Kia+Sportage+Engine+Air+Filter+WA9834+WIX&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter in the engine airbox. The Purflux (FRAM-group) maker catalog lists Kia <b>28113-D3300</b> for the Sportage IV with both US engines — one element for the whole 2017–2022 run.'
 }
@@ -130,7 +130,7 @@ note: 'The upgraded odor-and-allergen element. Volkswagen\'s 2021 Tiguan chart l
 { label: 'Harmful-substance (charcoal) filter', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-653',
 rows: [
 { brand: 'Volkswagen (OEM)', part: '5Q0-819-653', price: 'See today’s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-653+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2019+Volkswagen+Tiguan+Cabin+Air+Filter+5Q0-819-653+Volkswagen&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 note: 'The charcoal harmful-substance element — the premium option in Volkswagen\'s own chart for this car.' }
 ]
@@ -479,9 +479,9 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-76020', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Crown+Cabin+Air+Filter+87139-76020+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Crown+Cabin+Air+Filter+CF12157+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300945878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -495,9 +495,9 @@ rows: [
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-76020', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Crown+Hybrid+MAX+Cabin+Air+Filter+87139-76020+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+Cabin+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Toyota+Crown+Hybrid+MAX+Cabin+Air+Filter+CF12157+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/147300945878?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Manual p.429: front and rear <b>disc-type self-adjusting brakes</b>, audible wear indicators heard in motion whether pedal depressed or not. Rear pad/FMSI/rotor numbers not printed and HELD by VIN — <b>QX50 D2191/D4060-5NA0A NOT borrowed</b>. Parking brake uses shoes (next entry). Price axle set. Grey rows.'
 }
 ], [11103,11833]);
-RPF_REGISTER("g|1012", [
+RPF_REGISTER("g|1011", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Lexus RX 500h (Unleaded Only; Octane Table HELD)',
@@ -1086,7 +1086,7 @@ rows: [
 companion: 'Manual p.240: tank opening <b>only accommodates the special nozzle on unleaded fuel pumps</b>; pressurized tank needs several seconds after opener switch, finish within <b>30 minutes</b> or internal valve closes and fuel may overflow, do not top off. Octane/ethanol tables pp.566/575 were not retrieved and are HELD — do not borrow RX 500h premium requirement or other years. Grey rows.'
 }
 ], [11533,11588]);
-RPF_REGISTER("g|1093", [
+RPF_REGISTER("g|1092", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (2.7L Turbo, DEX-COOL, 12.4 qt)',
@@ -1108,7 +1108,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>12.4 qt (11.8 L)</b>. P.354 L3B <b>own automatic coolant service-fill/air-removal</b> (charger, service mode, accelerator+brake, about 15 min); p.356 2.7L shuts down automatically on ENGINE OVERHEATED STOP ENGINE. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12063,12209]);
-RPF_REGISTER("g|1160", [
+RPF_REGISTER("g|1159", [
 {
 partId: 'transmission-fluid-manual', make: 'Cadillac', model: 'CT5', engine: '6.2L V8 LT4 (V-Series Blackwing)', y0: 2025, y1: 2025,
 title: 'Manual Transmission Fluid — 2025 Cadillac CT5-V Blackwing 6-Speed (DEXRON III ATF)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: 'Manual p.375: <b>manual transmission — DEXRON III Automatic Transmission Fluid</b>. 6-speed manual (plate code 6 p.377) takes neither gear oil nor HP/ULV. P.302 check not necessary absent leak; p.372 severe <b>45,000 mi</b> if equipped. Capacity/gearbox/clutch/seals HELD. Grey rows.'
 }
 ], [12453,12604]);
-RPF_REGISTER("g|1273", [
+RPF_REGISTER("g|1272", [
 {
 partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Head Gasket Set — 2025 Honda CR-V 1.5L Turbo',
@@ -1152,7 +1152,7 @@ rows: [
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
 ], [13544,13790]);
-RPF_REGISTER("g|1901", [
+RPF_REGISTER("g|1900", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24524,24835]);
-RPF_REGISTER("g|1905", [
+RPF_REGISTER("g|1904", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read first-hand this run prints an air element number for either 2022 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2022; how many elements a 2022 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24604,24805]);
-RPF_REGISTER("g|1915", [
+RPF_REGISTER("g|1914", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Oil Drain Plug — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
@@ -1279,8 +1279,8 @@ url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
 sizeNote: '2026-12-24: TEQSPORT stainless magnetic plug $14.99 leads GoldPlug AP03 at $22.00 (sale, reg. $25.99); Amazon M12x1.25 magnetic options exist (e.g. ASIN B0B5DH6DYN, explicitly cross-referencing 90341-12012) but no Amazon price was captured in search data - do not quote one. <b>Value record (2026-12-24):</b> thread verified from the factory plug number 90341-12012 = M12x1.25 - the same plug number as the Gen 3 Prius entry, whose Votex DP006 and Gold Plug AP-03 Amazon rows were verified in the 2026-12-24 magnetic rollout. Unmonetized direct-store benchmarks seen 2026-12-24: TEQSPORT stainless M12x1.25 $14.99, Gold Plug AP03 $22.00. A no-name Amazon magnetic plug (ASIN B0B5DH6DYN) was seen but is not stocked - house brand floor.',
 companion: 'Aftermarket-only part type (Toyota offers no OE magnetic plug; the headline number is the factory plug the magnetic unit replaces). Thread discipline per instruction: rows are stocked ONLY in the verified OE thread M12 x 1.25 (from OE plug 90341-12012 - see oil-drain-plug entry). GoldPlug\'s own catalog confirms AP03 (M12x1.25, 15mm hex, SW03 washer included) services Toyota 90341-12012/90341-A0007; TEQSPORT\'s stainless neodymium plug likewise lists 90341-12012/12023/A0007 and M12x1.25 fitment. Held because the part type itself has no primary Toyota number - the thread and crosses are verified, the part is aftermarket.'
 }
-], [25286,25291,26641,29103,33445,33446]);
-RPF_REGISTER("g|2004", [
+], [25286,25291,26641,29103,33437,33438]);
+RPF_REGISTER("g|2003", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1312,7 +1312,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29774,29980,30195]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2171", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Exhaust Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1333,4 +1333,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no exhaust manifold gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36268,39108]);
+], [36258,39098]);

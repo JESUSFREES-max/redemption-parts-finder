@@ -7,7 +7,7 @@ rows: [
 { brand: 'ACDelco (OEM)', part: 'A3240C', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CA12260', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2021+GMC+Terrain+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Panel filter — ACDelco <b>A3240C</b> (GM 84390002) from the genuine Terrain manuals, 2021–2024. FRAM\'s CA12260 crosses this GM number as well as the earlier one. <b>Trap:</b> 2018–2020 Terrains take A3226C despite retailer "fits all years" claims.'
 },
@@ -21,7 +21,7 @@ url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "GM (OEM)", part: "84390002", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/267664906376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12260", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Chevrolet+Equinox+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10771", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/125877184883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -37,7 +37,7 @@ url: 'https://www.ebay.com/itm/366507331345?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "GM (OEM)", part: "84390002", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/267664906376?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "FRAM", part: "CA12260", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12260+Engine+Air+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2025+Chevrolet+Equinox+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WA10771", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/125877184883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -565,7 +565,7 @@ rows: [
 companion: 'Spec entry — verified system context for 2026 (subaru.com 2026 BRZ Compare Specs and the 2026 Getting Started Guide, both read first-hand this run): the windshield washer tank sits in the engine compartment layout, and the wipers are <b>two-speed with variable-intermittent mode and a mist feature</b> across the range. No Subaru bottle number or reservoir capacity was verified in the 2026 sources read this run, so none is claimed. Use automotive windshield washer fluid with freeze protection matched to your region; plain water alone freezes and can split the reservoir and lines. Grey rows.'
 }
 ], [10946,19419,22782]);
-RPF_REGISTER("g|1096", [
+RPF_REGISTER("g|1095", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (2.7L Turbo, 87 Octane, No E85 Sticker Rule)',
@@ -747,7 +747,7 @@ rows: [
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel section (p.304) prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 87 or greater</b>; TOP TIER Detergent Gasoline recommended; no yellow-sticker E85 route exists for the 2.7L — <b>no E85, max 15% ethanol</b> on a non-FlexFuel truck (pp.304-305). <b>EPA gate:</b> EPA FuelEconomy.gov\'s 2024 Standard Pickup Trucks 2WD class page lists the 2024 GMC Sierra 2WD 2.7L 8-spd at <b>20 MPG combined (18 city / 22 hwy)</b> and a second 2.7L configuration at 19 combined (17/21) — configuration splits exist, so no single MPG is headlined as universal. Tank (manual pp.436-437): <b>24.0 gal standard/short box, 28.3 gal long box</b>. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
 }
 ], [12066,12212,12352,12384,12416,12557,12626,12659,12682,12715,12744,12881,12968,17911,18211,20492,22819,25001]);
-RPF_REGISTER("g|1385", [
+RPF_REGISTER("g|1384", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Volkswagen ID.4 (Same Length And Design Only) — Sizes HELD',
@@ -769,7 +769,7 @@ rows: [
 companion: 'The 2025 UX 300h Owner Manual pages read in this run print <b>no front wiper blade lengths or numbers</b> — HELD for 2025 (the wiper replacement pages were not among the pages verified first-hand before the read window closed; see the research notes). No length is borrowed from the UX 200/250h books or from retailer fitment charts — measure both blades on the exact car. Grey rows.'
 }
 ], [14628,14780]);
-RPF_REGISTER("g|1656", [
+RPF_REGISTER("g|1655", [
 {
 partId: 'fuel-tank', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Ford F-250 Super Duty (Gas 34 gal / 48 gal at 176-in Wheelbase; Diesel 29 / 34 / 48 gal by Wheelbase, Verified for 2026 in the 2026 Owner\'s Manual and Ford Media Specifications)',

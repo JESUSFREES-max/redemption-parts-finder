@@ -147,7 +147,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 { brand: "ACDelco", part: "PF63", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12707246", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12707246+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Chevrolet+Express+Oil+Filter+12707246+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/375522297176?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -163,7 +163,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 { brand: "ACDelco", part: "PF63", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12707246", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12707246+Oil+Filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+GMC+Savana+Oil+Filter+12707246+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/375522297176?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -520,7 +520,7 @@ rows: [
 { brand: 'NGK', part: '92315 (SILZKR7E11)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/298679663853?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Kia (OEM)', part: '18849-11070', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+18849-11070+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2017+Kia+Sportage+Spark+Plugs+18849-11070+Kia&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium. Kia <b>18849-11070</b> is the NGK <b>SILZKR7E11</b> (stock 92315), gap 0.044 in. <b>2.4L ONLY</b> — the 2.0L Turbo takes a different plug (see the Sportage 2.0L Turbo entry).'
 },
@@ -645,9 +645,9 @@ rows: [
 { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: 'IXEH22TT', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Nissan+Frontier+Spark+Plugs+IXEH22TT+DENSO&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'NGK', part: 'DF7H-11B (1317)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Nissan+Frontier+Spark+Plugs+DF7H-11B+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, gap 0.043 in (1.1 mm). The 2022 and 2025 Frontier owner\'s manuals specify <b>FXE22HR-11</b> for the 3.8L VQ38DD — a DENSO-type plug; DENSO\'s catalog lists IXEH22TT as its Iridium TT cross, and NGK\'s DF7H-11B (stock 1317) crosses the same application. The older 4.0L Frontier plugs do NOT carry over.'
 },
@@ -659,9 +659,9 @@ rows: [
 { brand: "DENSO", part: "FXE22HR-11", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/298639302410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "DENSO", part: "IXEH22TT", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Nissan+Pathfinder+Spark+Plugs+IXEH22TT+DENSO&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "NGK", part: "DF7H-11B (1317)", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2022+Nissan+Pathfinder+Spark+Plugs+DF7H-11B+NGK&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 6, iridium, gap 0.043 in (1.1 mm). Nissan\'s Pathfinder owner\'s manuals (2022 through 2025, read directly) specify <b>FXE22HR-11</b> for the 3.5L VQ35DD — a DENSO-type plug; DENSO\'s IXEH22TT is its Iridium TT cross and NGK\'s DF7H-11B (stock 1317) crosses the same type. <b>Trap:</b> some guides quote a 0.044 in gap — Nissan\'s manuals say 0.043 in. Nissan\'s boxed part number for this plug is not printed until a Nissan catalog confirms it.'
 },
@@ -757,7 +757,7 @@ url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Chevrolet+Equinox+Spark+Plugs+12683541+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-156</b> (GM 12683541) from the genuine 2023 and 2024 Equinox manual tables. <b>Traps:</b> 41-153 ended in 2019; 41-125 was the old 2.0L plug.'
 },
@@ -771,7 +771,7 @@ url: 'https://www.ebay.com/itm/147300949412?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco", part: "41-156", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/237116256822?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12683541", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12683541+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2025+Chevrolet+Equinox+Spark+Plugs+12683541+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.024–0.028 in preset — do not re-gap; 60,000-mile interval confirmed in the genuine 2026 manual for the LSD engine. ACDelco <b>41-156</b> (GM 12683541) carries over from the LSD manual tables; NGK 91970 is the verified cross for this exact GM plug number. <b>Traps:</b> 41-153 and 41-125 never reach this generation.'
 }
@@ -842,7 +842,7 @@ url: 'https://www.ebay.com/itm/398123366995?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+Chevrolet+Colorado+Spark+Plugs+12688094+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.026–0.030 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine 2023 and 2024 Colorado manual tables; the 2025–2026 scope rests on the unchanged 2.7L engine and gap spec (those manuals no longer print the plug number). <b>Traps:</b> plain 41-106 (no -IP) is a different plug; 41-115/41-130 were the old truck\'s plugs.'
 },
@@ -856,7 +856,7 @@ url: 'https://www.ebay.com/itm/398123366995?mkcid=1&mkrid=711-53200-19255-0&site
 { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
 url: 'https://www.ebay.com/itm/820126560958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: "GM (OEM)", part: "12688094", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12688094+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2023+GMC+Canyon+Spark+Plugs+12688094+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 4, iridium, gap 0.026–0.030 in preset — do not re-gap; 60,000-mile interval. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine 2023 and 2024 Canyon manual tables; the 2025–2026 scope rests on the unchanged 2.7L engine and gap spec (those manuals no longer print the plug number). <b>Traps:</b> plain 41-106 (no -IP) is a different plug; 41-115/41-130 were the old truck\'s plugs.'
 },
@@ -1062,7 +1062,7 @@ rows: [
 ],
 companion: 'Genuine Toyota 90430-12031 \'Gasket (for oil pan drain plug)\' - it appears in the PartSouq EPC cylinder-block diagram alongside the 90341 drain plug and in the genuine 5VZ kit contents (oil filter and gasket list). Single-use crush gasket: replace at EVERY oil change; reusing it is the standard cause of a weeping drain plug. Fits the M12x1.25 plug on all three engines. No verified specific listing was verified for this entry yet - grey rows.'
 }
-], [2337,2342,4259,4325,4628,4644,5532,5533,6940,25416,25468,33447]);
+], [2337,2342,4259,4325,4628,4644,5532,5533,6940,25416,25468,33439]);
 RPF_REGISTER("g|439", [
 {
 partId: 'engine-air-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
@@ -1201,7 +1201,7 @@ rows: [
 companion: 'Spec entry — read from the G22 books themselves: the <b>2022 4 Series Owner\'s Manual</b> (p.349–350) allows <b>BMW Longlife-01 FE, Longlife-14 FE+ and Longlife-17 FE+</b> at SAE 0W-20 / 0W-30, while the <b>2025 manual</b> (p.322) lists <b>Longlife-17 FE+ only</b> — LL-17 FE+ 0W-20 is the one spec correct for every year here, and the grade on the engine-compartment label governs. <b>Capacities, disclosed honestly:</b> no G22 owner\'s manual prints an oil capacity at all, so these are the best-supported service fills from oil-catalog data, NOT BMW figures — <b>430i (B48/B46) about 5.25 L (5.5 US qt)</b> and <b>M440i (B58) about 6.5 L (6.9 US qt)</b>, both with filter; fill short and finish on the electronic level measurement (no dipstick). <b>Conflict disclosed:</b> a 0W-12 / LL-22 FE++ spec is marketed for 2025+ updated-engine cars, but the 2025 US manual read for this entry says LL-17 FE+ — on a 2025 car the filler label and your manual govern, and never back-apply 0W-12 to a 2021–2024 car. Filters: 11428575211 (430i) and 11427826799 (M440i), both already in this catalog. No verified specific listing yet — grey rows.'
 }
 ], [4077,4098,5769]);
-RPF_REGISTER("g|1016", [
+RPF_REGISTER("g|1015", [
 {
 partId: 'transmission-fluid', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Transmission Fluid \u2014 2025 NX 350h (Toyota Genuine ATF WS, 4.2 qt)',
@@ -1233,7 +1233,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM08082U, hybrid transmission section, read first-hand this run via faithful reproductions) lists fluid type <b>Toyota Genuine ATF WS</b> at a reference capacity of <b>4.2 qt. (4.0 L)</b>, with the book notice that any other fluid type may cause abnormal noise, vibration or damage, and that replacement is dealer work. The transmission itself is the ECVT verified in the complete-transmission entry. <b>Capacity trap:</b> the early XL40 books (2021-2023) print 4.6 qt. for this unit — the 2026 figure is 4.2 qt., and the old figure is expressly not carried. Capacity is a total reference quantity, NOT a drain-and-fill amount. Grey rows.'
 }
 ], [11567,14971,18985]);
-RPF_REGISTER("g|1049", [
+RPF_REGISTER("g|1048", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Wiper Blades — 2024 Ford F-350 (Motorcraft WW-2248-A, All Engines)',
@@ -1255,7 +1255,7 @@ rows: [
 companion: 'Manual Motorcraft Parts pp.523-525: diesel, 6.8L and 7.3L tables all list <b>WW-2248-A</b> windshield wiper blade(s). No separate rear blade printed in tables read. Length HELD rather than decoded from part number. Grey rows.'
 }
 ], [11722,11770]);
-RPF_REGISTER("g|1126", [
+RPF_REGISTER("g|1125", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Trailblazer (1.2L Turbo, SAE 0W-20 dexos1, 4.2 qt)',
@@ -1307,7 +1307,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual states <b>use SAE 0W-20 viscosity grade engine oil</b> and <b>full synthetic engine oils that meet the dexos1 specification</b> (Selecting the Right Engine Oil, p.216; ACDelco dexos1 full synthetic recommended, Recommended Fluids p.293), and Capacities (p.296) print <b>4.2 qt (4.0 L) with filter</b> for the 1.2L. Change oil AND filter on the Oil Life System, at least once a year and within 600 mi of the message (schedule p.289); no additives or flushes (p.216). <b>Trap:</b> the 2020-2024 GX 1.2L took 5W-30 — that grade died with the LIH engine. The oil FILTER number is its own held entry. Grey rows.'
 }
 ], [12262,12408,12711,20532,20616]);
-RPF_REGISTER("g|1339", [
+RPF_REGISTER("g|1338", [
 {
 partId: 'wiper-blades-rear', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Rear Wiper Blade — 2025 Mazda CX-5 2.5L (Length Not Printed, Held)',
@@ -1349,7 +1349,7 @@ rows: [
 companion: '<b>No rear blade length or number is printed</b> in the 2025 book pages read — the Specifications chapter prints no wiper sizes at all. Length is HELD, matched to the blade coming off the car; retailer size charts for this car conflict in the live catalog\'s earlier research and no chart length is republished here as 2025-verified. Grey rows.'
 }
 ], [14115,14132,14251,14269]);
-RPF_REGISTER("g|1459", [
+RPF_REGISTER("g|1458", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 BMW X7 xDrive40i (LCI B58 Cartridge — Number HELD, Order by VIN)',
@@ -1381,7 +1381,7 @@ rows: [
 companion: 'HELD for 2024, exactly as the live catalog already holds this number for the LCI car in every other year. The 2024 xDrive40i is the <b>LCI (facelift) B58</b> car: the pre-LCI cartridge <b>11428583898</b> is verified in this catalog for the 2019-2022 X7 xDrive40i only, the 2024 book prints no filter number, and no primary source read this run names the LCI cartridge for this car — so <b>no number is headlined rather than borrowed across the facelift</b>. Order by VIN and match the element removed. <b>Fence:</b> the S68 V8 cartridge question (held in its own entry above, under the ecs23 flag) is a different filter on a different engine — nothing crosses. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15479,15700,25027]);
-RPF_REGISTER("g|1731", [
+RPF_REGISTER("g|1730", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1423,7 +1423,7 @@ rows: [
 companion: '<b>Held honestly:</b> no stabilizer link number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Front and rear links differ; confirm by end and VIN. Aggregator stabilizer-bar diameters for this car are not verification and are not published. Grey rows are placeholders only.'
 }
 ], [20903,20942,21069,21240]);
-RPF_REGISTER("g|1779", [
+RPF_REGISTER("g|1778", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Optiq (Also Cools the High-Voltage Battery — Verified in the 2026 Owner Manual; Number HELD)',
@@ -1466,7 +1466,7 @@ rows: [
 companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> EPA FuelEconomy.gov lists the 2025 car as all-electric (Auto A1, Electricity) — its compressor is an electric high-voltage unit, never a belt-driven compressor from a gas Toyota. <b>Carried, labelled:</b> the live 2026 bZ4X layer records, from the Toyota USA release, a heat pump system serving both heating and air-conditioning, and the live 2024 bZ4X entry likewise treats this as a heat-pump EV system — carried as corroboration only, never as a 2025 source; a Solterra compressor is a different car\'s part until Toyota service data proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22151,22229,22347,25711]);
-RPF_REGISTER("g|1968", [
+RPF_REGISTER("g|1967", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor (Upstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1488,7 +1488,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - proven by signal/heater testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26446,27528]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'sunroof-motor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
 title: 'Sunroof Motor — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
@@ -1539,4 +1539,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the S550 Mustang has no factory sunroof - there is no sunroof motor. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34483,37697,39228,45162,45488]);
+], [34475,37687,39218,45152,45478]);

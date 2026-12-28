@@ -69,7 +69,7 @@ title: 'Spark Plugs — 2020–2022 Ford F-250/F-350 Super Duty (6.2L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-526',
 rows: [
 { brand: "Motorcraft", part: "SP-526", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-526+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Ford+F-250+Super+Duty+Spark+Plugs+SP-526+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.041–0.047 in. The 6.2L Motorcraft table in all three manuals (2020–2022) lists <b>SP-526</b>. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 },
@@ -79,7 +79,7 @@ title: 'Spark Plugs — 2020–2022 Ford F-250/F-350 Super Duty (6.2L V8)',
 oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-526',
 rows: [
 { brand: "Motorcraft", part: "SP-526", price: "See today's price", where: "eBay",
-url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-526+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/sch/i.html?_nkw=2020+Ford+F-350+Super+Duty+Spark+Plugs+SP-526+Motorcraft&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
 companion: 'Set of 8, gap 0.041–0.047 in. The 6.2L Motorcraft table in all three manuals (2020–2022) lists <b>SP-526</b>. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
 }
@@ -562,7 +562,7 @@ rows: [
 companion: 'Brake system 5-25: <b>Electronic Parking Brake</b> — pull switch with pedal depressed to apply, EPB applies automatically if AUTO HOLD is on when the vehicle is turned off, releases automatically shifting P/N to R/D with engine on and pedal depressed. Click or electric brake motor whine is normal. Do not operate while moving except emergency; driving with EPB applied causes excessive pad and rotor wear. Rear-brake service mode procedure and actuator/caliper numbers HELD — do not force pistons on owner-book evidence. Grey rows.'
 }
 ], [11260,11291]);
-RPF_REGISTER("g|1078", [
+RPF_REGISTER("g|1077", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Ford F-150 (Per-Engine Sections pp.499-508; Viscosity/Capacity HELD)',
@@ -594,7 +594,7 @@ rows: [
 companion: '<b>Conflict disclosed, nothing settled:</b> the Ford 2026 Technical Specifications sheet prints <b>oil capacity/grade as 6 quarts for BOTH engines and names no grade at all</b> — yet this catalog verified from the Ford 2024 Transit manual that the PFDi sump is 12.0 US qt of 5W-30 against the EcoBoost 6.0 qt, and the same 2026 sheet demonstrably repeats older coolant figures (see the coolant entry), so it cannot referee a fill quantity. Dealer pages claiming 2026 figures were NOT used as verification. Viscosity, WSS specification and both capacities <b>HELD</b> until the 2026 manual oil pages are read — underfilling a 12-quart sump on an editorial sheet is exactly the harm to avoid. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12029,12320,22689]);
-RPF_REGISTER("g|1253", [
+RPF_REGISTER("g|1252", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Brake Booster — 2025 Hyundai Palisade (Design Held)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> booster specification can split by option content; diagnose the booster against the master cylinder and vacuum/electric assist fitted to YOUR truck and confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13418,14345,14480,14515,14560,14590,17617,20894,20933,21063,21231,21935,22010,22141,22182,22508,22548,22588,25675]);
-RPF_REGISTER("g|1284", [
+RPF_REGISTER("g|1283", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Tie Rod Ends — 2025 Toyota Tacoma',
@@ -808,7 +808,7 @@ rows: [
 companion: 'Named outright in main item B pp.427-428 with the steering gearbox and boots. Inner vs outer, side and thread details not printed and HELD — never one vague tie rod listing. Boots and alignment in the job audit. Grey rows.'
 }
 ], [13611,13640]);
-RPF_REGISTER("g|1336", [
+RPF_REGISTER("g|1335", [
 {
 partId: 'transmission-filter', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Mazda CX-5 2.5L (Serviceability Not Printed)',
@@ -850,7 +850,7 @@ rows: [
 companion: 'The owner book prints turbo transaxle fluid quality (p.10-64) and capacity (p.10-65) but <b>no owner-serviceable filter, pan or gasket and no fluid-change interval</b> in the pages read — filter serviceability is <b>NEEDS CONFIRMATION</b> from Mazda service information before any filter kit is sold. The non-turbo car\'s 2025 fluid change (ATF A7) is a non-turbo fact and is never copied onto the turbo car, which stays ATF FZ. Grey rows.'
 }
 ], [14106,14123,14242,14260]);
-RPF_REGISTER("g|1352", [
+RPF_REGISTER("g|1351", [
 {
 partId: 'engine-mount', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Mounts — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Position/VIN)',
@@ -912,7 +912,7 @@ rows: [
 companion: '<b>Held honestly:</b> no engine-mount part number for either V8 in the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed for any position. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Specifications, p.412), read first-hand this run, scopes this truck\'s gasoline engines as the <b>5.3L V8 (L84), VIN code D, and the 6.2L V8 (L87), VIN code L</b> — two different engines, so never assume mounts cross between them; confirm by position, engine and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same mount numbers on this same basis; carried as corroboration only. Do NOT borrow a Tahoe/Suburban or Silverado/Sierra mount number for this truck until a GM source ties it to the 2025 Yukon by engine and VIN. Grey rows are placeholders only.'
 }
 ], [14200,14233,20612,20853,25622,25645]);
-RPF_REGISTER("g|1355", [
+RPF_REGISTER("g|1354", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'High-Pressure Fuel Pump — 2025 Kia Sportage 2.5L Gas (Needs Confirmation)',
@@ -1014,7 +1014,7 @@ rows: [
 companion: '<b>Held honestly:</b> no high-pressure fuel pump part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this engine family uses direct injection with a cam-driven high-pressure pump alongside the in-tank module (the live 2025 fuel-pump entry, batch 1311, carries the tank split 23.6 gal Base / 27.8 gal MAX, manual p.188); confirm by VIN — no F-150 pump number is borrowed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14232,17645,17646,20772,20880,20919,21012,22041,25621,25690]);
-RPF_REGISTER("g|1630", [
+RPF_REGISTER("g|1629", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Chevrolet Silverado 2500HD Duramax (22,500 Miles / 2 Years / DIC Message — Number HELD, Interval Verified for 2026 in the 2026 Duramax Supplement)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19615,19783]);
-RPF_REGISTER("g|1987", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -1287,8 +1287,8 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-28 Venue 2020-2025 research, batches 2460-2464). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, manual/clutch (2020 base trim), brake-drum and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27724,27937,28195,28408,29009,29412,29596,30407,34147,34549,37748,38221,40364,41576,43895,45395,45731,46054,47627,47926,48523,49100,49327,49634,50551]);
-RPF_REGISTER("g|2006", [
+], [27724,27937,28195,28408,29009,29412,29596,30407,34139,34541,37738,38211,40354,41566,43885,45385,45721,46044,47617,47916,48513,49090,49317,49624,50541]);
+RPF_REGISTER("g|2005", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
@@ -1330,7 +1330,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29851,30513,30894,31110]);
-RPF_REGISTER("g|2176", [
+RPF_REGISTER("g|2175", [
 {
 partId: 'transmission-fluid-manual', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Manual Transmission Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1681,4 +1681,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> no manual-transmission Bronco Sport was sold in the US for this generation (8-speed automatic only) - there is no manual transmission fluid. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36299,36584,36859,38217,38530,38840,39143,39447,39760,40058,40360,40670,40968,41270,41572,41871,42170,42462,42747,43035,43320,43591,43891,44197,44807,45726,46373,47007,47316,47623,47922,48224,48813,49930,50235]);
+], [36289,36574,36849,38207,38520,38830,39133,39437,39750,40048,40350,40660,40958,41260,41562,41861,42160,42452,42737,43025,43310,43581,43881,44187,44797,45716,46363,46997,47306,47613,47912,48214,48803,49920,50225]);
