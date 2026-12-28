@@ -1551,8 +1551,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Yukon has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904,51221,51540,51866,52193,52515]);
+], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904,51221,51540,51866,52193,52515,52829]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,

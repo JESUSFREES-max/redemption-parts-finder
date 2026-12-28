@@ -1322,5 +1322,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no inverter water pump. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Inverter Water Pump \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 has no hybrid inverter cooling circuit - there is no inverter water pump. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31113,31312,31456,33833,34294,34604,38085,38397,38708,39318,39628,39935,40542,40846,41145,41747,42045,44985,45257,45919,46242,46558,46877,47190,47498,47802,48104,48698,49805,50114,50418,50763,51072,51389,51709,52038,52365]);
+], [31113,31312,31456,33833,34294,34604,38085,38397,38708,39318,39628,39935,40542,40846,41145,41747,42045,44985,45257,45919,46242,46558,46877,47190,47498,47802,48104,48698,49805,50114,50418,50763,51072,51389,51709,52038,52365,52684]);

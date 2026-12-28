@@ -1352,8 +1352,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued diesel Yukon uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler water pump. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued turbo CX-30 uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler water pump. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707,52036,52363]);
+], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707,52036,52363,52683]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
@@ -1499,5 +1509,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-quarter-glass-right', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Right \u2014 2020\u20132024 Mazda CX-30',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-28 CX-30 2020-2024 research, batches 2496-2500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L / 2.5L Turbo), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The turbocharger type is REAL on the 2.5 Turbo and stays HELD, never a blanket negative. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50958,51275,51595,51924,52251,52571]);
+], [50958,51275,51595,51924,52251,52571,52884]);

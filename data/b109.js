@@ -1277,8 +1277,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Yukon is not a hybrid for this generation in the US - there is no hybrid battery pack. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Pack \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CX-30 is not a hybrid for this generation in the US - there is no hybrid battery pack. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567,50906,51223,51542,51868,52195,52517]);
+], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567,50906,51223,51542,51868,52195,52517,52831]);
 RPF_REGISTER("g|2029", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,

@@ -1452,8 +1452,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> all catalogued Sportage engines are gasoline - there are no glow plugs. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2496: Mazda CX-30 2020-2024 whole-car build - 2026-12-28
+{
+partId: 'glow-plugs', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Glow Plugs \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued US CX-30 engines are gasoline - there are no glow plugs. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32356,32458,32558,32660,32762,32864,33067,33170,33278,33386,33831,34818,34925,35108,35147,35259,35367,35475,35690,35798,36128,36426,36716,36973,37748,38344,38656,38963,39576,40181,40490,40793,41092,41398,41697,41995,42293,42583,42871,43439,43707,44017,44322,44629,44936,45204,45540,45866,46189,46505,46824,47137,47445,47752,48052,48351,49248,49550,49752,50062,50365,50713,51019,51656,51985]);
+], [32356,32458,32558,32660,32762,32864,33067,33170,33278,33386,33831,34818,34925,35108,35147,35259,35367,35475,35690,35798,36128,36426,36716,36973,37748,38344,38656,38963,39576,40181,40490,40793,41092,41398,41697,41995,42293,42583,42871,43439,43707,44017,44322,44629,44936,45204,45540,45866,46189,46505,46824,47137,47445,47752,48052,48351,49248,49550,49752,50062,50365,50713,51019,51656,51985,52632]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

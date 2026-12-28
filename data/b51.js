@@ -1227,8 +1227,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Yukon is an SUV with a liftgate - there is no tailgate (truck). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Tailgate (Truck) \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CX-30 is a hatchback with a liftgate - there is no tailgate (truck). (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32599,32701,32803,32905,33108,33217,33325,34864,34968,35047,35192,35306,35414,35522,36049,36642,36912,37971,38283,38595,38902,39204,39515,39822,40120,40424,40732,41031,41332,41636,41934,42522,42805,43094,43378,43641,43956,44261,44568,44870,45464,45800,46123,46439,46758,47071,47379,47686,47986,48285,48582,48875,49375,49688,49996,50299,50604,50945,51262,51911,52238,52558]);
+], [32397,32499,32599,32701,32803,32905,33108,33217,33325,34864,34968,35047,35192,35306,35414,35522,36049,36642,36912,37971,38283,38595,38902,39204,39515,39822,40120,40424,40732,41031,41332,41636,41934,42522,42805,43094,43378,43641,43956,44261,44568,44870,45464,45800,46123,46439,46758,47071,47379,47686,47986,48285,48582,48875,49375,49688,49996,50299,50604,50945,51262,51911,52238,52558,52871]);
 RPF_REGISTER("g|2137", [
 {
 partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

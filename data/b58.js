@@ -1183,8 +1183,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> US Yukons for this generation are automatic only - there is no clutch fluid. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Clutch Fluid \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US CX-30s for this generation are automatic only - there is no clutch fluid. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36290,36576,36851,38209,38522,38832,39134,39439,39752,40050,40352,40662,40960,41262,41564,41863,42162,42454,42739,43027,43312,43583,43883,44189,44799,45719,46364,46999,47308,47615,47914,48216,48805,49922,50227,51190,52160,52482]);
+], [31145,36290,36576,36851,38209,38522,38832,39134,39439,39752,40050,40352,40662,40960,41262,41564,41863,42162,42454,42739,43027,43312,43583,43883,44189,44799,45719,46364,46999,47308,47615,47914,48216,48805,49922,50227,51190,52160,52482,52799]);
 RPF_REGISTER("g|2056", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,

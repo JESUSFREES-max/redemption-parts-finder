@@ -1671,8 +1671,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Yukon is an SUV with a liftgate - there is no trunk lid. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Trunk Lid \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CX-30 is a hatchback with a liftgate - there is no trunk lid. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260,51580,52236,52556]);
+], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260,51580,52236,52556,52869]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

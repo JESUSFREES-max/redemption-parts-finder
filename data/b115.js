@@ -990,5 +990,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Yukon is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CX-30 is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544,51870,52197,52519]);
+], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544,51870,52197,52519,52833]);

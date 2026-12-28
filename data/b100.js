@@ -1183,5 +1183,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Yukon automatic transmission is sealed with no service transmission dipstick. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Transmission Dipstick \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 automatic transmission is sealed with no service transmission dipstick. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34838,34944,35116,35166,35280,35388,35496,35711,36268,36829,37586,37886,38186,39108,39415,42139,43561,45056,45354,45690,46016,46340,46654,46974,47286,47593,47890,48195,48487,48782,49899,50203,50516,50851,51166,51802,52131,52459]);
+], [34838,34944,35116,35166,35280,35388,35496,35711,36268,36829,37586,37886,38186,39108,39415,42139,43561,45056,45354,45690,46016,46340,46654,46974,47286,47593,47890,48195,48487,48782,49899,50203,50516,50851,51166,51802,52131,52459,52777]);

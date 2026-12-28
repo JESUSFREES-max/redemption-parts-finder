@@ -1323,8 +1323,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Yukon engines are coil-on-plug - there is no distributor cap & rotor. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 engines are coil-on-plug - there is no distributor cap & rotor. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34345,34656,35909,36234,36524,36803,37553,37854,38152,38464,38775,39073,39380,39695,39994,40295,40606,40905,41207,41509,41806,43261,43532,43827,44133,44440,44741,45028,45319,45655,45981,46305,46619,46939,47252,47559,47857,48161,48454,48748,49038,49198,49497,49865,50171,50482,50817,51132,51767,52096,52425]);
+], [31137,34345,34656,35909,36234,36524,36803,37553,37854,38152,38464,38775,39073,39380,39695,39994,40295,40606,40905,41207,41509,41806,43261,43532,43827,44133,44440,44741,45028,45319,45655,45981,46305,46619,46939,47252,47559,47857,48161,48454,48748,49038,49198,49497,49865,50171,50482,50817,51132,51767,52096,52425,52743]);
 RPF_REGISTER("g|2109", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

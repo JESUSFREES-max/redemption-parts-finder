@@ -1878,8 +1878,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Yukon has four-wheel disc brakes - there is no brake drum. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Brake Drum \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CX-30 has four-wheel disc brakes - there is no brake drum. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,34824,34930,35117,35152,35266,35374,35482,35589,35697,36196,36773,37087,37515,37816,38106,38418,38729,39032,39334,39649,39955,40254,40563,40862,41166,41470,41767,42065,42362,42647,42938,43227,43500,43781,44090,44396,44697,44997,45273,45609,45935,46258,46574,46893,47206,47514,48119,48416,48713,49821,50129,50779,51088,51405,51725,52054,52381]);
+], [32358,32460,32562,34824,34930,35117,35152,35266,35374,35482,35589,35697,36196,36773,37087,37515,37816,38106,38418,38729,39032,39334,39649,39955,40254,40563,40862,41166,41470,41767,42065,42362,42647,42938,43227,43500,43781,44090,44396,44697,44997,45273,45609,45935,46258,46574,46893,47206,47514,48119,48416,48713,49821,50129,50779,51088,51405,51725,52054,52381,52700]);
 RPF_REGISTER("g|2131", [
 {
 partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
@@ -1984,5 +1994,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-glass-right', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Front Door Glass \u2014 Right (Passenger) \u2014 2020\u20132024 Mazda CX-30',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Front Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-28 CX-30 2020-2024 research, batches 2496-2500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L / 2.5L Turbo), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The turbocharger type is REAL on the 2.5 Turbo and stays HELD, never a blanket negative. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50952,51269,51589,51918,52245,52565]);
+], [50952,51269,51589,51918,52245,52565,52878]);

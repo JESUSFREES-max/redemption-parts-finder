@@ -1057,8 +1057,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no ev system coolant. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'EV System Coolant \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 has no hybrid inverter cooling circuit - there is no ev system coolant. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31253,34227,34392,34695,38206,38519,38829,39436,39749,40047,40659,40957,41259,41860,42159,42736,43309,45073,45378,46039,46362,46676,46996,47305,47612,47911,48213,48802,49919,50224,50537,50871,51187,51506,51826,52155,52479]);
+], [31116,31253,34227,34392,34695,38206,38519,38829,39436,39749,40047,40659,40957,41259,41860,42159,42736,43309,45073,45378,46039,46362,46676,46996,47305,47612,47911,48213,48802,49919,50224,50537,50871,51187,51506,51826,52155,52479,52796]);
 RPF_REGISTER("g|2113", [
 {
 partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

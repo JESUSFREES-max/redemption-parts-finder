@@ -1051,8 +1051,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Yukon engines are coil-on-plug - there is no spark plug wire set. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plug-wires', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Spark Plug Wire Set \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 engines are coil-on-plug - there is no spark plug wire set. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31135,31338,35908,36233,36523,36802,37552,37853,38151,38463,38774,39072,39379,39694,39993,40294,40605,40904,41206,41508,41805,43260,43531,43826,44132,44439,44740,45027,45318,45654,45980,46304,46618,46938,47251,47558,47856,48160,48453,48747,49037,49359,49670,49864,50170,50481,50816,51131,51766,52095,52424]);
+], [31135,31338,35908,36233,36523,36802,37552,37853,38151,38463,38774,39072,39379,39694,39993,40294,40605,40904,41206,41508,41805,43260,43531,43826,44132,44439,44740,45027,45318,45654,45980,46304,46618,46938,47251,47558,47856,48160,48453,48747,49037,49359,49670,49864,50170,50481,50816,51131,51766,52095,52424,52742]);
 RPF_REGISTER("g|2035", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1563,8 +1573,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Yukon engines are coil-on-plug - there is no ignition control module. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Ignition Control Module \u2014 2020\u20132024 Mazda CX-30 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued CX-30 engines are coil-on-plug - there is no ignition control module. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31339,34346,35910,36235,36525,36804,37554,37855,38153,38465,38776,39074,39381,39696,39995,40296,40607,40906,41208,41510,41807,43262,43533,43828,44134,44441,44742,45029,45320,45656,45982,46306,46620,46940,47253,47560,47858,48162,48455,48749,49039,49274,49577,49866,50172,50483,50818,51133,51768,52097,52426]);
+], [31339,34346,35910,36235,36525,36804,37554,37855,38153,38465,38776,39074,39381,39696,39995,40296,40607,40906,41208,41510,41807,43262,43533,43828,44134,44441,44742,45029,45320,45656,45982,46306,46620,46940,47253,47560,47858,48162,48455,48749,49039,49274,49577,49866,50172,50483,50818,51133,51768,52097,52426,52744]);
 RPF_REGISTER("g|2133", [
 {
 partId: 'pcv-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
