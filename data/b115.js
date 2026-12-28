@@ -950,5 +950,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Tiguan is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'Hybrid Battery Fan Filter \u2014 2015\u20132022 Chevrolet Colorado (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Colorado is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225]);
+], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544]);

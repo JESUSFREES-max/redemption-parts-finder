@@ -1471,5 +1471,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Tiguan has four-wheel disc brakes - there is no rear brake shoes. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'Rear Brake Shoes \u2014 2015\u20132022 Chevrolet Colorado (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Colorado has four-wheel disc brakes - there is no rear brake shoes. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36199,38111,39035,39958,40257,40566,40865,41169,41473,41770,42068,42365,42650,42941,43230,43503,43786,44093,44400,44700,45000,45278,45614,45940,46263,46578,46898,47211,47518,48122,48419,48716,49004,49824,50132,50782,51092]);
+], [36199,38111,39035,39958,40257,40566,40865,41169,41473,41770,42068,42365,42650,42941,43230,43503,43786,44093,44400,44700,45000,45278,45614,45940,46263,46578,46898,47211,47518,48122,48419,48716,49004,49824,50132,50782,51092,51410]);

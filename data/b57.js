@@ -1060,8 +1060,18 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'Manual Transmission Fluid \u2014 2015\u20132022 Chevrolet Colorado',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Chevrolet/GM source read in this build (2026-12-28 Colorado 2015-2022 research, batches 2476-2480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L I4 / 3.6L V6 / 2.8L Duramax diesel), drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Diesel, turbo, 4WD-driveline, leaf-spring and tailgate types are REAL/scoped on the catalogued trucks, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34140,34393,34696,35969,37740,44494,45380,46040,46677,48509,49086,49394,49710,50872]);
+], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34140,34393,34696,35969,37740,44494,45380,46040,46677,48509,49086,49394,49710,50872,51507]);
 RPF_REGISTER("g|2022", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1502,8 +1512,18 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Tiguan uses electric power steering - there is no hydraulic power steering pump. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'Power Steering Pump \u2014 2015\u20132022 Chevrolet Colorado (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Colorado uses electric power steering - there is no hydraulic power steering pump. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117]);
+], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117,51436]);
 RPF_REGISTER("g|2097", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

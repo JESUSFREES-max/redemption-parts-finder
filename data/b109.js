@@ -1237,8 +1237,18 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Tiguan is not a hybrid for this generation in the US - there is no hybrid battery pack. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'Hybrid Battery Pack \u2014 2015\u20132022 Chevrolet Colorado (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Colorado is not a hybrid for this generation in the US - there is no hybrid battery pack. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567,50906,51223]);
+], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567,50906,51223,51542]);
 RPF_REGISTER("g|2034", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,

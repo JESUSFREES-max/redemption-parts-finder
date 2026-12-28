@@ -1319,5 +1319,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Tiguan has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-radiator', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'Hybrid Inverter Radiator \u2014 2015\u20132022 Chevrolet Colorado (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline/diesel Colorado has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33834,34291,34600,38080,38392,38704,39313,39624,39931,40538,40841,41140,41743,42041,44981,45252,45914,46237,46553,46872,47185,47493,47798,48100,48694,49800,50110,50413,50758,51067]);
+], [31112,31309,31451,33834,34291,34600,38080,38392,38704,39313,39624,39931,40538,40841,41140,41743,42041,44981,45252,45914,46237,46553,46872,47185,47493,47798,48100,48694,49800,50110,50413,50758,51067,51384]);
