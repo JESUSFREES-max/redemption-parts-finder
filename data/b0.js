@@ -1202,8 +1202,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued EcoBoost Edge engines use an air-to-air intercooler - there is no intercooler water pump. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Nissan', model: 'Sentra', y0: 2020, y1: 2025,
+title: 'Intercooler Water Pump \u2014 2020\u20132025 Nissan Sentra (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Sentra engine is naturally aspirated with no intercooler - there is no intercooler water pump. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383,44993,45265,45601,45927,46250,46566,46885,47198,47506]);
+], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383,44993,45265,45601,45927,46250,46566,46885,47198,47506,47810]);
 RPF_REGISTER("g|2087", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,

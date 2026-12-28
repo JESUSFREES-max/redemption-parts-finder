@@ -698,5 +698,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US Edge generation - there is no hybrid battery cooling fan. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Sentra', y0: 2020, y1: 2025,
+title: 'Hybrid Battery Cooling Fan \u2014 2020\u20132025 Nissan Sentra (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Sentra generation - there is no hybrid battery cooling fan. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351,47658]);
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351,47658,47957]);

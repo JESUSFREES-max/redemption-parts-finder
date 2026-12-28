@@ -1028,8 +1028,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US Edge generation - there is no inverter coolant hoses. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Sentra', y0: 2020, y1: 2025,
+title: 'Inverter Coolant Hoses \u2014 2020\u20132025 Nissan Sentra (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Sentra generation - there is no inverter coolant hoses. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894,47207,47515]);
+], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894,47207,47515,47819]);
 RPF_REGISTER("g|2039", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1340,8 +1350,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Edge was automatic only in the US market - there is no clutch kit. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Nissan', model: 'Sentra', y0: 2020, y1: 2025,
+title: 'Clutch Kit \u2014 2020\u20132025 Nissan Sentra (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Sentra was CVT only in the US market - there is no clutch kit. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980,47292,47599]);
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980,47292,47599,47896]);
 RPF_REGISTER("g|2152", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

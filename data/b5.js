@@ -1214,8 +1214,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no EV version was offered on this US Edge generation - there is no reduction gear fluid. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Sentra', y0: 2020, y1: 2025,
+title: 'Reduction Gear Fluid \u2014 2020\u20132025 Nissan Sentra (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no EV version was offered on this US Sentra generation - there is no reduction gear fluid. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059,40671,40969,41271,47008,47317,47624]);
+], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059,40671,40969,41271,47008,47317,47624,47923]);
 RPF_REGISTER("g|2136", [
 {
 partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

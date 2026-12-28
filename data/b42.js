@@ -936,8 +936,18 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Tacoma research, batches 2222-2226). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - 2.7L and 3.5L V6 take different parts for many types, Access Cab vs Double Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Nissan', model: 'Sentra', y0: 2020, y1: 2025,
+title: 'Brake Drum \u2014 2020\u20132025 Nissan Sentra',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-27 Sentra 2020-2025 research, batches 2415-2419). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim (S vs SV vs SR), model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain and sunroof types are REAL on the catalogued cars, trunk types are REAL, and rear brake drum/shoe types are trim-split HELD (base S listings report rear drums, most trims rear disc), never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31942,32670,32772,32874,32976,33080,33185,33293,34019,34317,34627,35876,36497,36989]);
+], [31942,32670,32772,32874,32976,33080,33185,33293,34019,34317,34627,35876,36497,36989,47828]);
 RPF_REGISTER("g|2113", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
