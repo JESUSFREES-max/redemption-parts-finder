@@ -1068,8 +1068,18 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Outlander has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Inverter Coolant Hoses \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Bronco Sport has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894,47207,47515,47819,48120,48714,49822]);
+], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894,47207,47515,47819,48120,48714,49822,50130]);
 RPF_REGISTER("g|2029", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1420,8 +1430,18 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual-transmission Outlander was sold in the US for this generation (CVT only) - there is no clutch kit. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Clutch Kit \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual-transmission Bronco Sport was sold in the US for this generation (8-speed automatic only) - there is no clutch kit. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980,47292,47599,47896,48201,48788,49905]);
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980,47292,47599,47896,48201,48788,49905,50209]);
 RPF_REGISTER("g|2144", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

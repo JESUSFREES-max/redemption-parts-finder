@@ -1660,5 +1660,15 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual-transmission Outlander was sold in the US for this generation (CVT only) - there is no manual transmission fluid. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Manual Transmission Fluid \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual-transmission Bronco Sport was sold in the US for this generation (8-speed automatic only) - there is no manual transmission fluid. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36299,36584,36859,38217,38530,38840,39143,39447,39760,40058,40360,40670,40968,41270,41572,41871,42170,42462,42747,43035,43320,43591,43891,44197,44807,45726,46373,47007,47316,47623,47922,48224,48813,49930]);
+], [36299,36584,36859,38217,38530,38840,39143,39447,39760,40058,40360,40670,40968,41270,41572,41871,42170,42462,42747,43035,43320,43591,43891,44197,44807,45726,46373,47007,47316,47623,47922,48224,48813,49930,50235]);

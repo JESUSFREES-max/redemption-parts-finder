@@ -1279,5 +1279,15 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Outlander has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-radiator', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Hybrid Inverter Radiator \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Bronco Sport has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548,40851,41150,41753,42051,44991,45262,45924,46247,46563,46882,47195,47503,47808,48110,48704,49810]);
+], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548,40851,41150,41753,42051,44991,45262,45924,46247,46563,46882,47195,47503,47808,48110,48704,49810,50120]);

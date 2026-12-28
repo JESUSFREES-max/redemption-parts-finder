@@ -758,8 +758,18 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the gasoline Outlander is not a hybrid (the PHEV is a separate model) - there is no hybrid battery cooling fan. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Cooling Fan \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco Sport is not a hybrid for this generation - there is no hybrid battery cooling fan. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351,47658,47957,48257,48846,49279,49581,49967]);
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351,47658,47957,48257,48846,49279,49581,49967,50270]);
 RPF_REGISTER("g|2117", [
 {
 partId: 'rear-differential-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

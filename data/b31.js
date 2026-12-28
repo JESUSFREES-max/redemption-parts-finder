@@ -1386,8 +1386,19 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no diesel Outlander was sold in the US for this generation - there are no glow plugs. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2455: Ford Bronco Sport 2021-2025 whole-car build - 2026-12-28
+{
+partId: 'glow-plugs', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Glow Plugs \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no diesel Bronco Sport was sold in the US for this generation - there are no glow plugs. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550,45876,46199,46515,46834,47147,47455,47762,48062,48361,49258,49560,49762]);
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550,45876,46199,46515,46834,47147,47455,47762,48062,48361,49258,49560,49762,50072]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -1197,8 +1197,18 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the gasoline Outlander is not a hybrid (the PHEV is a separate model) - there is no hybrid battery pack. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Pack \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco Sport is not a hybrid for this generation - there is no hybrid battery pack. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204,42777,43350,45113,45431,46090,46409,46725,47041,47350,47657,47956,48256,48845,49281,49583,49966]);
+], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204,42777,43350,45113,45431,46090,46409,46725,47041,47350,47657,47956,48256,48845,49281,49583,49966,50269]);
 RPF_REGISTER("g|2038", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,

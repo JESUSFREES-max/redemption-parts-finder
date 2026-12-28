@@ -981,8 +981,18 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Outlander engine is coil-on-plug with no distributor - there is no spark plug wire set. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plug-wires', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Spark Plug Wire Set \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Bronco Sport engines are coil-on-plug with no distributor - there is no spark plug wire set. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784,39082,39389,39704,40003,40304,40615,40914,41216,41518,41815,43270,43541,43836,44142,44449,44750,45037,45328,45664,45990,46314,46628,46948,47261,47568,47866,48170,48463,48757,49047,49369,49680,49874]);
+], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784,39082,39389,39704,40003,40304,40615,40914,41216,41518,41815,43270,43541,43836,44142,44449,44750,45037,45328,45664,45990,46314,46628,46948,47261,47568,47866,48170,48463,48757,49047,49369,49680,49874,50180]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1423,8 +1433,18 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Outlander engine is coil-on-plug with no distributor - there is no ignition control module. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Ignition Control Module \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Bronco Sport engines are coil-on-plug with no distributor - there is no ignition control module. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786,39084,39391,39706,40005,40306,40617,40916,41218,41520,41817,43272,43543,43838,44144,44451,44752,45039,45330,45666,45992,46316,46630,46950,47263,47570,47868,48172,48465,48759,49049,49284,49587,49876]);
+], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786,39084,39391,39706,40005,40306,40617,40916,41218,41520,41817,43272,43543,43838,44144,44451,44752,45039,45330,45666,45992,46316,46630,46950,47263,47570,47868,48172,48465,48759,49049,49284,49587,49876,50182]);
 RPF_REGISTER("g|2142", [
 {
 partId: 'pcv-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

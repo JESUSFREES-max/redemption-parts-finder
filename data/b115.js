@@ -910,5 +910,15 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the gasoline Outlander is not a hybrid (the PHEV is a separate model) - there is no hybrid battery fan filter. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Fan Filter \u2014 2021\u20132025 Ford Bronco Sport (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco Sport is not a hybrid for this generation - there is no hybrid battery fan filter. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305,41907,42206,42779,43352,45115,45433,46092,46411,46727,47043,47352,47659,47958,48258,48847,49280,49582,49968]);
+], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305,41907,42206,42779,43352,45115,45433,46092,46411,46727,47043,47352,47659,47958,48258,48847,49280,49582,49968,50271]);
