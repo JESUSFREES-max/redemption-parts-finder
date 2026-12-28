@@ -1130,5 +1130,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued HR-V engine is timing-chain driven - there is no timing belt. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Hyundai', model: 'Kona', y0: 2018, y1: 2023,
+title: 'Timing Belt Kit \u2014 2018\u20132023 Hyundai Kona (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kona engines are timing-chain driven - there is no timing belt. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948,45216,45552,45878]);
+], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948,45216,45552,45878,46201]);

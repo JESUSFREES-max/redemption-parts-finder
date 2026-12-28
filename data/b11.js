@@ -1090,8 +1090,18 @@ rows: [
 { brand: 'GM Genuine (OEM reference)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Kona', y0: 2018, y1: 2023,
+title: 'Spark Plugs \u2014 2018\u20132023 Hyundai Kona',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Spark Plugs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Spark Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Kona 2018-2023 research, batches 2390-2394). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs 1.6T vs 2.0T N), drivetrain (FWD vs AWD), transmission and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain and turbocharger types are REAL on the catalogued turbo/chain engines, and sunroof types are REAL on the trims equipped with a sunroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11902,27819,27998,29377,30343,31941,34213,37423]);
+], [11902,27819,27998,29377,30343,31941,34213,37423,46312]);
 RPF_REGISTER("g|1317", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,

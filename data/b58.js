@@ -1043,8 +1043,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual transmission was offered on this Malibu generation in the US market - there is no clutch fluid. (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Hyundai', model: 'Kona', y0: 2018, y1: 2023,
+title: 'Clutch Fluid \u2014 2018\u20132023 Hyundai Kona (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission was offered on this US Kona generation - there is no clutch fluid. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172,42464,42749,43037,43322,43593,43893,44199,44809,45729]);
+], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172,42464,42749,43037,43322,43593,43893,44199,44809,45729,46374]);
 RPF_REGISTER("g|2076", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,

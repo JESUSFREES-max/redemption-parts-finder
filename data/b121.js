@@ -887,8 +887,18 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no ev system coolant. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Hyundai', model: 'Kona', y0: 2018, y1: 2023,
+title: 'EV System Coolant \u2014 2018\u20132023 Hyundai Kona (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Kona generation (the Kona Electric is a separate model) - there is no ev system coolant. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967,41269,41870,42169,42746,43319,45083,45388,46049]);
+], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967,41269,41870,42169,42746,43319,45083,45388,46049,46372]);
 RPF_REGISTER("g|2131", [
 {
 partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
@@ -919,5 +929,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the GT Crosstrek uses electric power steering - there is no hydraulic power steering fluid. (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Hyundai', model: 'Kona', y0: 2018, y1: 2023,
+title: 'Power Steering Fluid \u2014 2018\u20132023 Hyundai Kona (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Power Steering Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Kona uses electric power steering - there is no hydraulic power steering fluid. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36129,40972,44508]);
+], [36129,40972,44508,46376]);
