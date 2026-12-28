@@ -212,7 +212,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
 ], [24149,24179]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'dipstick-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Dipstick Tube O-Ring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -234,7 +234,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no engine oil - there is no dipstick tube o-ring (drive-unit oil is catalogued as reduction-gear fluid). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36163,38998]);
-RPF_REGISTER("g|2190", [
+RPF_REGISTER("g|2187", [
 {
 partId: "rear-door-glass-right", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
 title: "Rear Door Glass — Right (Passenger) — 2017–2022 Hyundai Ioniq Hybrid (HELD)",
@@ -273,5 +273,16 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Chevrolet/GM source read in this build (2026-12-28 Colorado 2015-2022 research, batches 2476-2480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L I4 / 3.6L V6 / 2.8L Duramax diesel), drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Diesel, turbo, 4WD-driveline, leaf-spring and tailgate types are REAL/scoped on the catalogued trucks, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2485: Volkswagen Jetta 2019-2024 whole-car build - 2026-12-28
+{
+partId: 'rear-door-glass-right', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Rear Door Glass \u2014 Right (Passenger) \u2014 2019\u20132024 Volkswagen Jetta',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Rear Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Jetta 2019-2024 research, batches 2481-2485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.4L TSI / 1.5L TSI / GLI 2.0L TSI), transmission (automatic vs manual), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing (belt on the EA211 engines, chain on the GLI EA888), turbo, clutch/manual and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50685,50954,51271,51591]);
+], [50685,50954,51271,51591,51920]);

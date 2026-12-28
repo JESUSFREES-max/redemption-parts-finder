@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1119,9 +1119,19 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline/diesel Colorado has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Inverter Coolant Hoses \u2014 2019\u20132024 Volkswagen Jetta (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Jetta has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34136,34300,34610,38092,38404,38715,39325,39635,39941,40549,40853,41152,41753,42051,44990,45264,45926,46249,46565,46884,47197,47505,47809,48110,48704,49812,50120,50425,50770,51079,51396]);
-RPF_REGISTER("g|2025", [
+], [31114,31251,31462,34136,34300,34610,38092,38404,38715,39325,39635,39941,40549,40853,41152,41753,42051,44990,45264,45926,46249,46565,46884,47197,47505,47809,48110,48704,49812,50120,50425,50770,51079,51396,51716]);
+RPF_REGISTER("g|2022", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1493,7 +1503,7 @@ rows: [
 companion: '<b>Verified negative:</b> no manual-transmission Tiguan was sold in the US for this generation - there is no clutch kit. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31142,36264,36550,36826,38182,38495,38805,39104,39411,39725,40024,40324,40636,40935,41236,41539,41835,42135,42428,42714,43001,43287,43558,43857,44163,44771,45686,46336,46970,47282,47589,47886,48191,48778,49895,50199,51162]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

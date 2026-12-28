@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22882,22945,22965]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2182", [
 {
 partId: 'trunk-lid', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Trunk Lid — 2019–2024 Ram 1500',
@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) is a pickup with a tailgate - it has no trunk lid. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
 }
 ], [37291,37430]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2185", [
 {
 partId: "quarter-window-glass-right", make: "Hyundai", model: "Elantra", y0: 2011, y1: 2016,
 title: "Quarter Window Glass — Right — 2011–2016 Hyundai Elantra (HELD)",
@@ -925,5 +925,15 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Chevrolet/GM source read in this build (2026-12-28 Colorado 2015-2022 research, batches 2476-2480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L I4 / 3.6L V6 / 2.8L Duramax diesel), drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Diesel, turbo, 4WD-driveline, leaf-spring and tailgate types are REAL/scoped on the catalogued trucks, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass-right', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Quarter Window Glass \u2014 Right \u2014 2019\u20132024 Volkswagen Jetta',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Jetta 2019-2024 research, batches 2481-2485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.4L TSI / 1.5L TSI / GLI 2.0L TSI), transmission (automatic vs manual), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing (belt on the EA211 engines, chain on the GLI EA888), turbo, clutch/manual and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50675,50681,50693,50710,50956,51273,51593]);
+], [50675,50681,50693,50710,50956,51273,51593,51922]);

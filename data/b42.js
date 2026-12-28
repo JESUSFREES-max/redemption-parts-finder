@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22876,23196]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -978,7 +978,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-28 Venue 2020-2025 research, batches 2460-2464). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, manual/clutch (2020 base trim), brake-drum and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31942,32664,32766,32868,32968,33072,33177,33285,34011,34309,34619,35866,36487,36979,47818,49160,49458,50439]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Banjo Washer (12 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no turbo banjo washer (12 mm). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34181,34595,35839,36169,38386,38698,39005,39618,41134,42623,43478,44364,46547,49794,50407]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2099", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Breather Tube Flange Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

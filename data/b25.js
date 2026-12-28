@@ -361,7 +361,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual states: only use coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b>; antifreeze concentrate proportion <b>minimum 50%</b> (protection to about -35°F / -37°C), <b>maximum 55%</b> (to about -49°F / -45°C). Two circuits, filled separately in that book\'s table: <b>drive system 11.6 US qt (11.0 L) on the 350+, 12.7 US qt (12.0 L) on the 4MATIC models; high-voltage battery 13.7 US qt (13.0 L) on ALL models</b> (the separate AMG EQE 53 table in that book reads the same 12 L drive / 13 L battery). <b>Trim-name flag:</b> those table labels are the PRE-2026 trim names — for 2026 the non-AMG cars are renamed 320+ / 320 4MATIC SUV (see the engine-specs entry), and no 2026 source read this run re-states this table under the new names, so the capacities are carried as the same X294 car\'s figures, not as a 2026 trim-by-trim table. <b>Climate note, carried from the same live-layer manual work:</b> R-1234yf refrigerant only, 1150 ± 10 g on all models, PAG oil 160 ± 10 g — workshop-only, and there is no standalone A/C entry in this layer. <b>Trap:</b> the EQE sedan\'s capacities were never consulted for this entry in the live layer and are not consulted here — every figure is from the EQE SUV\'s own book as carried. Have coolant replaced regularly at a qualified specialist workshop per the manual. Grey rows.'
 }
 ], [24104,24154]);
-RPF_REGISTER("g|1983", [
+RPF_REGISTER("g|1981", [
 {
 partId: 'fuel', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
 title: 'Fuel - 2017 Honda Accord 2.4L (HELD)',
@@ -383,7 +383,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27501,37353]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
 title: 'Engine Air Filter - 2019-2025 Toyota RAV4 (HELD)',
@@ -443,9 +443,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Engine Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Tiguan 2018-2024 research, batches 2471-2475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD 4MOTION), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Engine Air Filter \u2014 2019\u20132024 Volkswagen Jetta',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Engine Air Filter - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Jetta 2019-2024 research, batches 2481-2485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.4L TSI / 1.5L TSI / GLI 2.0L TSI), transmission (automatic vs manual), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing (belt on the EA211 engines, chain on the GLI EA888), turbo, clutch/manual and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30173,30395,31560,34153,34536,51185]);
-RPF_REGISTER("g|2135", [
+], [30173,30395,31560,34153,34536,51185,51822]);
+RPF_REGISTER("g|2132", [
 {
 partId: 'purge-control-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Purge Control Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

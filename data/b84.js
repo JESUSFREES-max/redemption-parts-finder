@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20204,20239]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Diverter Valve (Turbo Bypass) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1052,7 +1052,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no diverter valve (turbo bypass). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31228,33837,34004,34265,34573,35818,36148,38364,38676,38983,39596,41112,42602,43458,44342,49772,50385]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Mobility Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

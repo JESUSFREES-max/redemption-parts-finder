@@ -396,7 +396,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25794,25812]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -428,7 +428,7 @@ rows: [
 companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
 }
 ], [26386,27201,31664]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -680,7 +680,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-28 Civic 2022-2025 research, batches 2435-2439). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.5T GAS vs 2.0L hybrid GAS), body (sedan vs hatchback), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, manual/clutch and sunroof types are REAL on the catalogued cars, and trunk and liftgate types are each REAL on their body style, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,36007,36322,36606,36880,37634,37933,39166,40383,41596,42484,43056,43917,44221,44529,44831,45757,48543,49118]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',
@@ -703,7 +703,7 @@ sizeNote: 'Usually cheaper and less labour to buy regulator+motor assembly than 
 companion: 'Power-window trucks only; manual-window trucks have no motor. Motor is often sold with the regulator (driver motor cross: Toyota 85710-35040 family per aftermarket interchange — held, not verified on a primary Toyota page in this pass). 2-pin motor on aftermarket units. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32912,33760]);
-RPF_REGISTER("g|2177", [
+RPF_REGISTER("g|2174", [
 {
 partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Drive Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

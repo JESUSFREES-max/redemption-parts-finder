@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1322,9 +1322,19 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued turbo-diesel Colorado uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler water pump. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2019\u20132024 Volkswagen Jetta (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued turbo Jetta engines use air-to-air intercoolers with no liquid intercooler circuit - there is no intercooler water pump. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387]);
-RPF_REGISTER("g|2073", [
+], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707]);
+RPF_REGISTER("g|2070", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',
@@ -1386,7 +1396,7 @@ rows: [
 companion: '<b>Verified negative:</b> the engine-specs entry states this engine stayed SOHC with a timing belt through 2025 (belt 14400-R9P-A01 catalogued) - there is no timing chain. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33394,36131,38659,38966,39579,41699]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'ignition-coils', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Ignition Coils — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1408,7 +1418,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no ignition coils. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36121,39071]);
-RPF_REGISTER("g|2195", [
+RPF_REGISTER("g|2192", [
 // Batch 2470: Volkswagen Taos 2022-2025 whole-car build - 2026-12-28
 {
 partId: 'front-door-quarter-glass-right', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
@@ -1439,5 +1449,15 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Chevrolet/GM source read in this build (2026-12-28 Colorado 2015-2022 research, batches 2476-2480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L I4 / 3.6L V6 / 2.8L Duramax diesel), drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Diesel, turbo, 4WD-driveline, leaf-spring and tailgate types are REAL/scoped on the catalogued trucks, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-quarter-glass-right', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Right \u2014 2019\u20132024 Volkswagen Jetta',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Jetta 2019-2024 research, batches 2481-2485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.4L TSI / 1.5L TSI / GLI 2.0L TSI), transmission (automatic vs manual), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing (belt on the EA211 engines, chain on the GLI EA888), turbo, clutch/manual and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50958,51275,51595]);
+], [50958,51275,51595,51924]);

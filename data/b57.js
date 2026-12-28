@@ -820,259 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22035,22068,22109,22144,22192,22332,22381]);
-RPF_REGISTER("g|1944", [
-{
-partId: 'transmission-fluid-manual', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Manual Transmission Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Manual Transmission Fluid — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Manual Transmission Fluid — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Manual Transmission Fluid — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the MERCON ATF record verified in batches 1328-1331 (Motorcraft MERCON XT-2-QDX) covers transmission/transfer case/power steering as read in the Owner Guide, but no manual-transmission-specific fluid entry or capacity for the ZF6 application was separately verified on the face of a primary source read in this build, so no separate number is printed here. Use the transmission-fluid entry for the verified MERCON record. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Manual Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the 6-speed manual version is serviced with manual transmission gear oil per the manual\'s fluid table; the exact grade/part number was not re-verified against that table in this build - check the manual table for the car before filling. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Manual Transmission Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a manual transmission fluid specification entry: this applies only where a manual transmission is fitted; the specified grade was not verified in this build - no spec is printed here; confirm the transmission on the specific car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Manual Transmission Fluid - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> manual transmission fluid applies only to the manual-transmission version of this car; its product number was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Manual Transmission Fluid - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this fluid applies only if the specific car is a manual - its specification was not verified in this build; confirm the transmission fitted before ordering. See the transmission fluid entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Manual Transmission Fluid - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a manual transmission fluid specification was not verified in this build - it applies only to manual-transaxle cars; the grade and capacity are read from the owner manual for this car before any fluid is bought, and automatic cars use the transmission fluid entry instead. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Manual Transmission Fluid - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this car has no manual transmission - it uses a dual-clutch automatic transaxle whose service fluid is covered in the transmission fluid entry; no manual-transmission fluid product applies, and no number is printed here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Manual Transmission Fluid - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> manual-gearbox fluid on this car is specified by the exact gearbox fitted (manual, S tronic and multitronic/CVT versions take different fluids that are NOT interchangeable); no spec or number is printed here - the gearbox code on the car decides it, and the wrong fluid damages the box. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Manual Transmission Fluid - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> manual transmission fluid IS specified for the 6-speed cars (the standard cars and the Type R take their own specified fluid); no product number or capacity was verified in this build, so none is printed - the fluid for the actual transmission is the referee, confirmed by VIN, and fluid is renewed at the service interval or on proven shift-quality evidence after the clutch hydraulics are proven. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Manual Transmission Fluid - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> manual transmission fluid IS used on manual-transmission forms in this range only - this is the same fluid covered under the manual transmission fluid entry, shown here under this part name; no fluid specification was verified in this build, so none is printed - the grade and capacity are taken from the owner manual for the actual vehicle. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Manual Transmission Fluid — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. manual-gearbox trucks (NV3500/NV4500 forms) take the synchromesh fluid specified for that gearbox - the two gearboxes do NOT share one fluid call, so the gearbox fitted is the referee; automatics take their own ATF entry, never this one. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Manual Transmission Fluid — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. manual-gearbox trucks take the synchromesh fluid specified for the gearbox fitted - the manual gearboxes in this range do NOT share one fluid call, so the gearbox fitted is the referee; automatics take their own ATF entry, never this one. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Manual Transmission Fluid — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. manual fluid fits manual trucks only and splits by transmission model; the grade on the case tag is the referee. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Manual Transmission Fluid — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'Manual Transmission Fluid \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
-title: 'Manual Transmission Fluid \u2014 2018\u20132023 Subaru Crosstrek',
-oemBrand: 'Subaru (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Subaru (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Crosstrek GT 2018-2023 research, batches 2359-2363). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.0L FB20 / 2.5L FB25 / Hybrid plug-in hybrid), transmission (CVT vs 6-speed manual - clutch and manual-fluid types are manual only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter types are REAL on the 2019-2023 Crosstrek Hybrid, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
-title: 'Manual Transmission Fluid \u2014 2015\u20132023 Ford Mustang',
-oemBrand: 'Ford (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Ford (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
-title: 'Manual Transmission Fluid \u2014 2016\u20132022 Honda HR-V',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Subaru', model: 'Impreza', y0: 2017, y1: 2023,
-title: 'Manual Transmission Fluid \u2014 2017\u20132023 Subaru Impreza',
-oemBrand: 'Subaru (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Subaru (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Impreza 2017-2023 research, batches 2395-2399). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by body (GK sedan vs GT hatch), transmission (5-speed manual vs Lineartronic CVT) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, clutch/manual-transmission and sunroof types are REAL on the catalogued cars, and trunk-lid (sedan) and liftgate (hatch) types are REAL on their respective bodies, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
-title: 'Manual Transmission Fluid \u2014 2021\u20132025 Hyundai Elantra',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Elantra 2021-2025 research, batches 2425-2429). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs hybrid vs 1.6T N Line vs 2.0T N), trim, transmission, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, clutch/manual and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
-title: 'Manual Transmission Fluid \u2014 2022\u20132025 Honda Civic',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-28 Civic 2022-2025 research, batches 2435-2439). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.5T GAS vs 2.0L hybrid GAS), body (sedan vs hatchback), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, manual/clutch and sunroof types are REAL on the catalogued cars, and trunk and liftgate types are each REAL on their body style, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
-title: 'Manual Transmission Fluid \u2014 2019\u20132024 Kia Forte',
-oemBrand: 'Kia (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Kia (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Forte 2019-2024 research, batches 2440-2444). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.6L Turbo GAS), transmission (IVT vs 6MT vs 7-speed DCT), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, manual/clutch, sunroof and rear-drum-brake types are REAL on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
-title: 'Manual Transmission Fluid \u2014 2020\u20132025 Kia Soul',
-oemBrand: 'Kia (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Kia (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Soul 2020-2025 research, batches 2445-2449). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.6L Turbo GAS), transmission (IVT vs 6MT vs 7-speed DCT), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, manual/clutch, sunroof and rear-brake types are REAL on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
-title: 'Manual Transmission Fluid \u2014 2022\u20132025 Volkswagen Taos',
-oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Volkswagen (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Volkswagen (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
-title: 'Manual Transmission Fluid \u2014 2015\u20132022 Chevrolet Colorado',
-oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
-rows: [
-{ brand: 'Chevrolet (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Chevrolet/GM source read in this build (2026-12-28 Colorado 2015-2022 research, batches 2476-2480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L I4 / 3.6L V6 / 2.8L Duramax diesel), drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Diesel, turbo, 4WD-driveline, leaf-spring and tailgate types are REAL/scoped on the catalogued trucks, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34140,34393,34696,35969,37740,44494,45380,46040,46677,48509,49086,49394,49710,50872,51507]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Power Steering Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1522,9 +1270,19 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Colorado uses electric power steering - there is no hydraulic power steering pump. (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Power Steering Pump \u2014 2019\u20132024 Volkswagen Jetta (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Jetta uses electric power steering - there is no hydraulic power steering pump. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117,51436]);
-RPF_REGISTER("g|2097", [
+], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117,51436,51752]);
+RPF_REGISTER("g|2094", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1556,7 +1314,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no factory rear spoiler on this vehicle - it is a pickup truck; a tailgate spoiler on a given truck is an aftermarket accessory, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34101,34504,34800]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2169", [
 // Batch 2209: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
 {
 partId: 'u-joint', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
@@ -1627,9 +1385,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Venue is front-wheel drive only with no separate rear driveline - there is no universal joint (u-joint). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'u-joint', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Universal Joint (U-Joint) \u2014 2019\u20132024 Volkswagen Jetta (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Jetta is front-wheel drive only - there is no universal joint (u-joint). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36271,39111,43564,49069,49408,49724,50519]);
-RPF_REGISTER("g|2180", [
+], [36271,39111,43564,49069,49408,49724,50519,51805]);
+RPF_REGISTER("g|2177", [
 {
 partId: 'fuel-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Filler Door — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

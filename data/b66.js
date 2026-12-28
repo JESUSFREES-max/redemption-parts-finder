@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22055,22106,22139,22218,22301,22418,22504,22544,25718,25760,25780]);
-RPF_REGISTER("g|1951", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Transmission Drain Plug — 2013 Hyundai Elantra (6-Speed Automatic)',
@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1347,9 +1347,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Tiguan uses coil springs - there is no leaf spring. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+title: 'Leaf Spring \u2014 2019\u20132024 Volkswagen Jetta (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Jetta uses coil springs - there is no leaf spring. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102]);
-RPF_REGISTER("g|2170", [
+], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737]);
+RPF_REGISTER("g|2167", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

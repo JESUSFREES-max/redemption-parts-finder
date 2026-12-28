@@ -495,7 +495,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25934,26116,29837,30506,30887,36703]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'water-pump-drive-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Water Pump Drive Belt - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -607,7 +607,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued serpentine-belt entry for this car is NONE: no belt fitted - the water pump is electric and there is no water pump drive belt. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31193,31384,34134,34398,34701,35979,36297,38838,39141,39758,43589]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2112", [
 // Batch 2206: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
 {
 partId: 'engine-air-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

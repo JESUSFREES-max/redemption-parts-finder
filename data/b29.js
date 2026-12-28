@@ -562,7 +562,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24644,24815]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Key Fob - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -595,7 +595,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fobs split by 3-button vs 4-button form and by year (1999-2002 vs 2003-2006 systems differ, and 2007 Classic carries the later form); a dead fob is its battery and reprogramming proven before the fob is condemned, and a replacement fob needs programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26497,33695,34117]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'oil-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Pump — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
