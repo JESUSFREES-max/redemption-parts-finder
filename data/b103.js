@@ -830,7 +830,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [26385,27200]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front control arms on this car are covered in the front-control-arm entry - order from that entry. This general view exists so the arm is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29675,29900,30101]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'rear-transaxle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Rear Transaxle / e-Motor Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1052,5 +1052,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Forte is front-wheel drive only with no separate rear drive unit - there is no rear transaxle / e-motor fluid. (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2020\u20132025 Kia Soul (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Soul is front-wheel drive only with no separate rear drive unit - there is no rear transaxle / e-motor fluid. (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31178,31364,34156,34388,34692,35962,37603,37903,38203,38515,38826,39431,39746,40045,40656,40954,41256,49082,49349]);
+], [31178,31364,34156,34388,34692,35962,37603,37903,38203,38515,38826,39431,39746,40045,40656,40954,41256,49082,49349,49659]);

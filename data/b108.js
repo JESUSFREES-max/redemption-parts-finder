@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26160,26424,29682,29907,31066,31290]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -738,9 +738,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid Forte was sold in the US in this generation - there is no hybrid battery cooling fan. (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+title: 'Hybrid Battery Cooling Fan \u2014 2020\u20132025 Kia Soul (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid Soul was sold in the US in this generation - there is no hybrid battery cooling fan. (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351,47658,47957,48257,48846,49279]);
-RPF_REGISTER("g|2121", [
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351,47658,47957,48257,48846,49279,49581]);
+RPF_REGISTER("g|2119", [
 {
 partId: 'rear-differential-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Rear Differential Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
@@ -770,5 +780,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Rear Differential Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Forte is front-wheel drive only with no separate rear drive unit - there is no rear differential fluid. (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+title: 'Rear Differential Fluid \u2014 2020\u20132025 Kia Soul (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Rear Differential Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Rear Differential Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Rear Differential Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Soul is front-wheel drive only with no separate rear drive unit - there is no rear differential fluid. (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [35965,49085,49342]);
+], [35965,49085,49342,49652]);

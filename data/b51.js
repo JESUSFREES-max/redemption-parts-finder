@@ -560,7 +560,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
 ], [22759,22795,22835,22836]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Oil Pan Sealant (Spec) - 2016-2021 Honda Civic (HELD)',
@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29856,30056]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1137,9 +1137,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the US BD Forte is a sedan - there is no tailgate (truck) (the hatchback Forte5 was not sold in the US). (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+title: 'Tailgate (Truck) \u2014 2020\u20132025 Kia Soul (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Soul is a hatchback, not a truck - there is no tailgate (truck). (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832,40130,40434,40742,41041,41342,41646,41944,42532,42815,43104,43388,43651,43966,44271,44578,44880,45474,45810,46133,46449,46768,47081,47389,47696,47996,48295,48592,48885,49385]);
-RPF_REGISTER("g|2150", [
+], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832,40130,40434,40742,41041,41342,41646,41944,42532,42815,43104,43388,43651,43966,44271,44578,44880,45474,45810,46133,46449,46768,47081,47389,47696,47996,48295,48592,48885,49385,49698]);
+RPF_REGISTER("g|2148", [
 {
 partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Main Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

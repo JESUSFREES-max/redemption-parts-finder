@@ -1280,7 +1280,7 @@ sizeNote: '2026-12-24: TEQSPORT stainless magnetic plug $14.99 leads GoldPlug AP
 companion: 'Aftermarket-only part type (Toyota offers no OE magnetic plug; the headline number is the factory plug the magnetic unit replaces). Thread discipline per instruction: rows are stocked ONLY in the verified OE thread M12 x 1.25 (from OE plug 90341-12012 - see oil-drain-plug entry). GoldPlug\'s own catalog confirms AP03 (M12x1.25, 15mm hex, SW03 washer included) services Toyota 90341-12012/90341-A0007; TEQSPORT\'s stainless neodymium plug likewise lists 90341-12012/12023/A0007 and M12x1.25 fitment. Held because the part type itself has no primary Toyota number - the thread and crosses are verified, the part is aftermarket.'
 }
 ], [25286,25291,26641,29103,33445,33446]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2007", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1312,7 +1312,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29774,29980,30195]);
-RPF_REGISTER("g|2177", [
+RPF_REGISTER("g|2175", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Exhaust Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

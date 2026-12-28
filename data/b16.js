@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23651,23721,23817,23877]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Temperature Sensor Seal - 2016-2021 Honda Civic (HELD)',
@@ -736,7 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> the coolant temperature sensor seal is a small single-use O-ring/washer at the sensor\'s threaded or push-in joint; it is replaced whenever the sensor is removed and is never reused to chase a coolant weep. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29882,30910,31258,31859]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2170", [
 {
 partId: 'oxygen-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oxygen (O2) Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
