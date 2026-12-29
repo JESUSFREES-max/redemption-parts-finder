@@ -813,5 +813,26 @@ rows: [
 { brand: 'Honda/Acura (OEM)', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly — new partId for the Integra in this batch:</b> <b>no Honda/Acura water pump part number was primary-verified for the Integra in any pass</b>, so no number is printed. Civic 1.5T pump numbers were NOT transferred on platform sharing — the platform-twin trap, disclosed. A coolant leak at the front of the engine is a pump, gasket, hose and housing diagnosis first (coolant spec verified for 2026 in the coolant entry); confirm the pump number by VIN and match the pulley and housing against the unit coming off before ordering. Grey rows are placeholders only.'
+},
+// Batch 2604: Acura Integra 2023-2025 engine/transmission assemblies (340-tree reopen) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023\u20132025 Acura Integra',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2601-2605). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 1.5L turbo I4 GAS on most cars, or the 2.0L turbo I4 GAS on the Type S (2024-2025) - the assemblies do NOT interchange between them, and the Type S engine is dressed differently from the 1.5L cars. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023\u20132025 Acura Integra',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2601-2605). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a CVT on most 1.5L cars, a 6-speed manual on A-Spec Tech 1.5L cars, or a 6-speed manual only on the Type S - the units do NOT interchange. Order by the unit actually fitted and trim; TCM programming and adaptation relearn with a capable scan tool after install on CVT cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1403,1404,1405,1406,3972,3973,3974,3975,3976,3977,3978,3979,3980,3981,10178,10179,10180,10181,10182,10183,10184,10185,10186,10187,10188,10189,10190,10191,10192,10193,10194,10195,10196,10197,10198,10199,21286,21287,21288,21289,21290,21291,21292,21293,21294,21295,21296,21297,21298,21299,21300,21301,21302,21303,21304,21305,21306,21307,21308,21309,21310,21311,21312,21313,21314,21315,21316,21317,21318,21319,21320,21321,21322,21323,21324,21325,21326]);
+], [1403,1404,1405,1406,3972,3973,3974,3975,3976,3977,3978,3979,3980,3981,10178,10179,10180,10181,10182,10183,10184,10185,10186,10187,10188,10189,10190,10191,10192,10193,10194,10195,10196,10197,10198,10199,21286,21287,21288,21289,21290,21291,21292,21293,21294,21295,21296,21297,21298,21299,21300,21301,21302,21303,21304,21305,21306,21307,21308,21309,21310,21311,21312,21313,21314,21315,21316,21317,21318,21319,21320,21321,21322,21323,21324,21325,21326,54087,54088]);

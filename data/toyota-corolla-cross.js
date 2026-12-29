@@ -838,5 +838,26 @@ rows: [
 { brand: 'Toyota', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no Toyota catalog page pinning a TPMS sensor number to the Corolla Cross was verified in this catalog at any scope, and the 2026 book\'s tire pages cover pressures and the warning system, not a sensor part number — the live entries also note the compact spare carries no TPMS transmitter. Match the sensor by the number on the unit removed and confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 2605: Toyota Corolla Cross 2022-2025 engine/transmission assemblies (340-tree reopen) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2022\u20132025 Toyota Corolla Cross',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2601-2605). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.0L I4 GAS on most cars, or the 2.0L I4 GAS hybrid (Corolla Cross Hybrid, 2023-2025) - the assemblies do NOT interchange between them, and the hybrid engine is dressed differently from the plain gasoline cars. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2022\u20132025 Toyota Corolla Cross',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2601-2605). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a CVT on gasoline cars, or the hybrid e-CVT unit on Hybrid cars - the units do NOT interchange. FWD and AWD units differ - order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [464,465,466,467,3962,3963,3964,3965,3966,3967,3968,3969,3970,3971,8929,8930,8931,8932,8933,8934,8935,8936,8937,8938,8939,8940,8941,8942,8943,8944,8945,8946,8947,8948,18573,18574,18575,18576,18577,18578,18579,18580,18581,18582,18583,18584,18585,18586,18587,18588,18589,18590,18591,18592,18593,18594,18595,18596,18597,18598,18599,18600,18601,18602,18603,18604,18605,18606,18607,18608,18609,18610,18611,18612]);
+], [464,465,466,467,3962,3963,3964,3965,3966,3967,3968,3969,3970,3971,8929,8930,8931,8932,8933,8934,8935,8936,8937,8938,8939,8940,8941,8942,8943,8944,8945,8946,8947,8948,18573,18574,18575,18576,18577,18578,18579,18580,18581,18582,18583,18584,18585,18586,18587,18588,18589,18590,18591,18592,18593,18594,18595,18596,18597,18598,18599,18600,18601,18602,18603,18604,18605,18606,18607,18608,18609,18610,18611,18612,54089,54090]);
