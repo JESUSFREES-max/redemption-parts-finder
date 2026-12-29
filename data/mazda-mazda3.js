@@ -1493,5 +1493,26 @@ rows: [
 { brand: 'Mazda spec', part: 'Transmission assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no automatic or manual transmission assembly number for the 2026 car was verified this run, so none is printed — HELD by VIN. <b>Verified context for 2026:</b> Mazda Newsroom scopes the car to a six-speed automatic with manual shift mode or the Skyactiv-MT six-speed manual (Premium hatchback only), and the genuine 2026 book (8NR3-EA-25G) verifies their fluids — ATF FZ for the automatic and Gear Oil G7 for the manual (own entries). A complete-transmission purchase is a VIN-and-core-charge decision at a Mazda counter, never a year-range listing. Grey rows are placeholders only.'
+},
+// Batch 2617: Mazda Mazda3 2025 engine/transmission assemblies (340-tree reopen, 51 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Mazda Mazda3',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 2.5L Skyactiv-G GAS naturally aspirated engine or, on turbo trims, the 2.5L Skyactiv-G Turbo GAS - the turbo assembly is dressed and calibrated differently and they do NOT interchange. There is no diesel or hybrid Mazda3 in the US for 2025. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Mazda Mazda3',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a 6-speed automatic on most trims, with a 6-speed manual only on the specific hatchback trim that offered it - automatic and manual units do NOT interchange, and units differ by FWD vs AWD where fitted. Order by the unit actually fitted, drivetrain and trim; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [245,246,247,248,3685,3686,3687,3688,3689,3690,3691,3692,3693,3694,3695,3696,7869,7870,7871,7872,7873,7874,7875,7876,7877,7878,7879,7880,7881,7882,7883,7884,7885,7886,7887,7888,12496,12497,12498,12499,12500,12501,12502,12503,12504,12505,12506,12507,12508,12509,12510,12511,12512,12513,12514,12515,12516,12517,12518,12519,12520,12521,12522,12523,12524,12525,14579,14580,14581,14582,14583,14584,14585,14586,14587,14588,14589,14590,14591,14592,14593,14594,14595,14596,14597,14598,14599,14600,14601,14602,14603,14604,14605,14606,14607,14608,14609,14610,14611,14612,18118,18119,18120,18121,18122,18123,18124,18125,18126,18127,18128,18129,18130,18131,18132,18133,18134,18135,18136,18137,18138,18139,18140,18141,18142,18143,18144,18145,18146,18147,18148,18149,18150,18151,18152,18153,18154,18155,18156,18157,18158,18159]);
+], [245,246,247,248,3685,3686,3687,3688,3689,3690,3691,3692,3693,3694,3695,3696,7869,7870,7871,7872,7873,7874,7875,7876,7877,7878,7879,7880,7881,7882,7883,7884,7885,7886,7887,7888,12496,12497,12498,12499,12500,12501,12502,12503,12504,12505,12506,12507,12508,12509,12510,12511,12512,12513,12514,12515,12516,12517,12518,12519,12520,12521,12522,12523,12524,12525,14579,14580,14581,14582,14583,14584,14585,14586,14587,14588,14589,14590,14591,14592,14593,14594,14595,14596,14597,14598,14599,14600,14601,14602,14603,14604,14605,14606,14607,14608,14609,14610,14611,14612,18118,18119,18120,18121,18122,18123,18124,18125,18126,18127,18128,18129,18130,18131,18132,18133,18134,18135,18136,18137,18138,18139,18140,18141,18142,18143,18144,18145,18146,18147,18148,18149,18150,18151,18152,18153,18154,18155,18156,18157,18158,18159,54113,54114]);

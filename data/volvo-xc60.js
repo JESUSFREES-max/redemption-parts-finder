@@ -1051,5 +1051,26 @@ rows: [
 { brand: 'Volvo spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the 2026 book prints no transmission filter part number or filter service procedure — it states only the fluid (AW-2 for the mild car, printed p.406) and that the fluid does not need changing under normal driving conditions. The Geartronic\'s filter is an internal, gearbox-open item rather than a spin-on service part, so no filter kit is headlined from aftermarket kit listings; a fluid service on this box is a workshop procedure (level set at a level plug at a specified fluid temperature, no dipstick). Grey rows are placeholders only.'
+},
+// Batch 2618: Volvo XC60 2025 engine/transmission assemblies (340-tree reopen, 47 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Volvo XC60',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the B5 2.0L turbo GAS mild-hybrid powertrain or, on T8 trims, the 2.0L GAS plug-in hybrid powertrain - the plug-in hybrid assembly is dressed and calibrated differently and they do NOT interchange. There is no diesel XC60 in the US for 2025. Order by the VIN engine code and powertrain; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Volvo XC60',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD - the T8 plug-in hybrid uses its hybrid-specific drive arrangement through the rear electric axle and its transmission-side unit does NOT interchange with the B5 unit. Order by the unit actually fitted and powertrain; TCM programming, hybrid system initialization and adaptation relearn with capable Volvo tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2023,2024,2025,2026,2027,2028,2029,2030,2031,2032,2033,4213,4214,4215,4216,4217,4218,4219,4220,4221,4222,4223,4224,4225,4226,4227,4228,15548,15549,15550,15551,15552,15553,15554,15555,15556,15557,15558,15559,15560,15561,15562,15563,15564,15565,15566,15567,15568,15569,15570,15571,15572,15573,15574,15575,15576,15577,15578,15579,15580,15581,15582,15583,15584,21615,21616,21617,21618,21619,21620,21621,21622,21623,21624,21625,21626,21627,21628,21629,21630,21631,21632,21633,21634,21635,21636,21637,21638,21639,21640,21641,21642,21643,21644,21645]);
+], [2023,2024,2025,2026,2027,2028,2029,2030,2031,2032,2033,4213,4214,4215,4216,4217,4218,4219,4220,4221,4222,4223,4224,4225,4226,4227,4228,15548,15549,15550,15551,15552,15553,15554,15555,15556,15557,15558,15559,15560,15561,15562,15563,15564,15565,15566,15567,15568,15569,15570,15571,15572,15573,15574,15575,15576,15577,15578,15579,15580,15581,15582,15583,15584,21615,21616,21617,21618,21619,21620,21621,21622,21623,21624,21625,21626,21627,21628,21629,21630,21631,21632,21633,21634,21635,21636,21637,21638,21639,21640,21641,21642,21643,21644,21645,54115,54116]);

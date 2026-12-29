@@ -774,5 +774,26 @@ rows: [
 { brand: 'Kia spec', part: 'Side mirror assembly (each side, by trim/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Kia.com 2026 K4 Sedan material (search-read this run): <b>heated, power-adjustable side view mirrors</b> are listed equipment on the sedan, with mirror turn-signal lighting verified for this car in this catalog from the owner manual. Higher trims add equipment that changes the assembly, so a mirror is bought by side, trim and VIN with heater, signal and fold functions matched. Assembly and glass numbers HELD. Grey rows.'
+},
+// Batch 2620: Kia K4 2026 engine/transmission assemblies (340-tree reopen, 44 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Kia', model: 'K4', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Kia K4',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 2.0L naturally aspirated GAS engine or, on GT-Line Turbo trims, the 1.6L turbo GAS - the turbo assembly is dressed and calibrated differently and they do NOT interchange. There is no diesel or hybrid K4 in the US for 2026. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'K4', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Kia K4',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: an IVT (continuously variable) on 2.0L cars or an 8-speed automatic on 1.6L turbo cars - the units do NOT interchange. This K4 is FWD only. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [862,863,864,2484,2485,2486,2487,2488,2489,2490,2491,2492,11269,11270,11271,11272,11273,11274,11275,11276,11277,11278,11279,11280,11281,11282,11283,11284,11285,11286,11287,11288,11289,11290,11291,11292,22247,22248,22249,22250,22251,22252,22253,22254,22255,22256,22257,22258,22259,22260,22261,22262,22263,22264,22265,22266,22267,22268,22269,22270,22271,22272,22273,22274,22275,22276,22277,22278,22279,22280,22281,22282,22283,22284,22285,22286]);
+], [862,863,864,2484,2485,2486,2487,2488,2489,2490,2491,2492,11269,11270,11271,11272,11273,11274,11275,11276,11277,11278,11279,11280,11281,11282,11283,11284,11285,11286,11287,11288,11289,11290,11291,11292,22247,22248,22249,22250,22251,22252,22253,22254,22255,22256,22257,22258,22259,22260,22261,22262,22263,22264,22265,22266,22267,22268,22269,22270,22271,22272,22273,22274,22275,22276,22277,22278,22279,22280,22281,22282,22283,22284,22285,22286,54119,54120]);
