@@ -1615,3 +1615,225 @@ rows: [
 companion: '<b>Held honestly:</b> Honda catalogues the rigid brake lines as individual tubes by position, each with its own number - there is no single factory line-kit number for the range; a corroded line is matched by position and routing on the car fitted before any number is printed. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31944,32666]);
+RPF_REGISTER("g|2191", [
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+title: 'Transmission Assembly (Complete) \u2014 2012\u20132018 Ford Focus',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes one of two units: the DPS6 PowerShift 6-speed dry dual-clutch automatic (the common US automatic for the 2.0L GDI) or a 5-speed manual. The DPS6 is a dual-clutch unit, not a torque-converter automatic - a replacement unit carries a core charge and the job carries TCM programming plus clutch adaptive relearn after install; a used DPS6 with unknown clutch/TCM history is the known risk lane on this car. Confirm which unit the car has before ordering.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Transmission Assembly (Complete) \u2014 2010\u20132015 Toyota Prius',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car has NO conventional automatic: the transmission assembly is the Toyota hybrid transaxle (eCVT, P410 family) housing MG1/MG2 motor-generators - a single-speed planetary hybrid drive unit. It is serviced as a complete transaxle assembly; there is no torque converter and no clutch. A replacement carries hybrid-system precautions (service plug, insulation checks) and inverter-coolant service after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'CT 200h', y0: 2011, y1: 2017,
+title: 'Transmission Assembly (Complete) \u2014 2011\u20132017 Lexus CT 200h',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car has NO conventional automatic: the transmission assembly is the Lexus/Toyota hybrid transaxle (eCVT, P410 family) housing the motor-generators - a single-speed planetary hybrid drive unit, serviced as a complete transaxle assembly. No torque converter, no clutch. Replacement carries hybrid-system precautions and inverter-coolant service after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'RX 450h', engine: '3.5L', y0: 2011, y1: 2011,
+title: 'Transmission Assembly (Complete) \u2014 2011\u20132011 Lexus RX 450h',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car has NO conventional automatic: the transmission assembly is the hybrid transaxle (eCVT) housing the motor-generators; AWD cars add a separate rear electric drive unit with no mechanical driveshaft. Serviced as complete assemblies. Replacement carries hybrid-system precautions and inverter-coolant service after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'TX 350', engine: '2.4L', y0: 2024, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2024\u20132026 Lexus TX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes an 8-speed automatic transaxle (Direct Shift family) in FWD or AWD form - the AWD unit carries the transfer/rear-drive coupling hardware and does NOT interchange with the FWD unit. A replacement carries a core charge and the job carries TCM initialisation / learned-value reset after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2017, y1: 2017,
+title: 'Transmission Assembly (Complete) \u2014 2017\u20132017 Subaru Forester',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes either the Lineartronic CVT (the common US unit) or a 6-speed manual on base trims. The CVT is a complete-assembly service unit - Subaru does not support internal CVT overhaul, valve-body and torque-converter issues are handled at assembly level, and a replacement carries TCM relearn. AWD is integral to the unit; there is no FWD version.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2015, y1: 2015,
+title: 'Transmission Assembly (Complete) \u2014 2015\u20132015 Subaru Forester',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes either the Lineartronic CVT (the common US unit) or a 6-speed manual on base trims. The CVT is a complete-assembly service unit with TCM relearn after install; AWD is integral to the unit.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Elantra', engine: '1.8L', y0: 2013, y1: 2013,
+title: 'Transmission Assembly (Complete) \u2014 2013\u20132013 Hyundai Elantra',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes a 6-speed automatic (the common US unit) or a 6-speed manual. The automatic is a torque-converter unit serviced as a complete assembly with a core charge; a replacement carries TCM adaptive relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Ioniq Hybrid', engine: '1.6L', y0: 2017, y1: 2022,
+title: 'Transmission Assembly (Complete) \u2014 2017\u20132022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes a 6-speed dual-clutch transmission (DCT, EcoShift) with the traction motor integrated into the transaxle - not a torque-converter automatic and not a CVT. A replacement carries a core charge and the job carries DCT clutch engagement relearn / TCM programming after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Assembly (Complete) \u2014 2013\u20132013 Honda Accord',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission by engine: the 2.4L cars take a CVT (or a 6-speed manual on coupe trims); the 3.5L V6 cars take a 6-speed torque-converter automatic (or a 6-speed manual on the V6 coupe). The CVT and the V6 automatic do NOT interchange. A replacement carries a core charge and TCM/PCM relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Transmission Assembly (Complete) \u2014 2017\u20132017 Honda Accord',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission by engine: the 2.4L cars take a CVT (or a 6-speed manual on coupe trims); the 3.5L V6 cars take a 6-speed torque-converter automatic (or a 6-speed manual on the V6 coupe). The CVT and the V6 automatic do NOT interchange. A replacement carries a core charge and TCM/PCM relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'CR-V', engine: '2.4L', y0: 2016, y1: 2016,
+title: 'Transmission Assembly (Complete) \u2014 2016\u20132016 Honda CR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes a CVT in FWD or AWD form - the AWD transaxle carries the rear-differential drive take-off and does NOT interchange with the FWD unit. A replacement carries a core charge and TCM/PCM relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'A4', engine: '2.0L', y0: 2009, y1: 2016,
+title: 'Transmission Assembly (Complete) \u2014 2009\u20132016 Audi A4',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission by drivetrain: FWD cars take a multitronic CVT; quattro cars take an 8-speed Tiptronic torque-converter automatic (a 6-speed manual and the S tronic dual-clutch were also sold in the generation - match the unit to the car). The CVT and quattro automatics do NOT interchange. A replacement carries a core charge and TCM adaptation after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Transmission Assembly (Complete) \u2014 2018\u20132018 Kia Sorento',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission by engine: 2.4L cars take a 6-speed torque-converter automatic; 3.3L V6 cars take an 8-speed automatic. FWD and AWD units differ (AWD carries the transfer take-off) and do NOT interchange. A replacement carries a core charge and TCM adaptive relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2020\u20132020 Kia Sorento',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission by engine: 2.4L cars take a 6-speed torque-converter automatic; 3.3L V6 cars take an 8-speed automatic. FWD and AWD units differ and do NOT interchange. A replacement carries a core charge and TCM adaptive relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L', y0: 1995, y1: 1999,
+title: 'Transmission Assembly (Complete) \u2014 1995\u20131999 Chevrolet Monte Carlo',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The 3.1L cars take the 4T60-E 4-speed torque-converter automatic transaxle. A replacement carries a core charge; final-drive ratio splits inside the family matter for ordering - match by VIN / RPO and the transaxle tag.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Infiniti', model: 'Q50', engine: '3.0L', y0: 2016, y1: 2022,
+title: 'Transmission Assembly (Complete) \u2014 2016\u20132022 Infiniti Q50',
+oemBrand: 'Infiniti (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Infiniti source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes a 7-speed torque-converter automatic in RWD or AWD form - the AWD unit carries the transfer case take-off and does NOT interchange with the RWD unit. A replacement carries a core charge and TCM programming / adaptation after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'TLX', engine: '2.4L', y0: 2015, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2015\u20132020 Acura TLX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The 2.4L cars take the 8-speed dual-clutch transmission (8DCT) with a torque converter - a dual-clutch unit, not a conventional automatic, and unique to the 2.4L car (the V6 takes a 9-speed automatic; they do NOT interchange). A replacement carries a core charge and the job carries TCM programming plus clutch calibration / relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Transmission Assembly (Complete) \u2014 2016\u20132021 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission by engine: 2.0L cars take a 6-speed torque-converter automatic; 1.6L turbo cars take a 7-speed dual-clutch transmission (DCT). FWD and AWD units differ and do NOT interchange. A replacement carries a core charge and TCM adaptive / DCT clutch relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'F-250 Super Duty', engine: '7.3L', y0: 2000, y1: 2000,
+title: 'Transmission Assembly (Complete) \u2014 2000\u20132000 Ford F-250 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The 7.3L diesel cars take either the 4R100 4-speed torque-converter automatic or the ZF 6-speed manual - the two do NOT interchange, and 2WD and 4WD automatics differ at the output/transfer interface. A replacement automatic carries a core charge; the job carries PCM/TCM relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Corolla', engine: '1.8L', y0: 1998, y1: 1998,
+title: 'Transmission Assembly (Complete) \u2014 1998\u20131998 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes a 3-speed or 4-speed torque-converter automatic (by trim) or a 5-speed manual - match the unit to the car; the 3-speed and 4-speed automatics do NOT interchange. A replacement automatic carries a core charge.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L', y0: 2011, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2011\u20132020 Dodge Grand Caravan',
+oemBrand: 'Dodge (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Dodge (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Dodge source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 62TE 6-speed torque-converter automatic transaxle (with the compounder underdrive) - serviced as a complete assembly. A replacement carries a core charge and the job carries TCM quick-learn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+}
+], [53877,53880,53882,53884,53886,53888,53890,53892,53894,53896,53898,53900,53902,53904,53906,53908,53910,53912,53914,53916,53918,53920]);

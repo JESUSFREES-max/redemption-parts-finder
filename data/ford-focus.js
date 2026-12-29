@@ -384,5 +384,38 @@ rows: [
 { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no thermostat/housing number, temperature or material in manuals read. Verified context: orange coolant split by year in existing coolant entry (2017: VC-3DIL-B, WSS-M97B44-D2, 8.5 L printed). <b>Metal-over-plastic:</b> aluminum housing hunt NOT done yet, no no-metal conclusion claimed; include seal. Grey rows are placeholders only.'
+},
+// Batch 2516: Ford Focus engine-assembly merge (Jemma) + transmission-assembly + 2012 spark-plug split - 2026-12-28
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2012\u20132018 Ford Focus (2.0L GDI)',
+oemBrand: 'Ford (OEM)', oemPart: 'CP9Z-6006-A (new service assembly, DISCONTINUED) \u2192 FM5Z-6006-A (successor, DISCONTINUED)',
+rows: [
+{ brand: 'Ford (OEM)', part: 'CP9Z-6006-A - DISCONTINUED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'CP9Z-6006-A - DISCONTINUED', price: '\u2014', where: 'CarParts.com', nolisting: true },
+{ brand: 'Used Engine - Patterson Auto Wrecking (eBay)', part: '2013 Focus 2.0L GDI used assembly, 125K mi, late build (300-9205B)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/235471163317?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'First complete-engine entry in the catalog (new part type, De directive 2026-12-28: complete-engine entries with BOTH new/reman and used options belong in the Finder for ALL vehicles). Ford new service assembly CP9Z-6006-A (2012-2014) was replaced by FM5Z-6006-A (2012-2017) and BOTH are listed DISCONTINUED in the Ford catalog pages read 2026-12-28 - the Ford channel is closed for this car, so the real lanes are aftermarket reman and used. No Ford reman (-6006-ARM) number was verified; no Ford short block exists for this engine. Interchange: 2012-2018 Focus naturally aspirated 2.0L GDI (VIN 2) ONLY. Used-assembly interchange: CV6Z-6007-A/B/C/D, CS170AA/AB, CS171AA/AB, FS170AA/AB, FS171AA/AB, FV6Z-6007-B/C; Hollander 300-09205 series. Castings (both variants): block CM5E-6015-CA, head CM5E-6090-BD, cams CM5E-6A271-AA / CM5E-6A272-AA, crank 1S7G-CF. <b>BUILD-DATE SPLIT at 06/01/11:</b> early builds (thru 05/31/11) have a 6-rib crank pulley and take Motorcraft SP-522 plugs; late builds (from 06/01/11) have a 4-rib pulley and take SP-535 plugs - the engine variant, plugs and belt must all match the door-jamb build date. <b>TRAP:</b> ATK DFF1 (sold by JEGS at $3,361.99 + $420 core, read 2026-12-28) is the OLD 2008-2011 cast-iron port-injected Duratec - head cast 1S7G-6090-BV / block 9M5G-6015-AA - NOT this GDI engine. The Focus ST 2.0L EcoBoost does NOT interchange, and Fraser FRD20-J1-AARE is the EcoBoost, not this engine. VALUE RECORDS (2026-12-28, internal): reman best verified = EngineLocator / Car Part Planet long block, from-06/01/11 build, $3,239.00 + $420 core = $3,659 total due, free shipping, 5-year no-fault warranty (early build $4,812 + core at the same seller); used best delivered = Turbo Auto Parts 89K-mi Grade A $1,000 delivered free shipping; Car Part Planet used 77K-mi $1,010 + $299 shipping = $1,309 delivered, 5yr/50K parts warranty. Those sellers are NOT affiliate stores, so their options are recorded here as benchmarks only and are NOT buy rows. Car-Part/Hollander yard benchmark: 83 listings, $185-$6,793, typical $600 plus freight. The live eBay row below is a verified specific used listing read 2026-12-28 (Patterson Auto Wrecking, 2013 Focus VIN-2 donor, 125K mi, $225 + freight, 6-month parts warranty, late-build interchange 300-9205B, no core) - delivered total is freight-dependent and unproven until quoted, so it carries no best-value claim. CarParts.com carries no complete engine for this car (checked 2026-12-28) and no verified Amazon complete-engine listing was read - both slots stay grey. Quantity for job: 1 assembly.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+title: 'Transmission Assembly (Complete) \u2014 2012\u20132018 Ford Focus',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes one of two units: the DPS6 PowerShift 6-speed dry dual-clutch automatic (the common US automatic for the 2.0L GDI) or a 5-speed manual. The DPS6 is a dual-clutch unit, not a torque-converter automatic - a replacement unit carries a core charge and the job carries TCM programming plus clutch adaptive relearn after install; a used DPS6 with unknown clutch/TCM history is the known risk lane on this car. Confirm which unit the car has before ordering.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2012,
+title: 'Spark Plugs \u2014 2012 Ford Focus (2.0L GDI, build-date split)',
+oemBrand: 'Motorcraft', oemPart: 'SP-522 (early build, thru 05/31/11) / SP-535 (late build, from 06/01/11)',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-522 / SP-535 - build-date split, see note', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-522 / SP-535 - build-date split, see note', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'New 2012-only entry closing the gap flagged 2026-12-28: the existing Focus plugs entry is scoped 2015-2018 (SP-535) and its companion held 2012-2014. The 2012 car has a hard BUILD-DATE SPLIT at 06/01/11, verified in the 2026-12-28 Jemma engine hunt: early builds (thru 05/31/11, 6-rib crank pulley) take Motorcraft SP-522 (CYFS12YPX, platinum); late builds (from 06/01/11, 4-rib pulley) take Motorcraft SP-535 (CYFS12Y1, iridium). Both gap 0.035 in. Quantity for job: set of 4. Benchmark read 2026-12-28: SP-522 at PartsGeek $7.97 each (PartsGeek is not a buy row here). No verified tracked listing was pinned for either plug in this build, so both rows stay grey - the split is the verified content of this entry. Verify the build date on the door-jamb sticker before ordering.'
 }
-], [688,689,690,691,3789,3790,3791,3792,3793,3794,3795,3796,3797,3798,9129,9130,9131,9132,9133,9134,9135,9136,9137,9138,9139,9140,9141,9142,9143,9144,9145,9146,9147,9148]);
+], [688,689,690,691,3789,3790,3791,3792,3793,3794,3795,3796,3797,3798,9129,9130,9131,9132,9133,9134,9135,9136,9137,9138,9139,9140,9141,9142,9143,9144,9145,9146,9147,9148,53876,53877,53878]);

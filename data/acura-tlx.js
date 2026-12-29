@@ -620,5 +620,25 @@ rows: [
 { brand: "Acura OEM (used)", part: "Sunroof Glass Panel - number HELD", price: '\u2014', where: "eBay", nolisting: true }
 ],
 companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: Honda DreamShop roof-glass group for 2015-2020 TLX. No number printed until a primary catalog page is read. ⚠️ HELD: moonroof fitted, glass panel number not yet verified. HELD — TLX carries a power moonroof, but the glass panel OE number was NOT verified in the 2026-12-27 catalog session. File under EXISTING partId sunroof-glass as a grey HELD (option-fitted) entry. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: 'engine-assembly', make: 'Acura', model: 'TLX', engine: '2.4L', y0: 2015, y1: 2020,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2015\u20132020 Acura TLX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This entry is scoped to the 2.4L K24W I4 GAS (direct injection, timing chain) - the engine of the serviced 2015 TLX. A complete-engine job is the long block only. The 3.5L V6 TLX engine does NOT interchange.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'TLX', engine: '2.4L', y0: 2015, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2015\u20132020 Acura TLX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-28 engine/transmission assembly stocking, batches 2516-2520). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The 2.4L cars take the 8-speed dual-clutch transmission (8DCT) with a torque converter - a dual-clutch unit, not a conventional automatic, and unique to the 2.4L car (the V6 takes a 9-speed automatic; they do NOT interchange). A replacement carries a core charge and the job carries TCM programming plus clutch calibration / relearn after install.  Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [684,685,686,687,3769,3770,3771,3772,3773,3774,3775,3776,3777,3778,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516,9517,9518,9519,9520,9521,9522,9523,9524,45530,45531,45532,45533,45534,45535,45536,45537,45538,45539,50695,50696,50697,50698,50699,50700,50701,50702,50703]);
+], [684,685,686,687,3769,3770,3771,3772,3773,3774,3775,3776,3777,3778,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516,9517,9518,9519,9520,9521,9522,9523,9524,45530,45531,45532,45533,45534,45535,45536,45537,45538,45539,50695,50696,50697,50698,50699,50700,50701,50702,50703,53911,53912]);
