@@ -1046,5 +1046,26 @@ rows: [
 { brand: 'Toyota spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Toyota catalog number for a 2026 GR86 headlamp assembly was verified this run, and assemblies differ by trim — Premium and Yuzu cars add adaptive front lighting over the base LED units — so no number is headlined. The lamps are LED with no serviceable headlight bulb (see the headlight-bulb entry, verified in the 2026 manual bulb table). Order by VIN and side, and confirm the adaptive function matches the car before fitting. Grey rows are placeholders only.'
+},
+// Batch 2623: Toyota GR86 2026 engine/transmission assemblies (340-tree reopen, 42 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'GR86', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Toyota GR86',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe takes the 2.4L flat-4 GAS naturally aspirated engine only in the US for 2026 - there is no turbo, hybrid or diesel GR86. The flat-4 assembly is specific to this car (and its Subaru BRZ twin) and does NOT interchange with other Toyota engines. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'GR86', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Toyota GR86',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed manual or a 6-speed automatic - manual and automatic units do NOT interchange. This GR86 is RWD only. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [503,504,505,506,3982,3983,3984,3985,3986,3987,3988,3989,3990,3991,3992,16347,16348,16349,16350,16351,16352,16353,16354,16355,16356,16357,16358,16359,16360,16361,16362,16363,16364,16365,16366,16367,16368,16369,16370,16371,16372,16373,16374,16375,16376,16377,16378,16379,16380,16381,16382,16383,16384,16734,16735,16736,16737,16738,16739,16740,16741,16742,16743,16744,16745,16746,16747,16748,16749,16750,16751,16752,16753,16754,16755,16756,16757,16758,16759,16760,16761,16762,16763,16764,16765,16766,16767,16768,16769,16770,16771,16772,16773,16774,16775]);
+], [503,504,505,506,3982,3983,3984,3985,3986,3987,3988,3989,3990,3991,3992,16347,16348,16349,16350,16351,16352,16353,16354,16355,16356,16357,16358,16359,16360,16361,16362,16363,16364,16365,16366,16367,16368,16369,16370,16371,16372,16373,16374,16375,16376,16377,16378,16379,16380,16381,16382,16383,16384,16734,16735,16736,16737,16738,16739,16740,16741,16742,16743,16744,16745,16746,16747,16748,16749,16750,16751,16752,16753,16754,16755,16756,16757,16758,16759,16760,16761,16762,16763,16764,16765,16766,16767,16768,16769,16770,16771,16772,16773,16774,16775,54125,54126]);

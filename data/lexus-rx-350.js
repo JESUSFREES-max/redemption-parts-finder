@@ -1073,5 +1073,26 @@ rows: [
 { brand: 'Lexus spec', part: 'HELD — see note', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly on the capacity:</b> no Lexus manual or primary source stating a washer reservoir capacity for the RX 350 was verified in any year — this entry is new to the RX 350 in this catalog — so no capacity is printed. Use an appropriate non-abrasive windshield washer fluid, fill to the neck and stop, and never run the pump dry. Generic capacity sites print RX washer numbers with no manual citation — not verification. Grey rows are placeholders only.'
+},
+// Batch 2625: Lexus RX 350 2026 engine/transmission assemblies (340-tree reopen, 42 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'RX 350', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Lexus RX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This RX 350 entry takes the 2.4L turbo I4 GAS only - the hybrid RX 350h, plug-in RX 450h+ and RX 500h are separate model entries with different assemblies that do NOT interchange with this one. There is no V6 or diesel RX 350 for 2026. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'RX 350', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Lexus RX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only on the RX 350 - units differ by FWD vs AWD and they do NOT interchange; the hybrid eCVT units belong to the separate hybrid entries. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [600,601,602,603,1390,1391,1392,1393,4049,4050,4051,4052,4053,4054,4055,4056,4057,4058,4059,4060,4061,4062,10334,10335,10336,10337,10338,10339,10340,10341,10342,10343,10344,10345,10346,10347,10348,10349,10350,10351,10352,10353,10354,10355,21118,21119,21120,21121,21122,21123,21124,21125,21126,21127,21128,21129,21130,21131,21132,21133,21134,21135,21136,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157,21158,21159]);
+], [600,601,602,603,1390,1391,1392,1393,4049,4050,4051,4052,4053,4054,4055,4056,4057,4058,4059,4060,4061,4062,10334,10335,10336,10337,10338,10339,10340,10341,10342,10343,10344,10345,10346,10347,10348,10349,10350,10351,10352,10353,10354,10355,21118,21119,21120,21121,21122,21123,21124,21125,21126,21127,21128,21129,21130,21131,21132,21133,21134,21135,21136,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157,21158,21159,54129,54130]);

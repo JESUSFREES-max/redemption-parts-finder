@@ -1021,5 +1021,26 @@ rows: [
 { brand: 'Lincoln spec', part: 'Ignition coils (set of 6, by VIN)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held entry: no coil part number was verified for 2026, so none is printed. What is verified is the plug they fire — <b>Motorcraft SP-596, set of 6</b> (2026 Motorcraft Parts table; see spark-plugs entry). Price coils as a set of 6 when a verified number lands; counterfeit floor on any hunt. Grey rows are placeholders only.'
+},
+// Batch 2624: Lincoln Navigator 2026 engine/transmission assemblies (340-tree reopen, 42 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Lincoln', model: 'Navigator', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Lincoln Navigator',
+oemBrand: 'Lincoln (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lincoln (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 3.5L twin-turbo V6 GAS only in the US for 2026 - there is no V8, diesel or hybrid Navigator on this generation. The twin-turbo assembly is specific to this engine and does NOT interchange with earlier Navigator assemblies. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lincoln', model: 'Navigator', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Lincoln Navigator',
+oemBrand: 'Lincoln (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only - units differ by RWD vs 4WD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1662,1663,1664,1665,1666,1667,1668,1669,1670,10092,10093,10094,10095,10096,10097,10098,10099,10100,10101,10102,10103,10104,10105,10106,10107,10108,10109,10110,10111,10112,10113,11899,11900,11901,11902,11903,11904,11905,11906,11907,11908,11909,11910,11911,11912,11913,11914,11915,11916,11917,11918,11919,11920,11921,11922,11923,11924,11925,11926,21492,21493,21494,21495,21496,21497,21498,21499,21500,21501,21502,21503,21504,21505,21506,21507,21508,21509,21510,21511,21512,21513,21514,21515,21516,21517,21518,21519,21520,21521,21522,21523,21524,21525,21526,21527,21528,21529,21530,21531,21532,21533]);
+], [1662,1663,1664,1665,1666,1667,1668,1669,1670,10092,10093,10094,10095,10096,10097,10098,10099,10100,10101,10102,10103,10104,10105,10106,10107,10108,10109,10110,10111,10112,10113,11899,11900,11901,11902,11903,11904,11905,11906,11907,11908,11909,11910,11911,11912,11913,11914,11915,11916,11917,11918,11919,11920,11921,11922,11923,11924,11925,11926,21492,21493,21494,21495,21496,21497,21498,21499,21500,21501,21502,21503,21504,21505,21506,21507,21508,21509,21510,21511,21512,21513,21514,21515,21516,21517,21518,21519,21520,21521,21522,21523,21524,21525,21526,21527,21528,21529,21530,21531,21532,21533,54127,54128]);
