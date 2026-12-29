@@ -749,3 +749,27 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no fuel injector. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36238,39078]);
+RPF_REGISTER("g|2191", [
+// Batch 2589: Tesla Model 3 2017-2023 engine/transmission assemblies (340-tree reopen) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2017\u20132023 Tesla Model 3',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this car (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this car is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Entry recorded 2026-12-29 (batches 2586-2590, 340-tree reopen stocking) so this car is not counted complete without the assembly question answered.'
+},
+// Batch 2590: Tesla Model Y 2020-2024 engine/transmission assemblies (340-tree reopen) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2020\u20132024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this car (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this car is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Entry recorded 2026-12-29 (batches 2586-2590, 340-tree reopen stocking) so this car is not counted complete without the assembly question answered.'
+}
+], [54057,54059]);
