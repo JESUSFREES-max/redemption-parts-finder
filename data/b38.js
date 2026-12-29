@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25290,29107]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1571,9 +1571,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Frontier has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Compass has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904,51221,51540,51866,52193,52515,52829,53142]);
-RPF_REGISTER("g|2044", [
+], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904,51221,51540,51866,52193,52515,52829,53142,53451]);
+RPF_REGISTER("g|2043", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

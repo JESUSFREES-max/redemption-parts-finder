@@ -1522,7 +1522,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read this run prints a 2022 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24603,24623]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Outlet Pipe O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1682,5 +1682,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Frontier engine is naturally aspirated - there is no turbo outlet pipe o-ring. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Compass engine is naturally aspirated - there is no turbo outlet pipe o-ring. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34184,34598,35842,36172,38389,38701,39008,39621,41137,42626,43481,44367,46550,49797,50410,52990]);
+], [34184,34598,35842,36172,38389,38701,39008,39621,41137,42626,43481,44367,46550,49797,50410,52990,53300]);

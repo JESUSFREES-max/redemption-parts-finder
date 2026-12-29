@@ -601,7 +601,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22380,22422]);
-RPF_REGISTER("g|1980", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
 title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2016–2020 Kia Sorento AWD',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>Held honestly:</b> the AWD transfer case and rear differential have drain and fill plugs, but none of their numbers or threads were verified for the TX in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
 }
 ], [27642,28496]);
-RPF_REGISTER("g|2191", [
+RPF_REGISTER("g|2189", [
 {
 partId: 'rear-door-quarter-glass-left', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
 title: 'Rear Door Fixed Glass \u2014 Left \u2014 2022\u20132025 Volkswagen Taos',
@@ -703,5 +703,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Frontier 2022-2024 research, batches 2501-2505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The power-steering pump, leaf spring and tailgate types are REAL on this truck and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-quarter-glass-left', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Rear Door Fixed Glass \u2014 Left \u2014 2017\u20132022 Jeep Compass',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Rear Door Fixed Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-28 Compass 2017-2022 research, batches 2506-2510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The clutch kit, manual transmission fluid and clutch fluid types are REAL on early manual front-wheel-drive years and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50959,51276,51596,51925,52252,52572,52885,53197]);
+], [50959,51276,51596,51925,52252,52572,52885,53197,53507]);

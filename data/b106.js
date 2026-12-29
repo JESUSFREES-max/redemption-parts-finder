@@ -515,7 +515,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15467,15539]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -685,5 +685,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Frontier engine is naturally aspirated - there is no turbo oil feed o-ring. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Turbo Oil Feed O-Ring \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Compass engine is naturally aspirated - there is no turbo oil feed o-ring. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33441,34180,34594,35838,36168,38385,38697,39004,39617,41133,42622,43477,44363,46546,49793,50406,52986]);
+], [33441,34180,34594,35838,36168,38385,38697,39004,39617,41133,42622,43477,44363,46546,49793,50406,52986,53296]);

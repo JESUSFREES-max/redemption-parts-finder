@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20204,20239]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Diverter Valve (Turbo Bypass) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1060,9 +1060,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Frontier engine is naturally aspirated - there is no diverter valve (turbo bypass). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Compass engine is naturally aspirated - there is no diverter valve (turbo bypass). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31228,33837,34004,34265,34573,35818,36148,38364,38676,38983,39596,41112,42602,43458,44342,49772,50385,52965]);
-RPF_REGISTER("g|2040", [
+], [31228,33837,34004,34265,34573,35818,36148,38364,38676,38983,39596,41112,42602,43458,44342,49772,50385,52965,53275]);
+RPF_REGISTER("g|2039", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Mobility Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

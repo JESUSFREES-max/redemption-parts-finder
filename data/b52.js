@@ -1319,7 +1319,7 @@ rows: [
 companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [25288,26643,28494,29105]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2003", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',
@@ -1341,7 +1341,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the exterior bulbs on this car are covered in their own entries (headlight, turn signal, brake light, license plate, fog) - order from those entries. This general view exists so the bulbs are findable under the tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29991,30206]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2094", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1501,5 +1501,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Frontier engine is naturally aspirated - there is no turbo coolant banjo washer (14 mm). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Compass engine is naturally aspirated - there is no turbo coolant banjo washer (14 mm). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34182,34596,35840,36170,38387,38699,39006,39619,41135,42624,43479,44365,46548,49795,50408,52988]);
+], [34182,34596,35840,36170,38387,38699,39006,39619,41135,42624,43479,44365,46548,49795,50408,52988,53298]);

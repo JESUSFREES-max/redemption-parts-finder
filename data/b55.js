@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19615,19783]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
@@ -1078,7 +1078,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29851,30513,30894,31110]);
-RPF_REGISTER("g|2168", [
+RPF_REGISTER("g|2167", [
 {
 partId: 'transmission-fluid-manual', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Manual Transmission Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

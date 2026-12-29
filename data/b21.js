@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22882,22945,22965]);
-RPF_REGISTER("g|2180", [
+RPF_REGISTER("g|2179", [
 {
 partId: 'trunk-lid', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Trunk Lid — 2019–2024 Ram 1500',
@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) is a pickup with a tailgate - it has no trunk lid. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
 }
 ], [37291,37430]);
-RPF_REGISTER("g|2183", [
+RPF_REGISTER("g|2181", [
 {
 partId: "quarter-window-glass-right", make: "Hyundai", model: "Elantra", y0: 2011, y1: 2016,
 title: "Quarter Window Glass — Right — 2011–2016 Hyundai Elantra (HELD)",
@@ -975,5 +975,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Frontier 2022-2024 research, batches 2501-2505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The power-steering pump, leaf spring and tailgate types are REAL on this truck and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass-right', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Quarter Window Glass \u2014 Right \u2014 2017\u20132022 Jeep Compass',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-28 Compass 2017-2022 research, batches 2506-2510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The clutch kit, manual transmission fluid and clutch fluid types are REAL on early manual front-wheel-drive years and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50675,50681,50693,50710,50956,51273,51593,51922,52249,52569,52882,53194]);
+], [50675,50681,50693,50710,50956,51273,51593,51922,52249,52569,52882,53194,53504]);

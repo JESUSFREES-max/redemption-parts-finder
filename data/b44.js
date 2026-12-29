@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25087,25116]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1288,5 +1288,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Frontier has four-wheel disc brakes - there is no rear brake shoes. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Rear Brake Shoes \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Compass has four-wheel disc brakes - there is no rear brake shoes. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36199,38111,39035,39958,40257,40566,40865,41169,41473,41770,42068,42365,42650,42941,43230,43503,43786,44093,44400,44700,45000,45278,45614,45940,46263,46578,46898,47211,47518,48122,48419,48716,49004,49824,50132,50782,51092,51410,51728,52057,52384,52704,53017]);
+], [36199,38111,39035,39958,40257,40566,40865,41169,41473,41770,42068,42365,42650,42941,43230,43503,43786,44093,44400,44700,45000,45278,45614,45940,46263,46578,46898,47211,47518,48122,48419,48716,49004,49824,50132,50782,51092,51410,51728,52057,52384,52704,53017,53325]);

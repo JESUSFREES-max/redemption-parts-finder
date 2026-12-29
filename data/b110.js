@@ -938,7 +938,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
 ], [15693,16505]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2116", [
 {
 partId: 'timing-chain-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Chain Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -990,7 +990,7 @@ rows: [
 companion: '<b>Verified negative:</b> the engine-specs entry states this engine stayed SOHC with a timing belt through 2025 (belt 14400-R9P-A01 catalogued) - there is no timing chain kit. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36132,38660,38967,39580,41700]);
-RPF_REGISTER("g|2132", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'canister-close-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Canister Close Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

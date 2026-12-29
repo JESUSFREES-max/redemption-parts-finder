@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24137,24147,24177]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'A/C O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -638,7 +638,7 @@ rows: [
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26511,31032,31304,33713]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1159,5 +1159,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Frontier engine is timing-chain driven - there is no timing belt kit. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Timing Belt Kit \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Compass engine is timing-chain driven - there is no timing belt kit. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367,51021,51338,52314,52634,52947]);
+], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367,51021,51338,52314,52634,52947,53259]);

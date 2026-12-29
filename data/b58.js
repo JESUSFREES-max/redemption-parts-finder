@@ -771,7 +771,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Sportage 2017-2022 research, batches 2486-2490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L GDI / 2.0L Turbo GDI), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25961,38658,39578,41400,41997,42295,42585,42873,43709,51658,51987]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -793,7 +793,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29715,30163]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'clutch-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1205,7 +1205,7 @@ rows: [
 companion: '<b>Verified negative:</b> US Frontiers for this generation are automatic only - there is no clutch fluid. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31145,36290,36576,36851,38209,38522,38832,39134,39439,39752,40050,40352,40662,40960,41262,41564,41863,42162,42454,42739,43027,43312,43583,43883,44189,44799,45719,46364,46999,47308,47615,47914,48216,48805,49922,50227,51190,52160,52482,52799,53112]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

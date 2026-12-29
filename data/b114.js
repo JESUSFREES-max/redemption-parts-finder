@@ -913,7 +913,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2020–2024 Audi RS Q8 layer (the live RS Q8 layer has no separate 2025 cabin-air-filter entry), where the record states: activated-charcoal element <b>MANN CUK 31 003</b>, below the glove compartment, <b>311 x 220 x 31 mm</b>; Audi OE family <b>4M0819439</b> (A/B/C suffixes in cross data — exact current US suffix held there, so the verified MANN numbers lead); the basic <b>CU 31 003</b> is the other verified option in the live entry and the premium FP 31 003 fits the same housing. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24145,24175]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2184", [
 {
 partId: "rear-door-glass-left", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
 title: "Rear Door Glass — Left (Driver) — 2017–2022 Hyundai Ioniq Hybrid (HELD)",
@@ -1002,5 +1002,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Frontier 2022-2024 research, batches 2501-2505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The power-steering pump, leaf spring and tailgate types are REAL on this truck and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-glass-left', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Rear Door Glass \u2014 Left (Driver) \u2014 2017\u20132022 Jeep Compass',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Rear Door Glass \u2014 Left (Driver) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Rear Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Rear Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-28 Compass 2017-2022 research, batches 2506-2510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The clutch kit, manual transmission fluid and clutch fluid types are REAL on early manual front-wheel-drive years and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50686,50953,51270,51590,51919,52246,52566,52879,53191]);
+], [50686,50953,51270,51590,51919,52246,52566,52879,53191,53501]);

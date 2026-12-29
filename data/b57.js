@@ -820,7 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22035,22068,22109,22144,22192,22332,22381]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Power Steering Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1310,9 +1310,19 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CX-30 uses electric power steering - there is no hydraulic power steering pump. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Power Steering Pump \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Compass has electric power steering - there is no power steering pump. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117,51436,51752,52081,52410,52728]);
-RPF_REGISTER("g|2092", [
+], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117,51436,51752,52081,52410,52728,53349]);
+RPF_REGISTER("g|2091", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1344,7 +1354,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no factory rear spoiler on this vehicle - it is a pickup truck; a tailgate spoiler on a given truck is an aftermarket accessory, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34101,34504,34800]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2166", [
 // Batch 2209: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
 {
 partId: 'u-joint', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
@@ -1427,7 +1437,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued Jetta is front-wheel drive only - there is no universal joint (u-joint). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36271,39111,43564,49069,49408,49724,50519,51805]);
-RPF_REGISTER("g|2175", [
+RPF_REGISTER("g|2174", [
 {
 partId: 'fuel-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Filler Door — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

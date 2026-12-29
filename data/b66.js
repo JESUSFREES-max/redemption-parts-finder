@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1387,9 +1387,19 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CX-30 uses coil springs - there is no leaf spring. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Leaf Spring \u2014 2017\u20132022 Jeep Compass (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Compass rides on coil springs - there is no leaf spring. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737,52066,52395,52713]);
-RPF_REGISTER("g|2165", [
+], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737,52066,52395,52713,53336]);
+RPF_REGISTER("g|2164", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

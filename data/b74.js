@@ -689,7 +689,7 @@ rows: [
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
 ], [17347,17605]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2182", [
 {
 partId: "quarter-window-glass-left", make: "Hyundai", model: "Elantra", y0: 2011, y1: 2016,
 title: "Quarter Window Glass — Left — 2011–2016 Hyundai Elantra (HELD)",
@@ -807,5 +807,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Frontier 2022-2024 research, batches 2501-2505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The power-steering pump, leaf spring and tailgate types are REAL on this truck and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass-left', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
+title: 'Quarter Window Glass \u2014 Left \u2014 2017\u20132022 Jeep Compass',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-28 Compass 2017-2022 research, batches 2506-2510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The clutch kit, manual transmission fluid and clutch fluid types are REAL on early manual front-wheel-drive years and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50676,50682,50694,50711,50955,51272,51592,51921,52248,52568,52881,53193]);
+], [50676,50682,50694,50711,50955,51272,51592,51921,52248,52568,52881,53193,53503]);
