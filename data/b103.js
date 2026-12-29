@@ -1082,5 +1082,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Jetta is front-wheel drive only - there is no rear transaxle / e-motor fluid. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the US Kicks is front-wheel drive only with no rear driveline - there is no rear transaxle / e-motor fluid. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31178,31364,34148,34380,34684,35952,37593,37893,38193,38505,38816,39421,39736,40035,40646,40944,41246,49072,49339,49649,50523,51809]);
+], [31178,31364,34148,34380,34684,35952,37593,37893,38193,38505,38816,39421,39736,40035,40646,40944,41246,49072,49339,49649,50523,51809,53719]);

@@ -1203,8 +1203,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> US Frontiers for this generation are automatic only - there is no clutch fluid. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Clutch Fluid \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the US Kicks was sold with a CVT automatic only, no manual transmission - there is no clutch fluid. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36290,36576,36851,38209,38522,38832,39134,39439,39752,40050,40352,40662,40960,41262,41564,41863,42162,42454,42739,43027,43312,43583,43883,44189,44799,45719,46364,46999,47308,47615,47914,48216,48805,49922,50227,51190,52160,52482,52799,53112]);
+], [31145,36290,36576,36851,38209,38522,38832,39134,39439,39752,40050,40352,40662,40960,41262,41564,41863,42162,42454,42739,43027,43312,43583,43883,44189,44799,45719,46364,46999,47308,47615,47914,48216,48805,49922,50227,51190,52160,52482,52799,53112,53736]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,

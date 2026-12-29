@@ -1353,8 +1353,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Compass engine is coil-on-plug - there is no distributor cap & rotor. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kicks engine is coil-on-plug - there is no distributor cap & rotor. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34345,34656,35909,36234,36524,36803,37553,37854,38152,38464,38775,39073,39380,39695,39994,40295,40606,40905,41207,41509,41806,43261,43532,43827,44133,44440,44741,45028,45319,45655,45981,46305,46619,46939,47252,47559,47857,48161,48454,48748,49038,49198,49497,49865,50171,50482,50817,51132,51767,52096,52425,52743,53056,53361]);
+], [31137,34345,34656,35909,36234,36524,36803,37553,37854,38152,38464,38775,39073,39380,39695,39994,40295,40606,40905,41207,41509,41806,43261,43532,43827,44133,44440,44741,45028,45319,45655,45981,46305,46619,46939,47252,47559,47857,48161,48454,48748,49038,49198,49497,49865,50171,50482,50817,51132,51767,52096,52425,52743,53056,53361,53678]);
 RPF_REGISTER("g|2108", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
@@ -1465,5 +1475,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Jetta is front-wheel drive only - there is no transfer case fluid. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Transfer Case Fluid \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transfer Case Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the US Kicks is front-wheel drive only with no rear driveline - there is no transfer case fluid. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [35956,36278,39119,40947,41249,43571,49076,49390,49706,50527,51813]);
+], [35956,36278,39119,40947,41249,43571,49076,49390,49706,50527,51813,53723]);

@@ -1020,5 +1020,15 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Compass is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Kicks is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544,51870,52197,52519,52833,53146,53455]);
+], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544,51870,52197,52519,52833,53146,53455,53767]);

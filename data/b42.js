@@ -976,8 +976,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Brake Drum - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-28 Venue 2020-2025 research, batches 2460-2464). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, manual/clutch (2020 base trim), brake-drum and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Brake Drum \u2014 2018\u20132024 Nissan Kicks',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Kicks 2018-2024 research, batches 2511-2515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The brake drum type is REAL on this car - the Kicks uses rear drum brakes - and stays HELD, never a blanket negative. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31942,32664,32766,32868,32968,33072,33177,33285,34011,34309,34619,35866,36487,36979,47818,49160,49458,50439]);
+], [31942,32664,32766,32868,32968,33072,33177,33285,34011,34309,34619,35866,36487,36979,47818,49160,49458,50439,53635]);
 RPF_REGISTER("g|2093", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1148,8 +1158,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Compass engine is naturally aspirated - there is no turbo banjo washer (12 mm). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kicks engine is naturally aspirated - there is no turbo banjo washer (12 mm). (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34181,34595,35839,36169,38386,38698,39005,39618,41134,42623,43478,44364,46547,49794,50407,52987,53297]);
+], [34181,34595,35839,36169,38386,38698,39005,39618,41134,42623,43478,44364,46547,49794,50407,52987,53297,53608]);
 RPF_REGISTER("g|2096", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

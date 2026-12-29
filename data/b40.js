@@ -1078,8 +1078,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Compass engine is naturally aspirated - there is no turbo oil return gasket. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Turbo Oil Return Gasket \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kicks engine is naturally aspirated - there is no turbo oil return gasket. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33444,34183,34597,35841,36171,38388,38700,39007,39620,41136,42625,43480,44366,46549,49796,50409,52989,53299]);
+], [33444,34183,34597,35841,36171,38388,38700,39007,39620,41136,42625,43480,44366,46549,49796,50409,52989,53299,53610]);
 RPF_REGISTER("g|2097", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1130,8 +1140,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'High-Pressure Fuel Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Compass engine is port-injected with no gasoline-direct-injection high-pressure pump - there is no high-pressure fuel pump. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'High-Pressure Fuel Pump \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'High-Pressure Fuel Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'High-Pressure Fuel Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'High-Pressure Fuel Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kicks engine is port-injected with no gasoline-direct-injection high-pressure pump - there is no high-pressure fuel pump. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34187,36244,38475,39084,53371]);
+], [34187,36244,38475,39084,53371,53688]);
 RPF_REGISTER("g|2154", [
 {
 partId: 'injector-seal-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

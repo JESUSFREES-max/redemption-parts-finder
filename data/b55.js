@@ -1478,5 +1478,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> US Frontiers for this generation are automatic only - there is no manual transmission fluid. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Manual Transmission Fluid \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the US Kicks was sold with a CVT automatic only, no manual transmission - there is no manual transmission fluid. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36289,36574,36849,38207,38520,38830,39133,39437,39750,40048,40350,40660,40958,41260,41562,41861,42160,42452,42737,43025,43310,43581,43881,44187,44797,45716,46363,46997,47306,47613,47912,48214,48803,49920,50225,51188,52157,52480,52797,53110]);
+], [36289,36574,36849,38207,38520,38830,39133,39437,39750,40048,40350,40660,40958,41260,41562,41861,42160,42452,42737,43025,43310,43581,43881,44187,44797,45716,46363,46997,47306,47613,47912,48214,48803,49920,50225,51188,52157,52480,52797,53110,53734]);

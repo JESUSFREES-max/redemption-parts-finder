@@ -1397,8 +1397,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Compass rides on coil springs - there is no leaf spring. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Leaf Spring \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Kicks rides on coil springs - there is no leaf spring. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737,52066,52395,52713,53336]);
+], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737,52066,52395,52713,53336,53648]);
 RPF_REGISTER("g|2164", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

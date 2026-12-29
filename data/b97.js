@@ -1045,8 +1045,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Compass is naturally aspirated with no intercooler circuit - there is no intercooler coolant. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Intercooler Coolant \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kicks is naturally aspirated with no intercooler circuit - there is no intercooler coolant. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417,51071,51388,51708,52037,52364,52997,53305]);
+], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417,51071,51388,51708,52037,52364,52997,53305,53618]);
 RPF_REGISTER("g|2106", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
@@ -1107,8 +1117,18 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Rear Axle Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Jetta is front-wheel drive only - there is no rear axle fluid. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Rear Axle Fluid \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Axle Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Axle Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Axle Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the US Kicks is front-wheel drive only with no rear driveline - there is no rear axle fluid. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [35954,49074,49327,49635,50525,51811]);
+], [35954,49074,49327,49635,50525,51811,53721]);
 RPF_REGISTER("g|2155", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

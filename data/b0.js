@@ -1382,8 +1382,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Compass is naturally aspirated with no intercooler circuit - there is no intercooler water pump. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Kicks is naturally aspirated with no intercooler circuit - there is no intercooler water pump. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707,52036,52363,52683,52996,53304]);
+], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707,52036,52363,52683,52996,53304,53617]);
 RPF_REGISTER("g|2067", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
@@ -1559,5 +1569,16 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-28 Compass 2017-2022 research, batches 2506-2510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The clutch kit, manual transmission fluid and clutch fluid types are REAL on early manual front-wheel-drive years and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2515: Nissan Kicks 2018-2024 whole-car build - 2026-12-28
+{
+partId: 'front-door-quarter-glass-right', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Right \u2014 2018\u20132024 Nissan Kicks',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Kicks 2018-2024 research, batches 2511-2515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The brake drum type is REAL on this car - the Kicks uses rear drum brakes - and stays HELD, never a blanket negative. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50958,51275,51595,51924,52251,52571,52884,53196,53506]);
+], [50958,51275,51595,51924,52251,52571,52884,53196,53506,53815]);

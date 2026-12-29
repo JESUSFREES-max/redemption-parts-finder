@@ -1247,8 +1247,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Compass is a liftgate hatch SUV - there is no tailgate (truck). (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Tailgate (Truck) \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Kicks is a liftgate hatch SUV - there is no tailgate (truck). (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32599,32701,32803,32905,33108,33217,33325,34864,34968,35047,35192,35306,35414,35522,36049,36642,36912,37971,38283,38595,38902,39204,39515,39822,40120,40424,40732,41031,41332,41636,41934,42522,42805,43094,43378,43641,43956,44261,44568,44870,45464,45800,46123,46439,46758,47071,47379,47686,47986,48285,48582,48875,49375,49688,49996,50299,50604,50945,51262,51911,52238,52558,52871,53493]);
+], [32397,32499,32599,32701,32803,32905,33108,33217,33325,34864,34968,35047,35192,35306,35414,35522,36049,36642,36912,37971,38283,38595,38902,39204,39515,39822,40120,40424,40732,41031,41332,41636,41934,42522,42805,43094,43378,43641,43956,44261,44568,44870,45464,45800,46123,46439,46758,47071,47379,47686,47986,48285,48582,48875,49375,49688,49996,50299,50604,50945,51262,51911,52238,52558,52871,53493,53802]);
 RPF_REGISTER("g|2136", [
 {
 partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

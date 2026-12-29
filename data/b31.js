@@ -1485,8 +1485,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued US Compass engine is gasoline - there are no glow plugs. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2511: Nissan Kicks 2018-2024 whole-car build - 2026-12-28
+{
+partId: 'glow-plugs', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Glow Plugs \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued US Kicks engine is gasoline - there are no glow plugs. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32356,32458,32558,32660,32762,32864,33067,33170,33278,33386,33831,34818,34925,35108,35147,35259,35367,35475,35690,35798,36128,36426,36716,36973,37748,38344,38656,38963,39576,40181,40490,40793,41092,41398,41697,41995,42293,42583,42871,43439,43707,44017,44322,44629,44936,45204,45540,45866,46189,46505,46824,47137,47445,47752,48052,48351,49248,49550,49752,50062,50365,50713,51019,51656,51985,52632,52945,53257]);
+], [32356,32458,32558,32660,32762,32864,33067,33170,33278,33386,33831,34818,34925,35108,35147,35259,35367,35475,35690,35798,36128,36426,36716,36973,37748,38344,38656,38963,39576,40181,40490,40793,41092,41398,41697,41995,42293,42583,42871,43439,43707,44017,44322,44629,44936,45204,45540,45866,46189,46505,46824,47137,47445,47752,48052,48351,49248,49550,49752,50062,50365,50713,51019,51656,51985,52632,52945,53257,53567]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

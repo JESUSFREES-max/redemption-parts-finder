@@ -1701,8 +1701,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Compass is a liftgate hatch SUV - there is no trunk lid. (2017-2022 Jeep Compass (MP second-generation compact crossover SUV) as catalogued for this range; the engine is the 2.4L Tigershark I4 GAS (port-injected, naturally aspirated, timing chain, coil-on-plug), with a 6-speed automatic (front-wheel drive) or 9-speed automatic (all-wheel drive) and a 6-speed manual offered on early front-wheel-drive years, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV, EV or turbo variant was sold in the US for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Nissan', model: 'Kicks', y0: 2018, y1: 2024,
+title: 'Trunk Lid \u2014 2018\u20132024 Nissan Kicks (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Kicks is a liftgate hatch SUV - there is no trunk lid. (2018-2024 Nissan Kicks (P15 first-generation US subcompact crossover SUV) as catalogued for this range; the engine is the 1.6L HR16DE I4 GAS (naturally aspirated, timing-chain driven, multi-point port injection, coil-on-plug), with an Xtronic continuously variable transmission (CVT) only and front-wheel drive only in the US, electric power steering, a liftgate hatch body, coil springs with a rear torsion beam, front disc and rear drum brakes; no hybrid, PHEV, EV, turbo, diesel, manual-transmission or all-wheel-drive variant was sold in the US for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260,51580,52236,52556,52869,53181,53491]);
+], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260,51580,52236,52556,52869,53181,53491,53800]);
 RPF_REGISTER("g|2074", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
