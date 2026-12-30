@@ -1171,5 +1171,26 @@ rows: [
 { brand: 'Volvo spec', part: 'Differential / AWD coupling fluid — HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no Volvo primary source read this run prints an angle-gear, rear differential or AWD coupling fluid type, grade or capacity for the 2026 car, so no driveline fluid is headlined rather than borrowed from an older XC40 book or a retailer chart. <b>B4 trap, new for 2026:</b> the returning B4 is FRONT-wheel drive — it has no rear differential and no AWD coupling at all, so this entry can only ever apply to a B5 AWD car. Two warnings that ARE settled from the live entries: the rear differential gear oil and the AWD coupling oil are <b>different fluids in different housings</b> — never fill one with the other — and neither is the transmission\'s AW-2. Confirm both specs by VIN at a Volvo parts counter. Grey rows are placeholders only.'
+},
+// Batch 2645: Volvo XC40 2025-2026 engine/transmission assemblies (340-tree reopen, 39 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Volvo', model: 'XC40', y0: 2025, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132026 Volvo XC40',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2641-2645). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.0L turbocharged I4 GAS mild-hybrid (B5) only under the XC40 name for 2025-2026 in the US - the fully electric version is sold as the separate EX40 and its drive assembly does NOT interchange with the B5 gas assembly. There is no diesel XC40 for the US. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Volvo', model: 'XC40', y0: 2025, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132026 Volvo XC40',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2641-2645). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD only on the B5 - the unit does NOT interchange with the electric EX40 single-speed drive unit. Order by the unit actually fitted; TCM programming and adaptation relearn with capable Volvo tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2105,2106,2107,2108,2109,2110,2111,2112,2113,2114,2115,2116,10356,10357,10358,10359,10360,10361,10362,10363,10364,10365,10366,10367,10368,10369,10370,10371,10372,10373,10374,10375,10376,10377,15887,15888,15889,15890,15891,15892,15893,15894,15895,15896,15897,15898,15899,15900,15901,15902,15903,15904,15905,15906,15907,15908,15909,15910,15911,15912,15913,15914,15915,15916,15917,15918,15919,15920,15921,15922,15923,15924,15925,15926,22727,22728,22729,22730,22731,22732,22733,22734,22735,22736,22737,22738,22739,22740,22741,22742,22743,22744,22745,22746,22747,22748,22749,22750,22751,22752,22753,22754,22755,22756,22757,22758,22759,22760,22761,22762,22763,22764,22765,22766]);
+], [2105,2106,2107,2108,2109,2110,2111,2112,2113,2114,2115,2116,10356,10357,10358,10359,10360,10361,10362,10363,10364,10365,10366,10367,10368,10369,10370,10371,10372,10373,10374,10375,10376,10377,15887,15888,15889,15890,15891,15892,15893,15894,15895,15896,15897,15898,15899,15900,15901,15902,15903,15904,15905,15906,15907,15908,15909,15910,15911,15912,15913,15914,15915,15916,15917,15918,15919,15920,15921,15922,15923,15924,15925,15926,22727,22728,22729,22730,22731,22732,22733,22734,22735,22736,22737,22738,22739,22740,22741,22742,22743,22744,22745,22746,22747,22748,22749,22750,22751,22752,22753,22754,22755,22756,22757,22758,22759,22760,22761,22762,22763,22764,22765,22766,54169,54170]);
