@@ -690,5 +690,26 @@ rows: [
 { brand: 'Kia (OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no Kia catalog line pinning an ICCU number to the 2026 EV6 was verified this run, so none is printed. The ICCU combines the on-board charging and low-voltage DC-DC functions on E-GMP cars — symptoms like a dead 12V battery or failed AC charging point here as well as at the battery itself, so diagnose before ordering. ICCU work is high-voltage work, and coverage/recall status must be checked by VIN at a Kia dealer before paying out of pocket. Grey rows are placeholders only.'
+},
+// Batch 2710: Kia EV6 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Kia', model: 'EV6', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Kia EV6',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit.'
+},
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'EV6', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Kia EV6',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2707-2711). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a single-speed electric drive unit - there is no multi-gear automatic, CVT or manual. Single-motor cars carry one rear drive unit; dual-motor AWD cars add a front drive unit, and front vs rear units do NOT interchange. The 2026 pick is separate from the other EV6 year entries. Order by the unit actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2290,2291,2292,2293,2294,2295,2296,6900,6901,6902,6903,6904,6905,6906,6907,6908,6909,6910,6911,6912,6913,6914,6915,6916,6917,6918,6919,21685,21686,21687,21688,21689,21690,21691,21692,21693,21694,21695,21696,21697,21698,21699,21700,21701,21702,21703,21704,21705,21706,21707,21708,21709,21710,21711,21712,21713,21714,21715,21716,21717,21718,21719,21720,21721,21722,21723,21724,21725,21726]);
+], [2290,2291,2292,2293,2294,2295,2296,6900,6901,6902,6903,6904,6905,6906,6907,6908,6909,6910,6911,6912,6913,6914,6915,6916,6917,6918,6919,21685,21686,21687,21688,21689,21690,21691,21692,21693,21694,21695,21696,21697,21698,21699,21700,21701,21702,21703,21704,21705,21706,21707,21708,21709,21710,21711,21712,21713,21714,21715,21716,21717,21718,21719,21720,21721,21722,21723,21724,21725,21726,54297,54298]);

@@ -1053,5 +1053,26 @@ rows: [
 { brand: 'Mopar spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no rear rotor part number or size figure from a Mopar source for the Gladiator has been verified in this catalog\'s research to date, so none is printed for 2026. The rear discs work with the parking brake system; use the service procedure. Measure the disc coming off and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
+},
+// Batch 2708: Jeep Gladiator 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Jeep', model: 'Gladiator', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Jeep Gladiator',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jeep source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2707-2711). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This truck takes the 3.6L V6 GAS (Pentastar) only for 2026 - there is no diesel, four-cylinder or hybrid Gladiator this year, and the 2026 pick is separate from the other Gladiator year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Jeep', model: 'Gladiator', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Jeep Gladiator',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jeep source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2707-2711). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: an 8-speed automatic only for 2026 - there is no manual Gladiator this year, and the unit does NOT interchange with the Wrangler unit without checking fitment by VIN. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [499,500,501,502,3622,3623,3624,3625,3626,3627,3628,3629,3630,8627,8628,8629,8630,8631,8632,8633,8634,8635,8636,8637,8638,8639,8640,8641,8642,8643,8644,8645,8646,12290,12291,12292,12293,12294,12295,12296,12297,12298,12299,12300,12301,12302,12303,12304,12305,12306,12307,12308,12309,12310,12311,12312,12313,12314,12315,12316,12317,19354,19355,19356,19357,19358,19359,19360,19361,19362,19363,19364,19365,19366,19367,19368,19369,19370,19371,19372,19373,19374,19375,19376,19377,19378,19379,19380,19381,19382,19383,19384,19385,19386,19387,19388,19389,19390,19391,19392,19393,19394,19395]);
+], [499,500,501,502,3622,3623,3624,3625,3626,3627,3628,3629,3630,8627,8628,8629,8630,8631,8632,8633,8634,8635,8636,8637,8638,8639,8640,8641,8642,8643,8644,8645,8646,12290,12291,12292,12293,12294,12295,12296,12297,12298,12299,12300,12301,12302,12303,12304,12305,12306,12307,12308,12309,12310,12311,12312,12313,12314,12315,12316,12317,19354,19355,19356,19357,19358,19359,19360,19361,19362,19363,19364,19365,19366,19367,19368,19369,19370,19371,19372,19373,19374,19375,19376,19377,19378,19379,19380,19381,19382,19383,19384,19385,19386,19387,19388,19389,19390,19391,19392,19393,19394,19395,54293,54294]);
