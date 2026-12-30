@@ -877,5 +877,26 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: '41-114 (GM 12622441) — set of 6 (4.3L) or set of 8 (6.6L) — CARRIED from the live layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 GM primary source read this run prints a plug number for the Express, so none is headlined as 2026-verified — the job quantity is stated with it (<b>set of 6 for the 4.3L, set of 8 for the 6.6L</b>, one per cylinder), because a single plug is never the job. CARRIED CONTEXT (labelled): <b>ACDelco 41-114 = GM 12622441</b>, the same iridium plug two ways, is carried from this catalog\'s live 2021-2024 Express plug entry — every 2021-2024 manual read there lists it for BOTH engines, factory gap 0.037-0.043 in, preset, do not re-gap — carried through the live 2025 entry. <b>Trap:</b> the old 6.0L\'s 41-110 does NOT carry to the 6.6L. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the van. Grey rows are placeholders only.'
+},
+// Batch 2663: Chevrolet Express 2025 engine/transmission assemblies (340-tree reopen, 35 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Express', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Chevrolet Express',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2662-2666). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This full-size van takes the 4.3L V6 GAS or the 6.6L V8 GAS for 2025 - the two assemblies do NOT interchange, and there is no diesel US Express on this year (the earlier 2.8L diesel was discontinued before 2025). Order by the VIN engine code and configuration (cargo / passenger / cutaway, wheelbase and GVWR); a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Express', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Chevrolet Express',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2662-2666). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes: an automatic only - units differ by engine and they do NOT interchange. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1029,1030,1031,1032,1033,1034,1048,1049,1050,1051,1052,1053,9851,9852,9853,9854,9855,9856,9857,9858,9859,9860,9861,9862,9863,9864,9865,9866,9867,9868,9869,9870,9871,9872,16112,16113,16114,16115,16116,16117,16118,16119,16120,16121,16122,16123,16124,16125,16126,16127,16128,16129,16130,16131,16132,16133,16134,16135,16136,16137,16138,16139,16140,16141,16142,16143,16144,16145,16146,16147,16148,16149,16150,23535,23536,23537,23538,23539,23540,23541,23542,23543,23544]);
+], [1029,1030,1031,1032,1033,1034,1048,1049,1050,1051,1052,1053,9851,9852,9853,9854,9855,9856,9857,9858,9859,9860,9861,9862,9863,9864,9865,9866,9867,9868,9869,9870,9871,9872,16112,16113,16114,16115,16116,16117,16118,16119,16120,16121,16122,16123,16124,16125,16126,16127,16128,16129,16130,16131,16132,16133,16134,16135,16136,16137,16138,16139,16140,16141,16142,16143,16144,16145,16146,16147,16148,16149,16150,23535,23536,23537,23538,23539,23540,23541,23542,23543,23544,54203,54204]);

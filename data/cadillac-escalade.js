@@ -1268,5 +1268,47 @@ rows: [
 { brand: 'GM spec', part: 'Premium 93 octane highly recommended, 87 minimum; no E85/FlexFuel, max 15% ethanol — 26.0 gal short / 31.5 gal long wheelbase; EPA 17 MPG combined (2WD 14/23, 4WD 14/21), 442 miles total range', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Verified for 2020 from primary sources read first-hand this run. The <b>2020 owner\'s manual</b> (GMNA 13566588, p.234) governs the octane headline: <b>premium unleaded gasoline meeting ASTM D4814 with a posted octane rating of 93 (R+M)/2 is HIGHLY RECOMMENDED</b> for best performance and fuel economy; <b>87 can be used</b>, but below 93 expect reduced acceleration and fuel economy, and if knocking occurs use 93 as soon as possible; <b>do not use E85 or FlexFuel, and no gasoline over 15% ethanol</b>; GM recommends <b>TOP TIER</b> Detergent Gasoline. The <b>EPA</b> record agrees on the fuel family and adds the ratings: both cars <b>Premium Gasoline</b> (vehicle pages print Fuel Type <b>Premium Gasoline Required</b>) — <b>2WD 17 MPG combined (14 city / 23 hwy), 4WD 17 MPG combined (14 / 21), both 442 miles total range, 5.9 gal/100 mi</b>; tailpipe 517 grams/mile (2WD) / 537 (4WD). <b>Tank sizes are the book\'s, split by wheelbase:</b> the manual\'s capacities table (p.353) prints <b>short wheelbase 26.0 gal (98.4 L), long wheelbase (ESV) 31.5 gal (119.2 L)</b> — Cadillac\'s pressroom rounds the ESV figure to 31 gal, disclosed, and the book governs. The EPA prints a 26.0-gallon tank (Edmunds-provided per its footnote) for both its listings, so its <b>442-mile range is the short-wheelbase figure — no ESV range is stated or computed here</b>, because the EPA lists no separate ESV. <b>Generation fences:</b> the 2021-on truck\'s book softens the octane line to 91-or-greater and its tanks shrink to 24.0 / 28.0 gal with 16 MPG ratings — none of that scopes back onto this K2 truck, and this truck\'s 93-highly-recommended line does not scope forward. Annual-cost figures move with EPA fuel-price dates ($3,950 on the PowerSearch crawl for both cars, $4,550 on the 2WD vehicle page\'s crawl), so only the MPG / range figures are treated as stable. Capless filler, no fuel cap. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
+},
+// Batch 2662: Cadillac Escalade 2025 engine/transmission assemblies (340-tree reopen, 35 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Cadillac Escalade',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2662-2666). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 6.2L V8 GAS (including the supercharged V-series version, distinguished where fitted) or the 3.0L Duramax turbo I6 DIESEL for 2025 - GAS and DIESEL assemblies are never interchangeable, and the supercharged assembly does NOT interchange with the naturally aspirated gas assembly. Order by the VIN engine code and fuel; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Cadillac Escalade',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2662-2666). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only - units differ by engine and by RWD vs 4WD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2665: Cadillac Escalade 2026 engine/transmission assemblies (340-tree reopen, 34 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'Escalade', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Cadillac Escalade',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2662-2666). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 6.2L V8 GAS (including the supercharged V-series version, distinguished where fitted) or the 3.0L Duramax turbo I6 DIESEL for 2026 - GAS and DIESEL assemblies are never interchangeable, and the supercharged assembly does NOT interchange with the naturally aspirated gas assembly. This 2026 entry does NOT cover the 2025 pick, which carries its own assembly entries. Order by the VIN engine code and fuel; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'Escalade', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Cadillac Escalade',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2662-2666). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only - units differ by engine and by RWD vs 4WD and they do NOT interchange, and they do NOT interchange with earlier-generation units. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1656,1657,1658,1659,1660,1661,1787,1788,1789,1790,1791,1792,1793,1794,1795,9698,9699,9700,9701,9702,9703,9704,9705,9706,9707,9708,9709,9710,9711,9712,9713,9714,9715,9716,9717,9718,9719,13293,13294,13295,13296,13297,13298,13299,13300,13301,13302,13303,13304,13305,13306,13307,13308,13309,13310,13311,13312,13313,13314,13315,13316,13317,13318,13319,13320,13321,13322,13323,13324,13325,13326,19396,19397,19398,19399,19400,19401,19402,19403,19404,19405,19406,19407,19408,19409,19410,19411,19412,19413,19414,19415,19416,19417,19418,19419,19420,19421,19422,19423,19424,19425,19426,19427,19428,19429,19430,19431,19432,19433,19434,19435,19436,19437,24701,24702,24703,24704,24705,24706,24707,24708,24709,24710]);
+], [1656,1657,1658,1659,1660,1661,1787,1788,1789,1790,1791,1792,1793,1794,1795,9698,9699,9700,9701,9702,9703,9704,9705,9706,9707,9708,9709,9710,9711,9712,9713,9714,9715,9716,9717,9718,9719,13293,13294,13295,13296,13297,13298,13299,13300,13301,13302,13303,13304,13305,13306,13307,13308,13309,13310,13311,13312,13313,13314,13315,13316,13317,13318,13319,13320,13321,13322,13323,13324,13325,13326,19396,19397,19398,19399,19400,19401,19402,19403,19404,19405,19406,19407,19408,19409,19410,19411,19412,19413,19414,19415,19416,19417,19418,19419,19420,19421,19422,19423,19424,19425,19426,19427,19428,19429,19430,19431,19432,19433,19434,19435,19436,19437,24701,24702,24703,24704,24705,24706,24707,24708,24709,24710,54201,54202,54207,54208]);
