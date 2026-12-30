@@ -2415,13 +2415,15 @@ companion: '<b>Held honestly:</b> engine mounts ARE fitted - and this part type 
 },
 {
 partId: 'valve-cover-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Valve Cover Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Valve Cover Gasket - number HELD',
+title: 'Valve Cover Gasket Set \u2014 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '12030-5A2-A01',
 rows: [
-{ brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'AUTOMAJOR', part: '12030-5A2-A01 (AUTOMAJOR AM179/1) \u2014 full set \u2014 cover gasket, 4 spark plug tube seals, grommets \u2014 \u2605 DE\'S PICK: De ordered this set himself 2026-12-29 for Victor Shinden\'s 2016 CR-V job as a trial (off brand worth a try) \u2014 ordered, not yet installed/proved, no Gold treatment', dePick: true, price: 'See listing', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B09TT1WSTN?tag=redemptionm06-20' },
+{ brand: 'FEL-PRO', part: 'VS 50953 R \u2014 full set (name-brand route)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '12030-5A2-A01 \u2014 genuine full set', price: '\u2014', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> a valve cover gasket IS fitted on the K24W9 rocker cover and is renewed when the cover comes off (spark plug tube seals ride with it on this engine family). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'OE numbers verified 2026-12-27/29: full set <b>12030-5A2-A01</b>; the gasket alone is <b>12341-5A2-A01</b>. Mahle full set is <b>VS50887</b>; Fel-Pro full set is <b>VS 50953 R</b>. <b>TRAPS:</b> Mahle <b>VS50916</b> is GASKET ONLY (no tube seals/grommets); older Fel-Pro <b>VS 50614 R</b> fits CR-V only through 2014 and does NOT fit this car. <b>DE\'S PICK (2026-12-29, value record dated 2026-12-29 in batch-2026-12-29-crv-automajor-depick.json):</b> De ordered the Amazon AUTOMAJOR full set himself for this job \u2014 $18.45, Prime Overnight, 4.5 stars / 535 ratings on his 2026-12-29 screenshots (Amazon price not printed on the row); among FULL SETS it beats Fel-Pro (~$44+) and genuine Honda (~$54+) by more than 15%; the cheaper Mahle VS50916 is gasket-only, not the whole job. Ordered as a trial \u2014 not yet installed or proved, so purple De\'s Pick only, no gold.'
 },
 {
 partId: 'camshaft-position-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

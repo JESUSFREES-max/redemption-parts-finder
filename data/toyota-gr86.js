@@ -1067,5 +1067,26 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2621-2625). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed manual or a 6-speed automatic - manual and automatic units do NOT interchange. This GR86 is RWD only. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2652: Toyota GR86 2025 engine/transmission assemblies (340-tree reopen, 38 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Toyota GR86',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe takes the 2.4L flat-four GAS (FA24, naturally aspirated) only for 2025 in the US - there is no turbo, hybrid or diesel US GR86 on this generation, and the assembly does NOT interchange with the Subaru BRZ assembly without verification by VIN even though the cars are twins. Order by the VIN engine code and transmission fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Toyota GR86',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed manual or a 6-speed automatic - the two units do NOT interchange, and neither interchanges with the BRZ unit without verification by VIN. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on the automatic. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [503,504,505,506,3982,3983,3984,3985,3986,3987,3988,3989,3990,3991,3992,16347,16348,16349,16350,16351,16352,16353,16354,16355,16356,16357,16358,16359,16360,16361,16362,16363,16364,16365,16366,16367,16368,16369,16370,16371,16372,16373,16374,16375,16376,16377,16378,16379,16380,16381,16382,16383,16384,16734,16735,16736,16737,16738,16739,16740,16741,16742,16743,16744,16745,16746,16747,16748,16749,16750,16751,16752,16753,16754,16755,16756,16757,16758,16759,16760,16761,16762,16763,16764,16765,16766,16767,16768,16769,16770,16771,16772,16773,16774,16775,54125,54126]);
+], [503,504,505,506,3982,3983,3984,3985,3986,3987,3988,3989,3990,3991,3992,16347,16348,16349,16350,16351,16352,16353,16354,16355,16356,16357,16358,16359,16360,16361,16362,16363,16364,16365,16366,16367,16368,16369,16370,16371,16372,16373,16374,16375,16376,16377,16378,16379,16380,16381,16382,16383,16384,16734,16735,16736,16737,16738,16739,16740,16741,16742,16743,16744,16745,16746,16747,16748,16749,16750,16751,16752,16753,16754,16755,16756,16757,16758,16759,16760,16761,16762,16763,16764,16765,16766,16767,16768,16769,16770,16771,16772,16773,16774,16775,54125,54126,54181,54182]);

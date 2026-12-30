@@ -813,5 +813,26 @@ rows: [
 { brand: 'Audi spec', part: 'Spark plugs, set of 4 — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026 on the number: no Audi primary source or plug-maker catalog line read this run names the B10 2026 A5 plug, so no NGK/Bosch code and no VW/Audi box number is headlined. The job quantity is headlined instead: a <b>set of 4</b> — one per cylinder, the quantity the job needs; a single plug is never the job. This catalog\'s live 2025 A5 layer HELD this same scope on the same basis. <b>Trap:</b> the B9 A5 plug numbers in this catalog (Gen-4 SILFER8C7ES 94712 / OE 06K905601M family and the Gen-3 family) are NOT carried to this generation. Read the code on a plug removed, or confirm by VIN, before ordering — and buy genuine: counterfeit iridium plugs are judged on seller and listing evidence, never on price alone. Grey rows are placeholders only.'
+},
+// Batch 2654: Audi A5 2025 engine/transmission assemblies (340-tree reopen, 38 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Audi', model: 'A5', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Audi A5',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 2.0L turbo I4 GAS for 2025 in the US on the new A5 generation - the S5 3.0L turbo V6 GAS is a different assembly and does NOT interchange, and there is no diesel US A5 on this generation. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'A5', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Audi A5',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a 7-speed S tronic dual-clutch automatic only, quattro AWD - it does NOT interchange with the previous generation\'s units without verification by VIN. Order by the unit actually fitted; mechatronic coding and adaptation relearn with capable Audi tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1315,1316,1317,1318,1319,1320,1321,10732,10733,10734,10735,10736,10737,10738,10739,10740,10741,10742,10743,10744,10745,10746,10747,10748,10749,10750,10751,10752,10753,10754,16413,16414,16415,16416,16417,16418,16419,16420,16421,16422,16423,16424,16425,16426,16427,16428,16429,16430,16431,16432,16433,16434,16435,16436,16437,16438,16439,16440,16441,16442,16443,16444,16445,16446,16447,16448,16449,16450,23515,23516,23517,23518,23519,23520,23521,23522,23523,23524]);
+], [1315,1316,1317,1318,1319,1320,1321,10732,10733,10734,10735,10736,10737,10738,10739,10740,10741,10742,10743,10744,10745,10746,10747,10748,10749,10750,10751,10752,10753,10754,16413,16414,16415,16416,16417,16418,16419,16420,16421,16422,16423,16424,16425,16426,16427,16428,16429,16430,16431,16432,16433,16434,16435,16436,16437,16438,16439,16440,16441,16442,16443,16444,16445,16446,16447,16448,16449,16450,23515,23516,23517,23518,23519,23520,23521,23522,23523,23524,54185,54186]);

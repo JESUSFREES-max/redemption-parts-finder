@@ -776,5 +776,26 @@ rows: [
 { brand: 'Jaguar spec', part: 'Premium gasoline (EPA FuelEconomy.gov 2026 listing) — 2.0L: 24 MPG combined (22 city / 27 hwy), 526 miles range; MHEV 3.0L: 21 MPG (19/25), 460 miles; SVR 5.0L: 17 MPG (15/21), 372 miles; tank 21.9 gal', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Verified for 2026 from a primary source read first-hand this run. EPA FuelEconomy.gov certifies the <b>2026 Jaguar F-Pace 2.0 L</b> at <b>24 MPG combined (22 city / 27 hwy), 526 miles total range, $2,800 annual fuel cost, MSRP $57,000</b>; the <b>F-Pace MHEV 3.0 L</b> at <b>21 MPG combined (19/25), 460 miles, $3,200/yr, MSRP $66,500</b>; and the <b>F-Pace SVR 5.0 L</b> at <b>17 MPG combined (15/21), 372 miles, $3,950/yr, MSRP $92,400</b> — all Premium Gasoline, all Automatic (S8). The EPA mobile page for the 2.0L car (id 48985) prints <b>tank size 21.9 gallons</b>, consistent with all three ranges at their combined ratings. <b>Never blend them:</b> the SVR uses roughly 40 percent more fuel per mile than the 2.0L car. Annual-cost figures move with EPA fuel-price dates (other EPA mirrors print different costs for the same car), so the MPG / range / tank figures are the stable record. <b>Fence:</b> the E-Pace EPA lines are a different car. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
+},
+// Batch 2653: Jaguar F-Pace 2025 engine/transmission assemblies (340-tree reopen, 38 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Jaguar F-Pace',
+oemBrand: 'Jaguar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jaguar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.0L turbo I4 GAS (P250), the 3.0L turbo I6 GAS mild-hybrid (P400) or the 5.0L supercharged V8 GAS (SVR) for 2025 depending on trim - the three assemblies do NOT interchange, and there is no diesel US F-Pace on this generation. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Jaguar F-Pace',
+oemBrand: 'Jaguar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jaguar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD - units differ by engine and they do NOT interchange. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with capable Jaguar tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2711,2712,2713,2714,2715,2716,2717,2718,2719,2720,2892,2893,2894,2895,2896,2897,2898,2899,2900,2901,16034,16035,16036,16037,16038,16039,16040,16041,16042,16043,16044,16045,16046,16047,16048,16049,16050,16051,16052,16053,16054,16055,16056,16057,16058,16059,16060,16061,16062,16063,16064,16065,16066,16067,16068,16069,16070,16071,24351,24352,24353,24354,24355,24356,24357,24358,24359,24360]);
+], [2711,2712,2713,2714,2715,2716,2717,2718,2719,2720,2892,2893,2894,2895,2896,2897,2898,2899,2900,2901,16034,16035,16036,16037,16038,16039,16040,16041,16042,16043,16044,16045,16046,16047,16048,16049,16050,16051,16052,16053,16054,16055,16056,16057,16058,16059,16060,16061,16062,16063,16064,16065,16066,16067,16068,16069,16070,16071,24351,24352,24353,24354,24355,24356,24357,24358,24359,24360,54183,54184]);
