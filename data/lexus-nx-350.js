@@ -1101,5 +1101,26 @@ rows: [
 { brand: 'Lexus spec', part: 'LED headlamp assembly (each side, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
+},
+// Batch 2743: Lexus NX 350 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Lexus NX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2742-2746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.4L turbo I4 GAS only for 2026 - the NX 350 is the gas turbo model; the NX 250, NX 350h hybrid and NX 450h+ plug-in hybrid are separate model entries and their assemblies do NOT interchange with this one. The 2026 pick is separate from the other NX 350 year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Lexus NX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2742-2746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic (Direct Shift-8AT) only, all-wheel drive only for the NX 350 in 2026 - there is no FWD, CVT, or manual version of this model. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1357,1358,1359,1360,4486,4487,4488,4489,4490,4491,4492,4493,4494,4495,4496,4497,5799,5800,5801,5802,5803,5804,5805,5806,5807,5808,10422,10423,10424,10425,10426,10427,10428,10429,10430,10431,10432,10433,10434,10435,10436,10437,10438,10439,10440,10441,10442,23127,23128,23129,23130,23131,23132,23133,23134,23135,23136,23137,23138,23139,23140,23141,23142,23143,23144,23145,23146,23147,23148,23149,23150,23151,23152,23153,23154,23155,23156,23157,23158,23159,23160,23161,23162,23163,23164,23165,23166]);
+], [1357,1358,1359,1360,4486,4487,4488,4489,4490,4491,4492,4493,4494,4495,4496,4497,5799,5800,5801,5802,5803,5804,5805,5806,5807,5808,10422,10423,10424,10425,10426,10427,10428,10429,10430,10431,10432,10433,10434,10435,10436,10437,10438,10439,10440,10441,10442,23127,23128,23129,23130,23131,23132,23133,23134,23135,23136,23137,23138,23139,23140,23141,23142,23143,23144,23145,23146,23147,23148,23149,23150,23151,23152,23153,23154,23155,23156,23157,23158,23159,23160,23161,23162,23163,23164,23165,23166,54363,54364]);
