@@ -711,5 +711,26 @@ rows: [
 { brand: 'GM spec', part: 'No kit verified', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> the carried 2025 record is explicit that this car has <b>no spare, no tire-changing equipment and no storage place</b>, and no GM source read for this catalog catalogues a factory tire mobility kit for the Lyriq in any year — so no kit is printed for 2026. The flat-tire system is the <b>self-sealing tires</b> themselves (both 2026 sizes, Cadillac Pressroom) plus roadside assistance. If a sealant is ever used, the live 2026 TPMS entry warns: <b>GM-approved sealant only</b> — non-approved sealant can damage the TPMS sensors outside warranty. Grey rows are placeholders only.'
+},
+// Batch 2692: Cadillac Lyriq 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'Lyriq', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Cadillac Lyriq',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit.'
+},
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'Lyriq', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Cadillac Lyriq',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2692-2696). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a single-speed electric drive unit - there is no multi-gear automatic, CVT or manual. Single-motor cars carry one rear drive unit; dual-motor AWD cars add a front drive unit, and front vs rear units do NOT interchange. The 2026 pick is separate from the 2023-2025 Lyriq entries. Order by the unit actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3062,3063,3064,3065,3066,3067,3068,3069,3070,10779,10780,10781,10782,10783,10784,10785,10786,10787,10788,10789,10790,10791,10792,10793,10794,10795,10796,10797,10798,10799,10800,10801,21576,21577,21578,21579,21580,21581,21582,21583,21584,21585,21586,21587,21588,21589,21590,21591,21592,21593,21594,21595,21596,21597,21598,21599,21600,21601,21602,21603,21604,21605,21606,21607,21608,21609,21610,21611,21612,21613,21614]);
+], [3062,3063,3064,3065,3066,3067,3068,3069,3070,10779,10780,10781,10782,10783,10784,10785,10786,10787,10788,10789,10790,10791,10792,10793,10794,10795,10796,10797,10798,10799,10800,10801,21576,21577,21578,21579,21580,21581,21582,21583,21584,21585,21586,21587,21588,21589,21590,21591,21592,21593,21594,21595,21596,21597,21598,21599,21600,21601,21602,21603,21604,21605,21606,21607,21608,21609,21610,21611,21612,21613,21614,54261,54262]);
