@@ -1196,5 +1196,26 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 9-speed automatic only - units differ by RWD vs 4WD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2714: Nissan Armada 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Armada', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Nissan Armada',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2712-2716). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 3.5L twin-turbo V6 GAS only for 2026 (standard tuning, with the NISMO trim carrying a higher-output tuning of the same engine - dressed and calibrated differently, so order by trim as well as VIN) - there is no V8, diesel or hybrid Armada this year, and the 2026 pick is separate from the other Armada year entries. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Armada', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Nissan Armada',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2712-2716). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 9-speed automatic only for 2026 - there is no manual or CVT Armada, and 2WD and 4WD cars differ in transfer/output arrangement, so order by drivetrain as well as VIN. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [621,622,623,624,2864,2865,2866,2867,2868,2869,2870,2871,3531,3532,3533,3534,3535,3536,3537,3538,3539,6353,6354,6355,6356,6357,6358,6359,6360,6361,6362,6363,6364,6365,6366,6367,6368,6369,6370,14788,14789,14790,14791,14792,14793,14794,14795,14796,14797,14798,14799,14800,14801,14802,14803,14804,14805,14806,14807,14808,14809,14810,14811,14812,14813,14814,14815,14816,14817,14818,14819,14820,14821,19480,19481,19482,19483,19484,19485,19486,19487,19488,19489,19490,19491,19492,19493,19494,19495,19496,19497,19498,19499,19500,19501,19502,19503,19504,19505,19506,19507,19508,19509,19510,19511,19512,19513,19514,19515,19516,19517,19518,19519,19520,19521,54117,54118]);
+], [621,622,623,624,2864,2865,2866,2867,2868,2869,2870,2871,3531,3532,3533,3534,3535,3536,3537,3538,3539,6353,6354,6355,6356,6357,6358,6359,6360,6361,6362,6363,6364,6365,6366,6367,6368,6369,6370,14788,14789,14790,14791,14792,14793,14794,14795,14796,14797,14798,14799,14800,14801,14802,14803,14804,14805,14806,14807,14808,14809,14810,14811,14812,14813,14814,14815,14816,14817,14818,14819,14820,14821,19480,19481,19482,19483,19484,19485,19486,19487,19488,19489,19490,19491,19492,19493,19494,19495,19496,19497,19498,19499,19500,19501,19502,19503,19504,19505,19506,19507,19508,19509,19510,19511,19512,19513,19514,19515,19516,19517,19518,19519,19520,19521,54117,54118,54305,54306]);
