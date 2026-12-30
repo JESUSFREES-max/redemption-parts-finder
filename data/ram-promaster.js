@@ -1253,5 +1253,26 @@ rows: [
 { brand: 'Ram spec', part: 'Shell L12108 — 1.9 qt (1.8 L), drain and fill at 150,000 miles', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 Owner\'s Manual (E3, read first-hand this run): the EV fluids table (p.256) reads <b>Electric Drive Module (EDM) — we recommend using Shell L12108</b>, the EV capacities table (p.258) prints the EDM at <b>1.9 qt (1.8 L)</b>, and the EV Maintenance Plan schedules <b>drain and fill the Electric Drive Module</b> (the 150,000-mile line carried from the verified 2025 plan, whose interval structure the 2026 EV plan retains). There is no automatic transmission and no ATF on this vehicle: the gas van\'s ZF 8 &amp; 9 Speed ATF must never go in the drive module. Grey rows.'
+},
+// Batch 2730: Ram ProMaster 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Ram', model: 'ProMaster', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ram ProMaster',
+oemBrand: 'Ram (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ram (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ram (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ram source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2727-2731). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This van takes the 3.6L Pentastar V6 GAS only for 2026 - there is no diesel or four-cylinder ProMaster in the US this year, and its assembly is ordered by VIN (the van application differs from other Pentastar applications). The 2026 pick is separate from the other ProMaster year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ram', model: 'ProMaster', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ram ProMaster',
+oemBrand: 'Ram (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ram (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ram (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ram source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2727-2731). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes: a 9-speed automatic only, front-wheel drive only - there is no RWD or AWD ProMaster, and its units do NOT interchange with the previous generation\'s 6-speed units. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1008,1009,1010,5112,5113,5114,5115,5116,5117,5118,5119,5120,5121,5122,5123,5124,5125,5126,5127,9873,9874,9875,9876,9877,9878,9879,9880,9881,9882,9883,9884,9885,9886,9887,9888,9889,9890,9891,9892,9893,9894,16072,16073,16074,16075,16076,16077,16078,16079,16080,16081,16082,16083,16084,16085,16086,16087,16088,16089,16090,16091,16092,16093,16094,16095,16096,16097,16098,16099,16100,16101,16102,16103,16104,16105,16106,16107,16108,16109,16110,16111,19942,19943,19944,19945,19946,19947,19948,19949,19950,19951,19952,19953,19954,19955,19956,19957,19958,19959,19960,19961,19962,19963,19964,19965,19966,19967,19968,19969,19970,19971,19972,19973,19974,19975,19976,19977,19978,19979,19980,19981,19982,19983]);
+], [1008,1009,1010,5112,5113,5114,5115,5116,5117,5118,5119,5120,5121,5122,5123,5124,5125,5126,5127,9873,9874,9875,9876,9877,9878,9879,9880,9881,9882,9883,9884,9885,9886,9887,9888,9889,9890,9891,9892,9893,9894,16072,16073,16074,16075,16076,16077,16078,16079,16080,16081,16082,16083,16084,16085,16086,16087,16088,16089,16090,16091,16092,16093,16094,16095,16096,16097,16098,16099,16100,16101,16102,16103,16104,16105,16106,16107,16108,16109,16110,16111,19942,19943,19944,19945,19946,19947,19948,19949,19950,19951,19952,19953,19954,19955,19956,19957,19958,19959,19960,19961,19962,19963,19964,19965,19966,19967,19968,19969,19970,19971,19972,19973,19974,19975,19976,19977,19978,19979,19980,19981,19982,19983,54337,54338]);

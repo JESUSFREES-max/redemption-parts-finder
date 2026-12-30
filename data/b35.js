@@ -859,5 +859,16 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit.'
+},
+// Batch 2731: Tesla Cybertruck 2024-2025 engine/transmission assemblies (340-tree reopen) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Tesla', model: 'Cybertruck', y0: 2024, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132025 Tesla Cybertruck',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this truck. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this truck (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this truck is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Entry recorded 2026-12-30 (batches 2727-2731, 340-tree reopen stocking) so this truck is not counted complete without the assembly question answered.'
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339]);

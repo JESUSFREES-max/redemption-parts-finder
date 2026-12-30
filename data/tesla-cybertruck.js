@@ -519,5 +519,26 @@ rows: [
 { brand: 'Tesla spec', part: 'Lithium-ion 48V, 4 Ah (part number held) — CARRIED from the live 2024-2025 layer, see companion; part number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Tesla source read this run prints a low-voltage battery rating, so none is headlined as 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Cybertruck entry records — Cybertruck has NO 12V system: its low-voltage battery is a proprietary <b>48V lithium-ion unit rated 4 amp hour</b>, per the owner\'s manual Battery - Low Voltage specifications there, the whole system a 48V mid-voltage architecture; service requires a 48V maintainer and a Learn New Battery routine plus a battery health test after replacement — there is no owner DIY procedure. <b>Traps:</b> a 12V lead-acid battery will not work in this truck, a 12V charger/maintainer must never be connected to it, and no other Tesla\'s LV battery belongs here (not the Model 3/Y lead-acid 1129182-00-B, not the Model 3/Y 15.5V/16V lithium unit — both named only as do-not-fit context). The 48V unit\'s Tesla part number stays held — no Tesla page in the live layer\'s record or read this run publishes it. Grey rows are placeholders only.'
+},
+// Batch 2731: Tesla Cybertruck 2024-2025 engine/transmission assemblies (340-tree reopen) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Tesla', model: 'Cybertruck', y0: 2024, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132025 Tesla Cybertruck',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this truck. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this truck (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this truck is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Entry recorded 2026-12-30 (batches 2727-2731, 340-tree reopen stocking) so this truck is not counted complete without the assembly question answered.'
+},
+{
+partId: 'transmission-assembly', make: 'Tesla', model: 'Cybertruck', y0: 2024, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2024\u20132025 Tesla Cybertruck',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Tesla source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2727-2731). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: single-speed electric drive unit(s) - there is no conventional automatic, CVT, or manual. Rear-wheel-drive trucks carry one rear drive unit; dual-motor AWD trucks carry a front AND a rear unit; tri-motor Cyberbeast trucks carry a front unit and two rear units, and the front and rear units do NOT interchange. Cybertruck units are model-specific - do not assume a Model 3/Y unit fits without verification. Order by the unit actually fitted (front/rear, RWD/AWD/Cyberbeast); drive-unit replacement involves high-voltage procedures and software/configuration work with Tesla-capable tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2930,2931,2932,2933,2934,2935,2936,2937,2938,2939,2940,2941,2942,2943,2944,2945,2946,11077,11078,11079,11080,11081,11082,11083,11084,11085,11086,11087,11088,11089,11090,11091,11092,11093,11094,11095,11096,11097,11098,11099,11100,23595,23596,23597,23598,23599,23600,23601,23602,23603,23604]);
+], [2930,2931,2932,2933,2934,2935,2936,2937,2938,2939,2940,2941,2942,2943,2944,2945,2946,11077,11078,11079,11080,11081,11082,11083,11084,11085,11086,11087,11088,11089,11090,11091,11092,11093,11094,11095,11096,11097,11098,11099,11100,23595,23596,23597,23598,23599,23600,23601,23602,23603,23604,54339,54340]);

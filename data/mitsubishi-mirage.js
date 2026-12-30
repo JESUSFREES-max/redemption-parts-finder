@@ -422,5 +422,26 @@ rows: [
 { brand: 'Mitsubishi spec', part: '14 x 4.5J / 15 x 5J (PCD 100 mm, offset 46 mm)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified first-hand in the owner\'s manual Tires and wheels table (p.11-5): wheel size 14 x 4 1/2J with the 165/65R14 tire, 15 x 5 J with the 175/55R15 tire, PCD 3.93 in (100 mm), offset (inset) 1.81 in (46 mm).</b> 2024 trim pattern (Mitsubishi/dealer published): 14-inch steel with covers on ES, 14-inch alloy on LE hatch, 15-inch alloys on Black Edition/SE/RALLIART — the table, not the trim chart, is what a replacement wheel must match. Wheel nuts torque to 65–80 ft-lb (own lug-nuts entry). No Mitsubishi wheel part number is printed in the manual, so none is stated. Grey rows are placeholders only.'
+},
+// Batch 2728: Mitsubishi Mirage 2024 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Mitsubishi', model: 'Mirage', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132024 Mitsubishi Mirage',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mitsubishi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2727-2731). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 1.2L I3 GAS only for 2024 - there is no other Mirage engine in the US this year, and the sedan (G4) and hatchback share this engine family but assemblies are ordered by body/VIN. The 2024 pick is separate from the other Mirage year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Mitsubishi', model: 'Mirage', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024\u20132024 Mitsubishi Mirage',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mitsubishi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2727-2731). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a CVT only for US 2024 cars - there is no conventional automatic this year, and CVT units do NOT interchange with the earlier manual-transmission cars. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [16611,16612,16613,16614,16615,16616,16617,16618,16619,16620,16621,16622,16623,16624,16625,16626,16627,16628,16629,16630,16631,16632,16633,16634,16635,16636,16637,16638,16639,16640,16641,16642,16643,16644,16645,16646,16647,16648,16649,16650,16651]);
+], [16611,16612,16613,16614,16615,16616,16617,16618,16619,16620,16621,16622,16623,16624,16625,16626,16627,16628,16629,16630,16631,16632,16633,16634,16635,16636,16637,16638,16639,16640,16641,16642,16643,16644,16645,16646,16647,16648,16649,16650,16651,54333,54334]);
