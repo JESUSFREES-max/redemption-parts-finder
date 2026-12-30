@@ -652,5 +652,26 @@ rows: [
 { brand: 'Hyundai/Genesis (OEM)', part: 'CV Axle', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Axle numbers split by side and engine and are HELD by VIN — 2.5T and 3.5T shafts are not assumed interchangeable on shared platform alone. Grey rows are placeholders only.'
+},
+// Batch 2667: Genesis GV70 2026 engine/transmission assemblies (340-tree reopen, next in queue) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Genesis GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.5L turbocharged I4 GAS or the 3.5L twin-turbo V6 GAS for 2026 - the two assemblies do NOT interchange, and neither interchanges with the Electrified GV70 electric drive units (a separate model with no engine assembly). Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Genesis GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD only - units differ by engine and they do NOT interchange. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2117,2118,2119,2120,2348,2349,2350,2351,2352,2353,2354,2355,2356,2357,2358,2359,2360,4229,4230,4231,4232,4233,4234,4235,4236,22367,22368,22369,22370,22371,22372,22373,22374,22375,22376,22377,22378,22379,22380,22381,22382,22383,22384,22385,22386,22387,22388,22389,22390,22391,22392,22393,22394,22395,22396,22397,22398,22399,22400,22401,22402,22403,22404,22405,22406]);
+], [2117,2118,2119,2120,2348,2349,2350,2351,2352,2353,2354,2355,2356,2357,2358,2359,2360,4229,4230,4231,4232,4233,4234,4235,4236,22367,22368,22369,22370,22371,22372,22373,22374,22375,22376,22377,22378,22379,22380,22381,22382,22383,22384,22385,22386,22387,22388,22389,22390,22391,22392,22393,22394,22395,22396,22397,22398,22399,22400,22401,22402,22403,22404,22405,22406,54211,54212]);

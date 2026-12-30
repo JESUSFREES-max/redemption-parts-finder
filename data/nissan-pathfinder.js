@@ -1589,5 +1589,26 @@ rows: [
 { brand: 'Nissan spec', part: 'Sway bar link (pair, by axle/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no sway-bar (stabilizer) link number for the R53 was verified in a Nissan primary source this run; front and rear links are separate parts and Rock Creek\'s off-road-tuned suspension (Nissan USA 2026) is not assumed to share them. Job label <b>pair</b> per axle. <b>NEEDS CONFIRMATION</b> by VIN. Grey rows are placeholders only.'
+},
+// Batch 2671: Nissan Pathfinder 2022-2026 engine/transmission assemblies (340-tree reopen, current generation) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2022\u20132026 Nissan Pathfinder',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 3.5L V6 GAS only on this generation in the US - there is no hybrid, turbo-four or diesel US Pathfinder on this generation, and the assembly does NOT interchange with the previous generation\'s V6 without VIN verification. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2022\u20132026 Nissan Pathfinder',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 9-speed automatic only (this generation dropped the CVT) - units differ by FWD vs 4WD and they do NOT interchange with the previous generation\'s CVT. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [267,884,885,886,887,3650,3651,3652,3653,3654,3655,3656,3657,3658,3659,3660,3661,3662,3663,3664,6137,6138,6139,6140,6141,6142,6143,6144,6145,6146,6147,6148,6149,6150,6151,6152,6153,6154,6155,6156,13830,13831,13832,13833,13834,13835,13836,13837,13838,13839,13840,13841,13842,13843,13844,13845,13846,13847,13848,13849,13850,13851,13852,13853,13854,13855,13856,13857,13858,13859,13860,13861,13862,13863,18328,18329,18330,18331,18332,18333,18334,18335,18336,18337,18338,18339,18340,18341,18342,18343,18344,18345,18346,18347,18348,18349,18350,18351,18352,18353,18354,18355,18356,18357,18358,18359,18360,18361,18362,18363,18364,18365,18366,18367,18368,18369,21927,21928,21929,21930,21931,21932,21933,21934,21935,21936,21937,21938,21939,21940,21941,21942,21943,21944,21945,21946,21947,21948,21949,21950,21951,21952,21953,21954,21955,21956,21957,21958,21959,21960,21961,21962,21963,21964,21965,21966]);
+], [267,884,885,886,887,3650,3651,3652,3653,3654,3655,3656,3657,3658,3659,3660,3661,3662,3663,3664,6137,6138,6139,6140,6141,6142,6143,6144,6145,6146,6147,6148,6149,6150,6151,6152,6153,6154,6155,6156,13830,13831,13832,13833,13834,13835,13836,13837,13838,13839,13840,13841,13842,13843,13844,13845,13846,13847,13848,13849,13850,13851,13852,13853,13854,13855,13856,13857,13858,13859,13860,13861,13862,13863,18328,18329,18330,18331,18332,18333,18334,18335,18336,18337,18338,18339,18340,18341,18342,18343,18344,18345,18346,18347,18348,18349,18350,18351,18352,18353,18354,18355,18356,18357,18358,18359,18360,18361,18362,18363,18364,18365,18366,18367,18368,18369,21927,21928,21929,21930,21931,21932,21933,21934,21935,21936,21937,21938,21939,21940,21941,21942,21943,21944,21945,21946,21947,21948,21949,21950,21951,21952,21953,21954,21955,21956,21957,21958,21959,21960,21961,21962,21963,21964,21965,21966,54219,54220]);

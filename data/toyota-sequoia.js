@@ -1165,5 +1165,26 @@ rows: [
 { brand: 'Toyota Genuine Parts', part: 'Torque converter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> the <b>10-speed automatic with the motor generator in the bell housing is verified for 2026</b> (live complete-transmission entry; Toyota Pressroom, read first-hand this run), but no converter number, stall or clutch spec naming the 2026 Sequoia was verified in a primary source this run. Converter work is a transmission-out job — plan <b>Toyota Genuine ATF WS</b> (12.4 qt. total capacity, manual p.699), filter and seals with it, all by VIN. Grey rows are placeholders only.'
+},
+// Batch 2669: Toyota Sequoia 2023-2026 engine/transmission assemblies (340-tree reopen, current generation) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023\u20132026 Toyota Sequoia',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 3.4L twin-turbo V6 GAS hybrid (i-FORCE MAX) only on this generation - the hybrid assembly carries the integrated motor/generator hardware, there is no gas-only or V8 US Sequoia on this generation, and the assembly does NOT interchange with the previous generation\'s 5.7L V8. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2023\u20132026 Toyota Sequoia',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only (hybrid-specific unit) - units differ by 2WD vs 4WD and they do NOT interchange with the Tundra unit without VIN verification. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [894,895,896,897,1612,1613,1614,1615,1616,1617,6177,6178,6179,6180,6181,6182,6183,6184,6185,6186,6187,6188,6189,6190,6191,6192,6193,6194,6195,6196,19858,19859,19860,19861,19862,19863,19864,19865,19866,19867,19868,19869,19870,19871,19872,19873,19874,19875,19876,19877,19878,19879,19880,19881,19882,19883,19884,19885,19886,19887,19888,19889,19890,19891,19892,19893,19894,19895,19896,19897,19898,19899,20866,20867,20868,20869,20870,20871,20872,20873,20874,20875,20876,20877,20878,20879,20880,20881,20882,20883,20884,20885,20886,20887,20888,20889,20890,20891,20892,20893,20894,20895,20896,20897,20898,20899,20900,20901,20902,20903,20904,20905,20906,20907]);
+], [894,895,896,897,1612,1613,1614,1615,1616,1617,6177,6178,6179,6180,6181,6182,6183,6184,6185,6186,6187,6188,6189,6190,6191,6192,6193,6194,6195,6196,19858,19859,19860,19861,19862,19863,19864,19865,19866,19867,19868,19869,19870,19871,19872,19873,19874,19875,19876,19877,19878,19879,19880,19881,19882,19883,19884,19885,19886,19887,19888,19889,19890,19891,19892,19893,19894,19895,19896,19897,19898,19899,20866,20867,20868,20869,20870,20871,20872,20873,20874,20875,20876,20877,20878,20879,20880,20881,20882,20883,20884,20885,20886,20887,20888,20889,20890,20891,20892,20893,20894,20895,20896,20897,20898,20899,20900,20901,20902,20903,20904,20905,20906,20907,54215,54216]);
