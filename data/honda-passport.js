@@ -1589,5 +1589,26 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2687-2691). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only, AWD - units do NOT interchange with the previous generation\'s 9-speed units. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2738: Honda Passport 2019-2025 engine/transmission assemblies (340-tree reopen) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2019\u20132025 Honda Passport',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2737-2741). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 3.5L V6 GAS only for 2019-2025 - there is no four-cylinder or hybrid Passport in this range, and the redesigned 2026 Passport is a separate application. The 2019-2025 pick is separate from the other Passport year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2019\u20132025 Honda Passport',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2737-2741). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 9-speed automatic only across 2019-2025 - units differ by FWD vs AWD (AWD was optional early in the range and standard later) and they do NOT interchange, and they do NOT interchange with the 2026 redesign\'s 10-speed units. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [457,458,459,1974,1975,1976,1977,1978,3863,3864,3865,3866,3867,3868,3869,3870,3871,3872,6197,6198,6199,6200,6201,6202,6203,6204,6205,6206,6207,6208,6209,6210,6211,6212,6213,6214,6215,6216,6238,6239,6240,6241,6242,6243,6244,6245,6246,6247,6248,6249,6250,6251,6252,6253,6254,6255,6256,6257,6258,8136,8137,8138,8139,8140,8141,8142,8143,8144,8145,8146,8147,8148,8149,8150,8151,8152,8153,8154,8155,15142,15143,15144,15145,15146,15147,15148,15149,15150,15151,15152,15153,15154,15155,15156,15157,15158,15159,15160,15161,15162,15163,15164,15165,15166,15167,15168,15169,15170,15171,15172,15173,15174,15175,15176,15177,16899,16900,16901,16902,16903,16904,16905,16906,16907,16908,16909,16910,16911,16912,16913,16914,16915,16916,16917,16918,16919,16920,16921,16922,16923,16924,16925,16926,16927,16928,16929,16930,16931,16932,16933,16934,16935,16936,16937,54255,54256]);
+], [457,458,459,1974,1975,1976,1977,1978,3863,3864,3865,3866,3867,3868,3869,3870,3871,3872,6197,6198,6199,6200,6201,6202,6203,6204,6205,6206,6207,6208,6209,6210,6211,6212,6213,6214,6215,6216,6238,6239,6240,6241,6242,6243,6244,6245,6246,6247,6248,6249,6250,6251,6252,6253,6254,6255,6256,6257,6258,8136,8137,8138,8139,8140,8141,8142,8143,8144,8145,8146,8147,8148,8149,8150,8151,8152,8153,8154,8155,15142,15143,15144,15145,15146,15147,15148,15149,15150,15151,15152,15153,15154,15155,15156,15157,15158,15159,15160,15161,15162,15163,15164,15165,15166,15167,15168,15169,15170,15171,15172,15173,15174,15175,15176,15177,16899,16900,16901,16902,16903,16904,16905,16906,16907,16908,16909,16910,16911,16912,16913,16914,16915,16916,16917,16918,16919,16920,16921,16922,16923,16924,16925,16926,16927,16928,16929,16930,16931,16932,16933,16934,16935,16936,16937,54255,54256,54353,54354]);

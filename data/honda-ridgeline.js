@@ -1333,5 +1333,26 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2692-2696). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: a 9-speed automatic only, AWD - units do NOT interchange with the previous generation\'s 6-speed units. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2739: Honda Ridgeline 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Honda', model: 'Ridgeline', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Honda Ridgeline',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2737-2741). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This truck takes the 3.5L V6 GAS only for this catalog pick - there is no four-cylinder or hybrid Ridgeline in this entry, and its assembly differs from other Honda 3.5L applications on headline alone. The 2026 pick is separate from the other Ridgeline year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Ridgeline', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Honda Ridgeline',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2737-2741). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: a 9-speed automatic only, all-wheel drive only for this pick - there is no FWD or manual version in this entry. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [305,306,307,1979,1980,1981,1982,1983,3853,3854,3855,3856,3857,3858,3859,3860,3861,3862,8013,8014,8015,8016,8017,8018,8019,8020,8021,8022,8023,8024,8025,8026,8027,8028,8029,8030,8031,8032,12011,12012,12013,12014,12015,12016,12017,12018,12019,12020,12021,12022,12023,12024,15178,15179,15180,15181,15182,15183,15184,15185,15186,15187,15188,15189,15190,15191,15192,15193,15194,15195,15196,15197,15198,15199,15200,15201,15202,15203,15204,15205,15206,15207,15208,15209,15210,15211,15212,15213,15214,18533,18534,18535,18536,18537,18538,18539,18540,18541,18542,18543,18544,18545,18546,18547,18548,18549,18550,18551,18552,18553,18554,18555,18556,18557,18558,18559,18560,18561,18562,18563,18564,18565,18566,18567,18568,18569,18570,18571,18572,54263,54264]);
+], [305,306,307,1979,1980,1981,1982,1983,3853,3854,3855,3856,3857,3858,3859,3860,3861,3862,8013,8014,8015,8016,8017,8018,8019,8020,8021,8022,8023,8024,8025,8026,8027,8028,8029,8030,8031,8032,12011,12012,12013,12014,12015,12016,12017,12018,12019,12020,12021,12022,12023,12024,15178,15179,15180,15181,15182,15183,15184,15185,15186,15187,15188,15189,15190,15191,15192,15193,15194,15195,15196,15197,15198,15199,15200,15201,15202,15203,15204,15205,15206,15207,15208,15209,15210,15211,15212,15213,15214,18533,18534,18535,18536,18537,18538,18539,18540,18541,18542,18543,18544,18545,18546,18547,18548,18549,18550,18551,18552,18553,18554,18555,18556,18557,18558,18559,18560,18561,18562,18563,18564,18565,18566,18567,18568,18569,18570,18571,18572,54263,54264,54355,54356]);

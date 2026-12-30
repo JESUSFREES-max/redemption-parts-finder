@@ -707,5 +707,26 @@ rows: [
 { brand: 'Hyundai spec', part: 'Wheel hub assembly (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
+},
+// Batch 2740: Hyundai Ioniq 6 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Ioniq 6', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Hyundai Ioniq 6',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering.  Entry recorded 2026-12-30 (batches 2737-2741, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Ioniq 6', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Hyundai Ioniq 6',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2737-2741). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: single-speed electric drive unit(s) - there is no conventional automatic, CVT, or manual. Rear-wheel-drive cars carry one rear drive unit; all-wheel-drive cars carry a front AND a rear unit, and the front and rear units do NOT interchange. Units do NOT interchange with the Ioniq 5 / Kia EV6 units on headline alone. Order by the unit actually fitted (front/rear, RWD/AWD); drive-unit replacement involves high-voltage procedures and software/configuration work with Hyundai-capable tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2411,2412,2413,2414,2415,2416,2417,2418,10687,10688,10689,10690,10691,10692,10693,10694,10695,10696,10697,10698,10699,10700,10701,10702,10703,10704,10705,10706,10707,10708,22447,22448,22449,22450,22451,22452,22453,22454,22455,22456,22457,22458,22459,22460,22461,22462,22463,22464,22465,22466,22467,22468,22469,22470,22471,22472,22473,22474,22475,22476,22477,22478,22479,22480,22481,22482,22483,22484,22485,22486]);
+], [2411,2412,2413,2414,2415,2416,2417,2418,10687,10688,10689,10690,10691,10692,10693,10694,10695,10696,10697,10698,10699,10700,10701,10702,10703,10704,10705,10706,10707,10708,22447,22448,22449,22450,22451,22452,22453,22454,22455,22456,22457,22458,22459,22460,22461,22462,22463,22464,22465,22466,22467,22468,22469,22470,22471,22472,22473,22474,22475,22476,22477,22478,22479,22480,22481,22482,22483,22484,22485,22486,54357,54358]);
