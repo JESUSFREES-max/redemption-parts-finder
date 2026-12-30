@@ -771,5 +771,16 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this car (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this car is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Entry recorded 2026-12-29 (batches 2586-2590, 340-tree reopen stocking) so this car is not counted complete without the assembly question answered.'
+},
+// Batch 2681: Cadillac Vistiq 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'Vistiq', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Cadillac Vistiq',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit.'
 }
-], [54057,54059]);
+], [54057,54059,54239]);
