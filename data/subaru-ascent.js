@@ -1420,5 +1420,26 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a high-torque Lineartronic CVT only, AWD only - there is no conventional automatic or manual unit on this car. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2717: Subaru Ascent 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'Ascent', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Subaru Ascent',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.4L turbocharged flat-four GAS (FA24) only for 2026 - there is no naturally aspirated, hybrid or diesel Ascent this year, and the 2026 pick is separate from the other Ascent year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'Ascent', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Subaru Ascent',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a Lineartronic CVT (continuously variable) only for 2026, with Symmetrical AWD standard on every trim - there is no manual or conventional automatic Ascent this year. CVT fluid and adaptation relearn are part of the job after install. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [442,443,444,445,1984,1985,1986,1987,1988,3921,3922,3923,3924,3925,3926,3927,3928,3929,3930,7281,7282,7283,7284,7285,7286,7287,7288,7289,7290,7291,7292,7293,7294,7295,7296,7297,7298,7299,7300,8707,8708,8709,8710,8711,8712,8713,8714,8715,8716,8717,8718,8719,8720,8721,8722,8723,8724,8725,8726,14476,14477,14478,14479,14480,14481,14482,14483,14484,14485,14486,14487,14488,14489,14490,14491,14492,14493,14494,14495,14496,14497,14498,14499,14500,14501,14502,14503,14504,14505,14506,14507,14508,14509,18160,18161,18162,18163,18164,18165,18166,18167,18168,18169,18170,18171,18172,18173,18174,18175,18176,18177,18178,18179,18180,18181,18182,18183,18184,18185,18186,18187,18188,18189,18190,18191,18192,18193,18194,18195,18196,18197,18198,18199,18200,18201,54191,54192]);
+], [442,443,444,445,1984,1985,1986,1987,1988,3921,3922,3923,3924,3925,3926,3927,3928,3929,3930,7281,7282,7283,7284,7285,7286,7287,7288,7289,7290,7291,7292,7293,7294,7295,7296,7297,7298,7299,7300,8707,8708,8709,8710,8711,8712,8713,8714,8715,8716,8717,8718,8719,8720,8721,8722,8723,8724,8725,8726,14476,14477,14478,14479,14480,14481,14482,14483,14484,14485,14486,14487,14488,14489,14490,14491,14492,14493,14494,14495,14496,14497,14498,14499,14500,14501,14502,14503,14504,14505,14506,14507,14508,14509,18160,18161,18162,18163,18164,18165,18166,18167,18168,18169,18170,18171,18172,18173,18174,18175,18176,18177,18178,18179,18180,18181,18182,18183,18184,18185,18186,18187,18188,18189,18190,18191,18192,18193,18194,18195,18196,18197,18198,18199,18200,18201,54191,54192,54311,54312]);

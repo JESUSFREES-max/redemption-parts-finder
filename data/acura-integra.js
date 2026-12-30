@@ -834,5 +834,26 @@ rows: [
 { brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2601-2605). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a CVT on most 1.5L cars, a 6-speed manual on A-Spec Tech 1.5L cars, or a 6-speed manual only on the Type S - the units do NOT interchange. Order by the unit actually fitted and trim; TCM programming and adaptation relearn with a capable scan tool after install on CVT cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2721: Acura Integra 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Acura', model: 'Integra', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Acura Integra',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car takes the 1.5L turbo I4 GAS only for the 2026 pick catalogued here (Base / A-Spec) - there is no hybrid or electric Integra this year, and the 2026 pick is separate from the 2023-2025 Integra entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'Integra', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Acura Integra',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a CVT (continuously variable) on most trims, with a 6-speed manual offered on the A-Spec Technology - the CVT and manual cars take completely different assemblies, so order by the transmission actually fitted as well as VIN. CVT cars use HCF-2 fluid; adaptation relearn is part of the job after install. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1403,1404,1405,1406,3972,3973,3974,3975,3976,3977,3978,3979,3980,3981,10178,10179,10180,10181,10182,10183,10184,10185,10186,10187,10188,10189,10190,10191,10192,10193,10194,10195,10196,10197,10198,10199,21286,21287,21288,21289,21290,21291,21292,21293,21294,21295,21296,21297,21298,21299,21300,21301,21302,21303,21304,21305,21306,21307,21308,21309,21310,21311,21312,21313,21314,21315,21316,21317,21318,21319,21320,21321,21322,21323,21324,21325,21326,54087,54088]);
+], [1403,1404,1405,1406,3972,3973,3974,3975,3976,3977,3978,3979,3980,3981,10178,10179,10180,10181,10182,10183,10184,10185,10186,10187,10188,10189,10190,10191,10192,10193,10194,10195,10196,10197,10198,10199,21286,21287,21288,21289,21290,21291,21292,21293,21294,21295,21296,21297,21298,21299,21300,21301,21302,21303,21304,21305,21306,21307,21308,21309,21310,21311,21312,21313,21314,21315,21316,21317,21318,21319,21320,21321,21322,21323,21324,21325,21326,54087,54088,54319,54320]);

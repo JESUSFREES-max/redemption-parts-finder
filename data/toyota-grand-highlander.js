@@ -1042,5 +1042,26 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic on the gas car, an eCVT on the hybrid, or a 6-speed automatic on the Hybrid MAX - the three units do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2719: Toyota Grand Highlander 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Toyota Grand Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes three powertrains for 2026, split on the entry: the 2.4L turbo GAS, the 2.5L hybrid GAS-electric, and the 2.4L turbo Hybrid MAX GAS-electric - order by the powertrain actually fitted as well as the VIN, there is no V6, diesel or electric Grand Highlander this year, and the 2026 pick is separate from the other Grand Highlander year entries. Order by the VIN engine code and powertrain; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Toyota Grand Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes, by powertrain: the 2.4L turbo GAS uses an 8-speed automatic, the 2.5L hybrid uses an eCVT (planetary power-split transaxle, AWD cars add an electric rear drive unit), and the Hybrid MAX uses a 6-speed automatic with full-time AWD - there is no manual or CVT-belt Grand Highlander this year, so order by powertrain and drivetrain as well as VIN. Order by the unit actually fitted; TCM / hybrid system programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [609,610,611,612,4165,4166,4167,4168,4169,4170,4171,4172,4173,4174,4175,4176,10443,10444,10445,10446,10447,10448,10449,10450,10451,10452,10453,10454,10455,10456,10457,10458,10459,10460,10461,10462,10463,10464,15252,15253,15254,15255,15256,15257,15258,15259,15260,15261,15262,15263,15264,15265,15266,15267,15268,15269,15270,15271,18286,18287,18288,18289,18290,18291,18292,18293,18294,18295,18296,18297,18298,18299,18300,18301,18302,18303,18304,18305,18306,18307,18308,18309,18310,18311,18312,18313,18314,18315,18316,18317,18318,18319,18320,18321,18322,18323,18324,18325,18326,18327,54187,54188]);
+], [609,610,611,612,4165,4166,4167,4168,4169,4170,4171,4172,4173,4174,4175,4176,10443,10444,10445,10446,10447,10448,10449,10450,10451,10452,10453,10454,10455,10456,10457,10458,10459,10460,10461,10462,10463,10464,15252,15253,15254,15255,15256,15257,15258,15259,15260,15261,15262,15263,15264,15265,15266,15267,15268,15269,15270,15271,18286,18287,18288,18289,18290,18291,18292,18293,18294,18295,18296,18297,18298,18299,18300,18301,18302,18303,18304,18305,18306,18307,18308,18309,18310,18311,18312,18313,18314,18315,18316,18317,18318,18319,18320,18321,18322,18323,18324,18325,18326,18327,54187,54188,54315,54316]);
