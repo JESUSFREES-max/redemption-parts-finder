@@ -1204,5 +1204,26 @@ rows: [
 { brand: 'Ford spec', part: 'TPMS (by VIN) — sensor number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified system context:</b> Ford 2026 Technical Specifications list <b>Tire Pressure Monitoring System (TPMS)</b> among the chassis safety systems, and the Order Guide lists TPMS as standard on every series. No source read this run states whether the 2026 system reads in-wheel sensors or prints a sensor number, so both are HELD — confirm the system on the actual van before selling anyone a sensor. A persistent warning with correct placard pressures is a reset or system diagnosis first. Grey rows, hunts owed.'
+},
+// Batch 2650: Ford Transit 2026 engine/transmission assemblies (340-tree reopen, 38 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Transit', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ford Transit',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2646-2650). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This van takes the 3.5L V6 GAS (naturally aspirated) or the 3.5L EcoBoost twin-turbo V6 GAS for 2026 - the two assemblies do NOT interchange, and there is no diesel US Transit on this generation. The fully electric version is sold as the separate E-Transit and its drive assembly does NOT interchange with either gas assembly. Order by the VIN engine code and configuration (cargo / passenger / cutaway); a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Transit', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ford Transit',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2646-2650). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes: a 10-speed automatic only - units differ by engine and by RWD vs AWD and they do NOT interchange, and they do NOT interchange with the electric E-Transit single-speed drive unit. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1041,1042,1043,1044,1045,1046,1047,6095,6096,6097,6098,6099,6100,6101,6102,6103,6104,6105,6106,6107,6108,6109,6110,6111,6112,6113,6114,6115,9807,9808,9809,9810,9811,9812,9813,9814,9815,9816,9817,9818,9819,9820,9821,9822,9823,9824,9825,9826,9827,9828,12318,12319,12320,12321,12322,12323,12324,12325,12326,12327,12328,12329,12330,12331,12332,12333,12334,12335,12336,12337,12338,12339,12340,12341,12342,12343,12344,12345,22687,22688,22689,22690,22691,22692,22693,22694,22695,22696,22697,22698,22699,22700,22701,22702,22703,22704,22705,22706,22707,22708,22709,22710,22711,22712,22713,22714,22715,22716,22717,22718,22719,22720,22721,22722,22723,22724,22725,22726]);
+], [1041,1042,1043,1044,1045,1046,1047,6095,6096,6097,6098,6099,6100,6101,6102,6103,6104,6105,6106,6107,6108,6109,6110,6111,6112,6113,6114,6115,9807,9808,9809,9810,9811,9812,9813,9814,9815,9816,9817,9818,9819,9820,9821,9822,9823,9824,9825,9826,9827,9828,12318,12319,12320,12321,12322,12323,12324,12325,12326,12327,12328,12329,12330,12331,12332,12333,12334,12335,12336,12337,12338,12339,12340,12341,12342,12343,12344,12345,22687,22688,22689,22690,22691,22692,22693,22694,22695,22696,22697,22698,22699,22700,22701,22702,22703,22704,22705,22706,22707,22708,22709,22710,22711,22712,22713,22714,22715,22716,22717,22718,22719,22720,22721,22722,22723,22724,22725,22726,54179,54180]);

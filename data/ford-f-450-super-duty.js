@@ -523,5 +523,26 @@ rows: [
 { brand: 'Motorcraft', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no water-pump part number was read in a 2026 primary source this run. The diesel runs TWO coolant systems (primary 31.7 qt and secondary 8.2/10.0 qt — see the coolant entry), so which pump a listing means matters, and no number is borrowed from the gasoline Super Duty trucks or an earlier layer to fill the gap. Confirm by VIN and by which cooling circuit is being serviced. Grey rows are placeholders only.'
+},
+// Batch 2647: Ford F-450 Super Duty 2026 engine/transmission assemblies (340-tree reopen, 39 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Ford', model: 'F-450 Super Duty', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ford F-450 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2646-2650). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This truck takes the 7.3L V8 GAS or the 6.7L Power Stroke V8 DIESEL for 2026 depending on pickup vs chassis-cab configuration - GAS and DIESEL assemblies are never interchangeable, and the diesel\'s regular-output and high-output versions are distinguished where fitted. Order by the VIN engine code, fuel and configuration; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'F-450 Super Duty', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ford F-450 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2646-2650). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: a 10-speed TorqShift automatic only - units differ by engine (gas vs diesel), PTO provision and drivetrain and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1011,1012,1013,1014,1015,1016,1017,1018,1019,19900,19901,19902,19903,19904,19905,19906,19907,19908,19909,19910,19911,19912,19913,19914,19915,19916,19917,19918,19919,19920,19921,19922,19923,19924,19925,19926,19927,19928,19929,19930,19931,19932,19933,19934,19935,19936,19937,19938,19939,19940,19941]);
+], [1011,1012,1013,1014,1015,1016,1017,1018,1019,19900,19901,19902,19903,19904,19905,19906,19907,19908,19909,19910,19911,19912,19913,19914,19915,19916,19917,19918,19919,19920,19921,19922,19923,19924,19925,19926,19927,19928,19929,19930,19931,19932,19933,19934,19935,19936,19937,19938,19939,19940,19941,54173,54174]);
