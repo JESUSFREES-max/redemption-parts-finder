@@ -1101,5 +1101,26 @@ rows: [
 { brand: 'Audi spec', part: 'Drive belts / timing — numbers HELD (see note)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the FY car\'s timing-chain note and 60,000-mile starter-generator belt line are FY-engine data in this catalog and are NOT carried to the GU engine (whose own S tronic interval already differs from the FY car\'s — see the transmission-fluid entry). No GU belt number or interval was verified this run — confirm in YOUR maintenance booklet. Grey rows are placeholders only.'
+},
+// Batch 2722: Audi Q5 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Audi', model: 'Q5', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Audi Q5',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2722-2726). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.0L turbo I4 GAS (45 TFSI) only for the 2026 Q5 pick catalogued here - the redesigned generation has no diesel or V6 Q5 in the US this year (the SQ5 3.0L V6 is a separate model), and its assembly does NOT interchange with the previous generation\'s 2.0L assemblies. The 2026 pick is separate from the other Q5 year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'Q5', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Audi Q5',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2722-2726). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 7-speed S tronic dual-clutch automatic only, quattro all-wheel drive standard - there is no conventional automatic, CVT or manual Q5 this year, and units do NOT interchange with the previous generation\'s 7-speed or 8-speed units. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1258,1259,1260,1261,1262,1263,1264,5406,5407,5408,5409,5410,5411,5412,5413,5414,5415,5416,5417,5418,5419,5420,5421,5422,5423,5424,5425,15585,15586,15587,15588,15589,15590,15591,15592,15593,15594,15595,15596,15597,15598,15599,15600,15601,15602,15603,15604,15605,15606,15607,15608,15609,15610,15611,15612,15613,15614,15615,15616,15617,15618,15619,15620,15621,21369,21370,21371,21372,21373,21374,21375,21376,21377,21378,21379,21380,21381,21382,21383,21384,21385,21386,21387,21388,21389,21390,21391,21392,21393,21394,21395,21396,21397,21398,21399,21400,21401,21402,21403,21404,21405,21406,21407,21408,21409]);
+], [1258,1259,1260,1261,1262,1263,1264,5406,5407,5408,5409,5410,5411,5412,5413,5414,5415,5416,5417,5418,5419,5420,5421,5422,5423,5424,5425,15585,15586,15587,15588,15589,15590,15591,15592,15593,15594,15595,15596,15597,15598,15599,15600,15601,15602,15603,15604,15605,15606,15607,15608,15609,15610,15611,15612,15613,15614,15615,15616,15617,15618,15619,15620,15621,21369,21370,21371,21372,21373,21374,21375,21376,21377,21378,21379,21380,21381,21382,21383,21384,21385,21386,21387,21388,21389,21390,21391,21392,21393,21394,21395,21396,21397,21398,21399,21400,21401,21402,21403,21404,21405,21406,21407,21408,21409,54321,54322]);

@@ -1120,5 +1120,26 @@ rows: [
 { brand: 'GMC', part: 'ACDelco A3258C (GM 84848112) — CARRIED, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Carried, basis stated plainly:</b> panel filter <b>ACDelco A3258C (GM 84848112)</b>, carried from this catalog\'s Canyon record, where it was verified in the <b>Canyon\'s OWN 2023 and 2024 manual tables</b>. The genuine 2026 Canyon manual prints no parts table and instead runs an <b>Engine Air Filter Life System</b> (Vehicle Care, p.241) — check or replace the filter when vehicle messages indicate it. Application data in this catalog ran the Canyon fitment through 2025 only, so the number is labelled carried for 2026, not 2026-verified — confirm by VIN. <b>Trap:</b> A3195C was the old truck\'s filter — it does not carry over. Grey rows.'
+},
+// Batch 2726: GMC Canyon 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'GMC', model: 'Canyon', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 GMC Canyon',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2722-2726). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This truck takes the 2.7L TurboMax turbo I4 GAS only for 2026 - there is no V6 or diesel Canyon this year, and its assembly does NOT interchange with the previous generation\'s 2.5L, 3.6L or 2.8L Duramax assemblies. The 2026 pick is separate from the other Canyon year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'GMC', model: 'Canyon', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 GMC Canyon',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2722-2726). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: an 8-speed automatic only - units differ by 2WD vs 4WD and they do NOT interchange, and they do NOT interchange with the previous generation\'s 6-speed or 8-speed units. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [259,260,261,262,289,290,291,292,299,300,838,839,840,841,9109,9110,9111,9112,9113,9114,9115,9116,9117,9118,9119,9120,9121,9122,9123,9124,9125,9126,9127,9128,12679,12680,12681,12682,12683,12684,12685,12686,12687,12688,12689,12690,12691,12692,12693,12694,12695,12696,12697,12698,12699,12700,12701,12702,12703,12704,12705,12706,12707,12708,12709,20278,20279,20280,20281,20282,20283,20284,20285,20286,20287,20288,20289,20290,20291,20292,20293,20294,20295,20296,20297,20298,20299,20300,20301,20302,20303,20304,20305,20306,20307,20308,20309,20310,20311,20312,20313,20314,20315,20316,20317,20318,20319]);
+], [259,260,261,262,289,290,291,292,299,300,838,839,840,841,9109,9110,9111,9112,9113,9114,9115,9116,9117,9118,9119,9120,9121,9122,9123,9124,9125,9126,9127,9128,12679,12680,12681,12682,12683,12684,12685,12686,12687,12688,12689,12690,12691,12692,12693,12694,12695,12696,12697,12698,12699,12700,12701,12702,12703,12704,12705,12706,12707,12708,12709,20278,20279,20280,20281,20282,20283,20284,20285,20286,20287,20288,20289,20290,20291,20292,20293,20294,20295,20296,20297,20298,20299,20300,20301,20302,20303,20304,20305,20306,20307,20308,20309,20310,20311,20312,20313,20314,20315,20316,20317,20318,20319,54329,54330]);
