@@ -1,0 +1,240 @@
+{
+ "generatedAt": "2026-12-30T16:55:58.142Z",
+ "source": "ebay-browse-api",
+ "campaignId": "5339257663",
+ "results": [
+  {
+   "brand_base": "FRAM",
+   "mpn": "CA12260",
+   "part_key": "FRAM|CA12260",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2023+Chevrolet+Equinox+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CA12260",
+   "noun": "2023 Chevrolet Equinox Engine Air Filter CA12260 FRAM",
+   "entries": [
+    "2023-2024 Chevrolet Equinox — Engine Air Filter — 2023–2024 Chevrolet Equinox"
+   ],
+   "query_override": "FRAM CA12260 engine air filter — 2023–2024 chevrolet equinox 2023-2024 Chevrolet Equinox",
+   "route": "run104-pass2-application",
+   "query": "FRAM CA12260 engine air filter — 2023–2024 chevrolet equinox 2023-2024 Chevrolet Equinox",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CA12260",
+   "part_key": "FRAM|CA12260",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2025+Chevrolet+Equinox+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CA12260",
+   "noun": "2025 Chevrolet Equinox Engine Air Filter CA12260 FRAM",
+   "entries": [
+    "2025-2026 Chevrolet Equinox — Engine Air Filter — 2025–2026 Chevrolet Equinox (New Generation)"
+   ],
+   "query_override": "FRAM CA12260 engine air filter — 2025–2026 chevrolet equinox (new generation) 2025-2026 Chevrolet Equinox",
+   "route": "run104-pass2-application",
+   "query": "FRAM CA12260 engine air filter — 2025–2026 chevrolet equinox (new generation) 2025-2026 Chevrolet Equinox",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "Mopar",
+   "mpn": "68350346AA",
+   "part_key": "Mopar|68350346AA",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2017+Jeep+Compass+Cabin+Air+Filter+68350346AA+Mopar&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Mopar",
+   "part": "68350346AA",
+   "noun": "2017 Jeep Compass Cabin Air Filter 68350346AA Mopar",
+   "entries": [
+    "2017-2022 Jeep Compass — Cabin Air Filter — 2017–2022 Jeep Compass (2.4L, MP)"
+   ],
+   "query_override": "Mopar 68350346AA cabin air filter — 2017–2022 jeep compass (2.4l, mp) 2017-2022 Jeep Compass",
+   "route": "run104-pass2-application",
+   "query": "Mopar 68350346AA cabin air filter — 2017–2022 jeep compass (2.4l, mp) 2017-2022 Jeep Compass",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "Toyota",
+   "mpn": "85212-47040",
+   "part_key": "Toyota|85212-47040",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2010+Toyota+Prius+Wiper+Blades+85212-47040+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota",
+   "part": "85212-47040",
+   "noun": "2010 Toyota Prius Wiper Blades 85212-47040 Toyota",
+   "entries": [
+    "2015-2020 GMC Yukon — Spark Plugs — 2015–2020 GMC Yukon (5.3L V8)"
+   ],
+   "query_override": "Toyota 85212-47040 spark plugs — 2015–2020 gmc yukon (5.3l v8) 2015-2020 GMC Yukon",
+   "route": "run104-pass2-application",
+   "query": "Toyota 85212-47040 spark plugs — 2015–2020 gmc yukon (5.3l v8) 2015-2020 GMC Yukon",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "Toyota",
+   "mpn": "SU003-09025",
+   "part_key": "Toyota|SU003-09025",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2022+Toyota+GR86+Engine+Air+Filter+SU003-09025+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota (OEM)",
+   "part": "SU003-09025",
+   "noun": "2022 Toyota GR86 Engine Air Filter SU003-09025 Toyota",
+   "entries": [
+    "2022-2024 Toyota GR86 — Engine Air Filter — 2022–2024 Toyota GR86 (2.4L FA24)"
+   ],
+   "query_override": "Toyota SU003-09025 engine air filter — 2022–2024 toyota gr86 (2.4l fa24) 2022-2024 Toyota GR86",
+   "route": "run104-pass2-application",
+   "query": "Toyota SU003-09025 engine air filter — 2022–2024 toyota gr86 (2.4l fa24) 2022-2024 Toyota GR86",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "Toyota",
+   "mpn": "87139-WAA01",
+   "part_key": "Toyota|87139-WAA01",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2020+Toyota+GR+Supra+Cabin+Air+Filter+87139-WAA01+Toyota&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota (OEM)",
+   "part": "87139-WAA01",
+   "noun": "2020 Toyota GR Supra Cabin Air Filter 87139-WAA01 Toyota",
+   "entries": [
+    "2020-2024 Toyota GR Supra — Cabin Air Filter — 2020–2024 Toyota GR Supra (both engines)"
+   ],
+   "query_override": "Toyota 87139-WAA01 cabin air filter — 2020–2024 toyota gr supra (both engines) 2020-2024 Toyota GR Supra",
+   "route": "run104-pass2-application",
+   "query": "Toyota 87139-WAA01 cabin air filter — 2020–2024 toyota gr supra (both engines) 2020-2024 Toyota GR Supra",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "GM",
+   "mpn": "96950990",
+   "part_key": "GM|96950990",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2012+Chevrolet+Sonic+Engine+Air+Filter+96950990+GM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "GM (OEM)",
+   "part": "96950990",
+   "noun": "2012 Chevrolet Sonic Engine Air Filter 96950990 GM",
+   "entries": [
+    "2012-2020 Chevrolet Sonic — Engine Air Filter — 2012–2020 Chevrolet Sonic"
+   ],
+   "query_override": "GM 96950990 engine air filter — 2012–2020 chevrolet sonic 2012-2020 Chevrolet Sonic",
+   "route": "run104-pass2-application",
+   "query": "GM 96950990 engine air filter — 2012–2020 chevrolet sonic 2012-2020 Chevrolet Sonic",
+   "search_total": 1,
+   "candidates": [
+    {
+     "item_id": "193596124155",
+     "itemId": "v1|193596124155|0",
+     "title": "Engine Air Filter Fits: OEM# 96950990 Chevrolet Sonic 2012-2020 L4 1.4 L4L.18L",
+     "condition": "New",
+     "buying_options": [
+      "FIXED_PRICE"
+     ],
+     "price": "16.74",
+     "shipping_cost": "0.00",
+     "shipping_type": "Standard Shipping",
+     "delivered_total": 16.74,
+     "seller": "globalsourcewd",
+     "seller_feedback_pct": "99.7",
+     "seller_feedback_score": 209756,
+     "item_location_country": "US",
+     "item_location": "El Monte, California, US",
+     "est_quantity": null,
+     "est_sold": 5,
+     "est_remaining": 38,
+     "availability_status": "IN_STOCK",
+     "aspects": {
+      "Interchange Part Number": "OEM ORIGINAL GENUINE: 96950990, WIX 49590  FRAM CA11222, PUROLATOR A36273, V-PRO SA6273  VIGOR SA6273, GM ACDELCO AC-DELCO 25199250, CHAMP AF5209",
+      "California Prop 65 Warning": "193591586264",
+      "Other Part Number": "Wholesales Price Sold By Globalsourcewd - USA",
+      "Fitment Type": "Direct Replacement",
+      "Manufacturer Part Number": "49590 / SA6273",
+      "Brand": "After Market",
+      "UPC": "0601871673913"
+     },
+     "item_url": "https://www.ebay.com/itm/193596124155?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9EM8WCrGMB7y%2Frt8AqD0PFQrnFrxsX3IBzHT7jLOdS1iSXgUETiBsC%2B%2Fawm1PnceCjVWJBSgIzXnC318YxXJkgPHS0CurEX%2BpukxA1mglo8xdXakuw9XLzN%2BWRQDfxJEYu%2FmYKlP4FcvYcwtQi18KGBs3k0W0Xr%2FT4eNb6GPqU4kQ9qpVBrSpNVF0zEtJMyhM%3D"
+    }
+   ],
+   "error": null,
+   "summaries_seen": 1
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CA12260",
+   "part_key": "FRAM|CA12260",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2018+GMC+Terrain+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CA12260",
+   "noun": "2018 GMC Terrain Engine Air Filter CA12260 FRAM",
+   "entries": [
+    "2018-2020 GMC Terrain — Engine Air Filter — 2018–2020 GMC Terrain"
+   ],
+   "query_override": "FRAM CA12260 engine air filter — 2018–2020 gmc terrain 2018-2020 GMC Terrain",
+   "route": "run104-pass2-application",
+   "query": "FRAM CA12260 engine air filter — 2018–2020 gmc terrain 2018-2020 GMC Terrain",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "FRAM",
+   "mpn": "CA12260",
+   "part_key": "FRAM|CA12260",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2021+GMC+Terrain+Engine+Air+Filter+CA12260+FRAM&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "FRAM",
+   "part": "CA12260",
+   "noun": "2021 GMC Terrain Engine Air Filter CA12260 FRAM",
+   "entries": [
+    "2021-2024 GMC Terrain — Engine Air Filter — 2021–2024 GMC Terrain"
+   ],
+   "query_override": "FRAM CA12260 engine air filter — 2021–2024 gmc terrain 2021-2024 GMC Terrain",
+   "route": "run104-pass2-application",
+   "query": "FRAM CA12260 engine air filter — 2021–2024 gmc terrain 2021-2024 GMC Terrain",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  },
+  {
+   "brand_base": "Toyotacharcoal",
+   "mpn": "87139-30110",
+   "part_key": "Toyotacharcoal|87139-30110",
+   "old_url": "https://www.ebay.com/sch/i.html?_nkw=2024+Toyota+Land+Cruiser+Cabin+Air+Filter+87139-30110+Toyota+charcoal&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1",
+   "occurrences": 1,
+   "brand": "Toyota (OEM) charcoal",
+   "part": "87139-30110",
+   "noun": "2024 Toyota Land Cruiser Cabin Air Filter 87139-30110 Toyota charcoal",
+   "entries": [
+    "2024-2026 Toyota Land Cruiser — Cabin Air Filter — 2024–2026 Toyota Land Cruiser"
+   ],
+   "query_override": "Toyotacharcoal 87139-30110 cabin air filter — 2024–2026 toyota land cruiser 2024-2026 Toyota Land Cruiser",
+   "route": "run104-pass2-application",
+   "query": "Toyotacharcoal 87139-30110 cabin air filter — 2024–2026 toyota land cruiser 2024-2026 Toyota Land Cruiser",
+   "search_total": 0,
+   "candidates": [],
+   "error": null,
+   "summaries_seen": 0
+  }
+ ]
+}
