@@ -523,5 +523,26 @@ rows: [
 { brand: 'Ford', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Ford primary source read this run pinned a water pump number to the 2026 F-550 — pumps split by engine (7.3L gas / 6.7L diesel) and the diesel\'s two-loop cooling system (own coolant and radiator entries) means the pump\'s loop must be identified as well. No number is guessed across those splits. Confirm by VIN and engine at a Ford dealer before ordering. Grey rows are placeholders only.'
+},
+// Batch 2630: Ford F-550 Super Duty 2026 engine/transmission assemblies (340-tree reopen, 42 part types, chassis cab) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Ford', model: 'F-550 Super Duty', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ford F-550 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This chassis cab takes the 7.3L V8 GAS or the 6.7L Power Stroke V8 DIESEL - the diesel assembly does NOT interchange with the gasoline V8. There is no hybrid F-550 for 2026. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'F-550 Super Duty', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ford F-550 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: a 10-speed automatic (TorqShift family) only - units differ by RWD vs 4WD, by engine fitted, and by PTO provision, and they do NOT interchange across those splits. Order by the unit actually fitted, engine, drivetrain and PTO provision; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1020,1021,1022,1023,1024,1025,1026,1027,1028,20068,20069,20070,20071,20072,20073,20074,20075,20076,20077,20078,20079,20080,20081,20082,20083,20084,20085,20086,20087,20088,20089,20090,20091,20092,20093,20094,20095,20096,20097,20098,20099,20100,20101,20102,20103,20104,20105,20106,20107,20108,20109]);
+], [1020,1021,1022,1023,1024,1025,1026,1027,1028,20068,20069,20070,20071,20072,20073,20074,20075,20076,20077,20078,20079,20080,20081,20082,20083,20084,20085,20086,20087,20088,20089,20090,20091,20092,20093,20094,20095,20096,20097,20098,20099,20100,20101,20102,20103,20104,20105,20106,20107,20108,20109,54139,54140]);

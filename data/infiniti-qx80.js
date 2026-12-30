@@ -601,5 +601,26 @@ rows: [
 { brand: 'Infiniti Genuine Parts', part: 'Radiator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no radiator number or core size naming the 2026 QX80 was verified in a primary source this run. Coolant is the verified <b>Nissan Long Life blue, 13 L with reservoir</b> (live coolant entry). Confirm by VIN and match the radiator removed. Grey rows are placeholders only.'
+},
+// Batch 2627: Infiniti QX80 2026 engine/transmission assemblies (340-tree reopen, 42 part types, redesigned generation) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Infiniti QX80',
+oemBrand: 'Infiniti (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Infiniti source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV is the redesigned generation: it takes the 3.5L twin-turbo V6 GAS only - there is no V8 on this generation (the earlier QX80 V8 assembly does NOT interchange), and no diesel or hybrid QX80 for 2026. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Infiniti QX80',
+oemBrand: 'Infiniti (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Infiniti source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 9-speed automatic only - units differ by RWD vs 4WD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with capable Infiniti/Nissan tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2702,2703,2704,2705,2706,2707,2708,2709,2710,3540,3541,3542,3543,3544,3545,3546,3547,3548,20950,20951,20952,20953,20954,20955,20956,20957,20958,20959,20960,20961,20962,20963,20964,20965,20966,20967,20968,20969,20970,20971,20972,20973,20974,20975,20976,20977,20978,20979,20980,20981,20982,20983,20984,20985,20986,20987,20988,20989,20990,20991]);
+], [2702,2703,2704,2705,2706,2707,2708,2709,2710,3540,3541,3542,3543,3544,3545,3546,3547,3548,20950,20951,20952,20953,20954,20955,20956,20957,20958,20959,20960,20961,20962,20963,20964,20965,20966,20967,20968,20969,20970,20971,20972,20973,20974,20975,20976,20977,20978,20979,20980,20981,20982,20983,20984,20985,20986,20987,20988,20989,20990,20991,54133,54134]);

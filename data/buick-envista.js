@@ -705,5 +705,26 @@ rows: [
 { brand: 'GM spec', part: 'Taillamp assembly (each, by side/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual pp.208-209: <b>taillamp LED, tailgate inboard taillamps LED</b>, with serviceable <b>W21W stop/turn and W16W back-up bulbs</b> (p.207); back-up bulbs accessible from the underside, assembly held by two screws where removal is the printed procedure, cable duct stays in place. Improper removal/installation can cause leaks and water intrusion. Side, inboard/outboard and trim variants and numbers HELD. Grey rows.'
+},
+// Batch 2626: Buick Envista 2025 engine/transmission assemblies (340-tree reopen, 43 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Buick Envista',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 1.2L turbocharged 3-cylinder GAS engine only in the US for 2025 - there is no larger, hybrid or diesel Envista. The 1.2L assembly is specific to this engine family and does NOT interchange with other Buick engines. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Buick Envista',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 6-speed automatic only, FWD only - there is no manual or AWD Envista unit. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [816,817,818,819,4004,4005,4006,4007,4008,4009,4010,4011,4012,4013,4014,11149,11150,11151,11152,11153,11154,11155,11156,11157,11158,11159,11160,11161,11162,11163,11164,11165,11166,11167,11168,11169,11170,11171,11172,12556,12557,12558,12559,12560,12561,12562,12563,12564,12565,12566,12567,12568,12569,12570,12571,12572,12573,12574,12575,12576,12577,12578,12579,12580,12581,12582,12583,12584,12585]);
+], [816,817,818,819,4004,4005,4006,4007,4008,4009,4010,4011,4012,4013,4014,11149,11150,11151,11152,11153,11154,11155,11156,11157,11158,11159,11160,11161,11162,11163,11164,11165,11166,11167,11168,11169,11170,11171,11172,12556,12557,12558,12559,12560,12561,12562,12563,12564,12565,12566,12567,12568,12569,12570,12571,12572,12573,12574,12575,12576,12577,12578,12579,12580,12581,12582,12583,12584,12585,54131,54132]);
