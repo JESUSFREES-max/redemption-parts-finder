@@ -1168,5 +1168,26 @@ rows: [
 { brand: 'Volkswagen spec', part: 'Differential fluid — HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> this car is front-wheel drive only — there is NO rear differential and no transfer case to service, and any rear-diff or AWD fluid sold for a US 2026 GTI belongs to the Golf R, a different car. The front final drive lives with the transaxle and the front differential LOCK (standard VAQ hardware, verified in the press kit) has its own entry in this batch, its fluid number likewise held. No separate front final-drive fluid spec was primary-verified this run, so none is printed rather than borrowed from the DSG or lock entries. Grey rows are placeholders only.'
+},
+// Batch 2636: Volkswagen Golf GTI 2026 engine/transmission assemblies (340-tree reopen, 40 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Volkswagen Golf GTI',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volkswagen source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This hatch takes the 2.0L turbocharged I4 GAS (EA888) only for 2026 - there is no hybrid or diesel US Golf GTI. The GTI assembly is specific to this engine tune and does NOT interchange with the regular Golf or Jetta GLI assembly without verification by VIN. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Volkswagen Golf GTI',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volkswagen source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this hatch actually takes: a 7-speed DSG dual-clutch automatic only for 2026 (the manual was discontinued for the US GTI after 2024) - the DSG unit does NOT interchange with a manual or a conventional automatic. Order by the unit actually fitted; DSG mechatronic coding and adaptation relearn with capable Volkswagen tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [636,637,638,639,640,1521,1522,1523,1524,1525,10400,10401,10402,10403,10404,10405,10406,10407,10408,10409,10410,10411,10412,10413,10414,10415,10416,10417,10418,10419,10420,10421,16151,16152,16153,16154,16155,16156,16157,16158,16159,16160,16161,16162,16163,16164,16165,16166,16167,16168,16169,16170,16171,16172,16173,16174,16175,16176,16177,16178,16179,16180,16181,16182,16183,16184,16185,16186,16187,16188,16189,22647,22648,22649,22650,22651,22652,22653,22654,22655,22656,22657,22658,22659,22660,22661,22662,22663,22664,22665,22666,22667,22668,22669,22670,22671,22672,22673,22674,22675,22676,22677,22678,22679,22680,22681,22682,22683,22684,22685,22686]);
+], [636,637,638,639,640,1521,1522,1523,1524,1525,10400,10401,10402,10403,10404,10405,10406,10407,10408,10409,10410,10411,10412,10413,10414,10415,10416,10417,10418,10419,10420,10421,16151,16152,16153,16154,16155,16156,16157,16158,16159,16160,16161,16162,16163,16164,16165,16166,16167,16168,16169,16170,16171,16172,16173,16174,16175,16176,16177,16178,16179,16180,16181,16182,16183,16184,16185,16186,16187,16188,16189,22647,22648,22649,22650,22651,22652,22653,22654,22655,22656,22657,22658,22659,22660,22661,22662,22663,22664,22665,22666,22667,22668,22669,22670,22671,22672,22673,22674,22675,22676,22677,22678,22679,22680,22681,22682,22683,22684,22685,22686,54151,54152]);

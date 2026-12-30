@@ -978,5 +978,26 @@ rows: [
 { brand: 'Subaru spec', part: 'Radiator (by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
+},
+// Batch 2638: Subaru BRZ 2025-2026 engine/transmission assemblies (340-tree reopen, 40 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'BRZ', y0: 2025, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132026 Subaru BRZ',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe takes the 2.4L flat-4 (boxer) GAS only - there is no turbo, hybrid or diesel BRZ. The assembly is shared in family with the Toyota GR86 2.4L but is ordered as the Subaru application and verified by VIN. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'BRZ', y0: 2025, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132026 Subaru BRZ',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed manual or a 6-speed automatic, RWD only - the manual and automatic units do NOT interchange. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [507,508,509,510,3993,3994,3995,3996,3997,3998,3999,4000,4001,4002,4003,16307,16308,16309,16310,16311,16312,16313,16314,16315,16316,16317,16318,16319,16320,16321,16322,16323,16324,16325,16326,16327,16328,16329,16330,16331,16332,16333,16334,16335,16336,16337,16338,16339,16340,16341,16342,16343,16344,16345,16346,22767,22768,22769,22770,22771,22772,22773,22774,22775,22776,22777,22778,22779,22780,22781,22782,22783,22784,22785,22786,22787,22788,22789,22790,22791,22792,22793,22794,22795,22796,22797,22798,22799,22800,22801,22802,22803,22804,22805,22806]);
+], [507,508,509,510,3993,3994,3995,3996,3997,3998,3999,4000,4001,4002,4003,16307,16308,16309,16310,16311,16312,16313,16314,16315,16316,16317,16318,16319,16320,16321,16322,16323,16324,16325,16326,16327,16328,16329,16330,16331,16332,16333,16334,16335,16336,16337,16338,16339,16340,16341,16342,16343,16344,16345,16346,22767,22768,22769,22770,22771,22772,22773,22774,22775,22776,22777,22778,22779,22780,22781,22782,22783,22784,22785,22786,22787,22788,22789,22790,22791,22792,22793,22794,22795,22796,22797,22798,22799,22800,22801,22802,22803,22804,22805,22806,54155,54156]);

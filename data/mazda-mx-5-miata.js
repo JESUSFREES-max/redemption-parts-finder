@@ -500,5 +500,26 @@ rows: [
 { brand: 'Mazda spec', part: 'Spark plugs (set of 4) — number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity (<b>set of 4</b>, one per cylinder) is the only headline, because a single plug is never the job. The earlier-year number is named here only as a do-not-carry warning: <b>Mazda Genuine PE5R-18-110-A</b> is verified in this catalog for 2025 ONLY (2025 Owner\'s Manual, Electrical System, per the live layer, which also records the schedule interval of <b>120,000 km (75,000 miles)</b> and Mazda\'s caution never to clean the iridium plugs with a wire brush); earlier ND books print \'PE5R-18-110 or PE5S-18-110\' — none of those numbers is asserted for 2026 until a 2026 book is read. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2639: Mazda MX-5 Miata 2025 engine/transmission assemblies (340-tree reopen, 40 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'MX-5 Miata', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Mazda MX-5 Miata',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This roadster takes the 2.0L I4 GAS only for 2025 - there is no hybrid or diesel MX-5 Miata. The 2.0L assembly is specific to this car and does NOT interchange with other Mazda 2.0L applications without verification by VIN. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'MX-5 Miata', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Mazda MX-5 Miata',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this roadster actually takes: a 6-speed manual or a 6-speed automatic, RWD only - the manual and automatic units do NOT interchange. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [15956,15957,15958,15959,15960,15961,15962,15963,15964,15965,15966,15967,15968,15969,15970,15971,15972,15973,15974,15975,15976,15977,15978,15979,15980,15981,15982,15983,15984,15985,15986,15987,15988,15989,15990,15991,15992,15993,15994,15995,23415,23416,23417,23418,23419,23420,23421,23422,23423,23424]);
+], [15956,15957,15958,15959,15960,15961,15962,15963,15964,15965,15966,15967,15968,15969,15970,15971,15972,15973,15974,15975,15976,15977,15978,15979,15980,15981,15982,15983,15984,15985,15986,15987,15988,15989,15990,15991,15992,15993,15994,15995,23415,23416,23417,23418,23419,23420,23421,23422,23423,23424,54157,54158]);

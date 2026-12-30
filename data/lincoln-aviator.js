@@ -816,5 +816,26 @@ rows: [
 { brand: 'Motorcraft (OEM)', part: 'Spark plugs (set of 6) — number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no 2026 Ford primary source read this run prints a plug number, so none is headlined — the job quantity (<b>set of 6</b>, one per cylinder) is the only headline, because a single plug is never the job. The number verified in this catalog through 2025 is named here only as labelled do-not-carry context: <b>Motorcraft SP-594</b> was verified in the 2025 Owner Manual for 2025 and covers 2022-2024 in the live entries, with the book gap <b>0.028-0.031 in (0.7-0.8 mm)</b> carried as context and the NGK cross <b>ILTR6S8 / 95927</b> carried from the live entry, disclosed — none of it is asserted for 2026. <b>Trap carried:</b> SP-578 belongs to 2020-2021 cars only. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2640: Lincoln Aviator 2025 engine/transmission assemblies (340-tree reopen, 40 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Lincoln', model: 'Aviator', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Lincoln Aviator',
+oemBrand: 'Lincoln (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lincoln (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 3.0L twin-turbo V6 GAS only for 2025 - the earlier Grand Touring plug-in hybrid was discontinued and its assembly does NOT interchange with the gas-only assembly. There is no diesel Aviator. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lincoln', model: 'Aviator', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Lincoln Aviator',
+oemBrand: 'Lincoln (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only - units differ by RWD vs AWD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1727,1728,1729,1730,1731,1732,1733,1734,10004,10005,10006,10007,10008,10009,10010,10011,10012,10013,10014,10015,10016,10017,10018,10019,10020,10021,10022,10023,10024,10025,16230,16231,16232,16233,16234,16235,16236,16237,16238,16239,16240,16241,16242,16243,16244,16245,16246,16247,16248,16249,16250,16251,16252,16253,16254,16255,16256,16257,16258,16259,16260,16261,16262,16263,16264,16265,16266,16267,16268,16269,23395,23396,23397,23398,23399,23400,23401,23402,23403,23404]);
+], [1727,1728,1729,1730,1731,1732,1733,1734,10004,10005,10006,10007,10008,10009,10010,10011,10012,10013,10014,10015,10016,10017,10018,10019,10020,10021,10022,10023,10024,10025,16230,16231,16232,16233,16234,16235,16236,16237,16238,16239,16240,16241,16242,16243,16244,16245,16246,16247,16248,16249,16250,16251,16252,16253,16254,16255,16256,16257,16258,16259,16260,16261,16262,16263,16264,16265,16266,16267,16268,16269,23395,23396,23397,23398,23399,23400,23401,23402,23403,23404,54159,54160]);
