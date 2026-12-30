@@ -1156,5 +1156,26 @@ rows: [
 { brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2631-2635). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD only - the T8 plug-in hybrid unit differs from the B5/B6 unit and they do NOT interchange. Order by the unit actually fitted and powertrain; TCM programming and adaptation relearn with capable Volvo tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2661: Volvo XC90 2025 engine/transmission assemblies (340-tree reopen, 37 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Volvo XC90',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.0L turbo I4 GAS mild-hybrid (B5/B6) or the 2.0L turbo I4 GAS plug-in hybrid (T8) for 2025 depending on trim - the assemblies do NOT interchange, and there is no diesel US XC90 on this generation; the 2026 pick carries its own separate assembly entries. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Volvo XC90',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD - units differ by B5/B6 vs T8 and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with capable Volvo tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2061,2062,2063,2064,2065,2066,2067,2068,2069,2070,2071,2072,10268,10269,10270,10271,10272,10273,10274,10275,10276,10277,10278,10279,10280,10281,10282,10283,10284,10285,10286,10287,10288,10289,15363,15364,15365,15366,15367,15368,15369,15370,15371,15372,15373,15374,15375,15376,15377,15378,15379,15380,15381,15382,15383,15384,15385,15386,15387,15388,15389,15390,15391,15392,15393,15394,15395,15396,15397,15398,15399,21451,21452,21453,21454,21455,21456,21457,21458,21459,21460,21461,21462,21463,21464,21465,21466,21467,21468,21469,21470,21471,21472,21473,21474,21475,21476,21477,21478,21479,21480,21481,21482,21483,21484,21485,21486,21487,21488,21489,21490,21491,54149,54150]);
+], [2061,2062,2063,2064,2065,2066,2067,2068,2069,2070,2071,2072,10268,10269,10270,10271,10272,10273,10274,10275,10276,10277,10278,10279,10280,10281,10282,10283,10284,10285,10286,10287,10288,10289,15363,15364,15365,15366,15367,15368,15369,15370,15371,15372,15373,15374,15375,15376,15377,15378,15379,15380,15381,15382,15383,15384,15385,15386,15387,15388,15389,15390,15391,15392,15393,15394,15395,15396,15397,15398,15399,21451,21452,21453,21454,21455,21456,21457,21458,21459,21460,21461,21462,21463,21464,21465,21466,21467,21468,21469,21470,21471,21472,21473,21474,21475,21476,21477,21478,21479,21480,21481,21482,21483,21484,21485,21486,21487,21488,21489,21490,21491,54149,54150,54199,54200]);

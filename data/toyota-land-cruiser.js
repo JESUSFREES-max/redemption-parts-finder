@@ -1521,5 +1521,26 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Steering rack/gear (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> No rack number naming the 2026 truck was verified this run. The live power-steering-fluid entry carries the finding that no steering fluid is specified for this truck (electric steering) — heavy steering is an EPS/rack diagnosis, not a fluid level. Confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 2660: Toyota Land Cruiser 2026 engine/transmission assemblies (340-tree reopen, 37 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Land Cruiser', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Toyota Land Cruiser',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 2.4L turbo I4 GAS hybrid (i-FORCE MAX) only for 2026 in the US - there is no non-hybrid, V6, V8 or diesel US Land Cruiser on this generation, and the assembly does NOT interchange with the Lexus GX or 4Runner assemblies without verification by VIN. Order by the VIN engine code; a core charge applies on reman assemblies, and hybrid-system precautions apply on install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Land Cruiser', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Toyota Land Cruiser',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, full-time 4WD only - it does NOT interchange with the 10-speed units used on other Toyota/Lexus body-on-frame models. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [854,855,856,857,2500,2501,2502,2503,2504,2505,2506,2507,2508,5192,5193,5194,5195,5196,5197,5198,5199,5200,5201,5202,5203,5204,5205,5206,5207,5208,5209,15035,15036,15037,15038,15039,15040,15041,15042,15043,15044,15045,15046,15047,15048,15049,15050,15051,15052,15053,15054,15055,15056,15057,15058,15059,15060,15061,15062,15063,15064,15065,15066,15067,15068,15069,15070,19187,19188,19189,19190,19191,19192,19193,19194,19195,19196,19197,19198,19199,19200,19201,19202,19203,19204,19205,19206,19207,19208,19209,19210,19211,19212,19213,19214,19215,19216,19217,19218,19219,19220,19221,19222,19223,19224,19225,19226,19227,20740,20741,20742,20743,20744,20745,20746,20747,20748,20749,20750,20751,20752,20753,20754,20755,20756,20757,20758,20759,20760,20761,20762,20763,20764,20765,20766,20767,20768,20769,20770,20771,20772,20773,20774,20775,20776,20777,20778,20779,20780,20781]);
+], [854,855,856,857,2500,2501,2502,2503,2504,2505,2506,2507,2508,5192,5193,5194,5195,5196,5197,5198,5199,5200,5201,5202,5203,5204,5205,5206,5207,5208,5209,15035,15036,15037,15038,15039,15040,15041,15042,15043,15044,15045,15046,15047,15048,15049,15050,15051,15052,15053,15054,15055,15056,15057,15058,15059,15060,15061,15062,15063,15064,15065,15066,15067,15068,15069,15070,19187,19188,19189,19190,19191,19192,19193,19194,19195,19196,19197,19198,19199,19200,19201,19202,19203,19204,19205,19206,19207,19208,19209,19210,19211,19212,19213,19214,19215,19216,19217,19218,19219,19220,19221,19222,19223,19224,19225,19226,19227,20740,20741,20742,20743,20744,20745,20746,20747,20748,20749,20750,20751,20752,20753,20754,20755,20756,20757,20758,20759,20760,20761,20762,20763,20764,20765,20766,20767,20768,20769,20770,20771,20772,20773,20774,20775,20776,20777,20778,20779,20780,20781,54197,54198]);

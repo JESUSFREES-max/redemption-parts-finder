@@ -726,5 +726,26 @@ rows: [
 { brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2626-2630). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 6-speed automatic only, FWD only - there is no manual or AWD Envista unit. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2658: Buick Envista 2026 engine/transmission assemblies (340-tree reopen, 37 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Buick', model: 'Envista', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Buick Envista',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This crossover takes the 1.2L turbo I3 GAS only for 2026 in the US - there is no larger, hybrid or diesel US Envista, and the assembly does NOT interchange with the Chevrolet Trailblazer/Trax assembly without verification by VIN even though the cars share a platform. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Buick', model: 'Envista', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Buick Envista',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2657-2661). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this crossover actually takes: a 6-speed automatic only, FWD only - there is no CVT or AWD unit on the US Envista. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [816,817,818,819,4004,4005,4006,4007,4008,4009,4010,4011,4012,4013,4014,11149,11150,11151,11152,11153,11154,11155,11156,11157,11158,11159,11160,11161,11162,11163,11164,11165,11166,11167,11168,11169,11170,11171,11172,12556,12557,12558,12559,12560,12561,12562,12563,12564,12565,12566,12567,12568,12569,12570,12571,12572,12573,12574,12575,12576,12577,12578,12579,12580,12581,12582,12583,12584,12585,54131,54132]);
+], [816,817,818,819,4004,4005,4006,4007,4008,4009,4010,4011,4012,4013,4014,11149,11150,11151,11152,11153,11154,11155,11156,11157,11158,11159,11160,11161,11162,11163,11164,11165,11166,11167,11168,11169,11170,11171,11172,12556,12557,12558,12559,12560,12561,12562,12563,12564,12565,12566,12567,12568,12569,12570,12571,12572,12573,12574,12575,12576,12577,12578,12579,12580,12581,12582,12583,12584,12585,54131,54132,54193,54194]);
