@@ -751,5 +751,26 @@ rows: [
 { brand: 'Acura (OEM)', part: 'Ignition coils (number HELD)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no ignition coil part number was verified for the ADX in any year, so none is printed — coil numbers for the same plug/engine family on other Honda/Acura models were not borrowed. Sold each — four fitted; the verified plug for this car is NGK DILKAR8P8SY (carried, see the spark-plugs entry). Diagnose the misfiring cylinder and swap coils to confirm before buying. Grey rows are placeholders only.'
+},
+// Batch 2633: Acura ADX 2026 engine/transmission assemblies (340-tree reopen, 42 part types) - 2026-12-29
+{
+partId: 'engine-assembly', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Acura ADX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2631-2635). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes the 1.5L turbocharged I4 GAS only for 2026 - there is no larger, hybrid or diesel ADX. The 1.5T assembly is specific to this engine family. Order by the VIN engine code and trim; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Acura ADX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2631-2635). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a CVT only - units differ by FWD vs AWD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3522,3523,3524,3525,3526,3527,3528,3529,3530,11125,11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,11136,11137,11138,11139,11140,11141,11142,11143,11144,11145,11146,11147,11148,21327,21328,21329,21330,21331,21332,21333,21334,21335,21336,21337,21338,21339,21340,21341,21342,21343,21344,21345,21346,21347,21348,21349,21350,21351,21352,21353,21354,21355,21356,21357,21358,21359,21360,21361,21362,21363,21364,21365,21366,21367,21368]);
+], [3522,3523,3524,3525,3526,3527,3528,3529,3530,11125,11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,11136,11137,11138,11139,11140,11141,11142,11143,11144,11145,11146,11147,11148,21327,21328,21329,21330,21331,21332,21333,21334,21335,21336,21337,21338,21339,21340,21341,21342,21343,21344,21345,21346,21347,21348,21349,21350,21351,21352,21353,21354,21355,21356,21357,21358,21359,21360,21361,21362,21363,21364,21365,21366,21367,21368,54145,54146]);
