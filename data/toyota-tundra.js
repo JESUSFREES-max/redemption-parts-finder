@@ -1564,5 +1564,26 @@ rows: [
 { brand: 'Toyota', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Toyota primary source read this run printed a catalytic converter part number for the <b>2026 Tundra</b> on either powertrain, and neither genuine 2026 manual prints one — converter specification is emissions-market and position specific, so none is headlined rather than guessed. Confirm by VIN and emissions label at a Toyota dealer. Grey rows are placeholders only.'
+},
+// Batch 2690: Toyota Tundra 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Tundra', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Toyota Tundra',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2687-2691). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This truck takes the 3.4L twin-turbo V6 GAS (i-FORCE) or the 3.4L twin-turbo V6 GAS hybrid (i-FORCE MAX) for 2026 - the hybrid assembly carries the integrated motor hardware and does NOT interchange with the gas-only assembly. There is no diesel or V8 Tundra this year. Order by the VIN engine code and powertrain; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Tundra', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Toyota Tundra',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2687-2691). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: a 10-speed automatic only - units differ by gas vs hybrid powertrain and by 2WD vs 4WD and they do NOT interchange. Order by the unit actually fitted, powertrain and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [255,256,273,274,275,276,4038,4039,4040,4041,4042,4043,4044,4045,4046,4047,4048,7221,7222,7223,7224,7225,7226,7227,7228,7229,7230,7231,7232,7233,7234,7235,7236,7237,7238,7239,7240,11871,11872,11873,11874,11875,11876,11877,11878,11879,11880,11881,11882,11883,11884,11885,11886,11887,11888,11889,11890,11891,11892,11893,11894,11895,11896,11897,11898,17567,17568,17569,17570,17571,17572,17573,17574,17575,17576,17577,17578,17579,17580,17581,17582,17583,17584,17585,17586,17587,17588,17589,17590,17591,17592,17593,17594,17595,17596,17597,17598,17599,17600,17601,17602,17603,17604,17605,17606,17607,17608,17609,17610,19984,19985,19986,19987,19988,19989,19990,19991,19992,19993,19994,19995,19996,19997,19998,19999,20000,20001,20002,20003,20004,20005,20006,20007,20008,20009,20010,20011,20012,20013,20014,20015,20016,20017,20018,20019,20020,20021,20022,20023,20024,20025]);
+], [255,256,273,274,275,276,4038,4039,4040,4041,4042,4043,4044,4045,4046,4047,4048,7221,7222,7223,7224,7225,7226,7227,7228,7229,7230,7231,7232,7233,7234,7235,7236,7237,7238,7239,7240,11871,11872,11873,11874,11875,11876,11877,11878,11879,11880,11881,11882,11883,11884,11885,11886,11887,11888,11889,11890,11891,11892,11893,11894,11895,11896,11897,11898,17567,17568,17569,17570,17571,17572,17573,17574,17575,17576,17577,17578,17579,17580,17581,17582,17583,17584,17585,17586,17587,17588,17589,17590,17591,17592,17593,17594,17595,17596,17597,17598,17599,17600,17601,17602,17603,17604,17605,17606,17607,17608,17609,17610,19984,19985,19986,19987,19988,19989,19990,19991,19992,19993,19994,19995,19996,19997,19998,19999,20000,20001,20002,20003,20004,20005,20006,20007,20008,20009,20010,20011,20012,20013,20014,20015,20016,20017,20018,20019,20020,20021,20022,20023,20024,20025,54257,54258]);
