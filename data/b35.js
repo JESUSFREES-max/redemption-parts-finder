@@ -870,5 +870,38 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this truck. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this truck (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this truck is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Entry recorded 2026-12-30 (batches 2727-2731, 340-tree reopen stocking) so this truck is not counted complete without the assembly question answered.'
+},
+// Batch 2732: Chevrolet Equinox EV 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Equinox EV', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Chevrolet Equinox EV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering.  Entry recorded 2026-12-30 (batches 2732-2736, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+// Batch 2735: Ford Mustang Mach-E 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Mustang Mach-E', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ford Mustang Mach-E',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering.  Entry recorded 2026-12-30 (batches 2732-2736, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+// Batch 2736: Genesis Electrified GV70 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'Electrified GV70', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Genesis Electrified GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. This entry is the ELECTRIFIED (battery-electric) GV70 only - the gasoline GV70 is a separate model entry with its own engine assembly. Entry recorded 2026-12-30 (batches 2732-2736, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349]);

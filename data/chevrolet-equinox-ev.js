@@ -730,5 +730,26 @@ rows: [
 { brand: 'GM spec', part: 'Liftgate support strut (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a liftgate strut number for the 2026 car. Chevrolet Canada verifies the gate context on the LT build read — <b>manual liftgate</b> — so struts are bought by VIN (a power-liftgate car, if equipped, is a different part question). Chevrolet.com verifies the space the gate serves: <b>57.2 cu. ft. max cargo volume, dual-height cargo floor</b>. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
+},
+// Batch 2732: Chevrolet Equinox EV 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Equinox EV', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Chevrolet Equinox EV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering.  Entry recorded 2026-12-30 (batches 2732-2736, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Equinox EV', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Chevrolet Equinox EV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2732-2736). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: single-speed electric drive unit(s) - there is no conventional automatic, CVT, or manual. Front-wheel-drive trucks carry one front drive unit; eAWD trucks carry a front AND a rear unit, and the front and rear units do NOT interchange. Equinox EV units do NOT interchange with Blazer EV or other Ultium units on headline alone. Order by the unit actually fitted (front/rear, FWD/eAWD); drive-unit replacement involves high-voltage procedures and software/configuration work with GM-capable tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3053,3054,3055,3056,3057,3058,3059,3060,3061,10755,10756,10757,10758,10759,10760,10761,10762,10763,10764,10765,10766,10767,10768,10769,10770,10771,10772,10773,10774,10775,10776,10777,10778,22407,22408,22409,22410,22411,22412,22413,22414,22415,22416,22417,22418,22419,22420,22421,22422,22423,22424,22425,22426,22427,22428,22429,22430,22431,22432,22433,22434,22435,22436,22437,22438,22439,22440,22441,22442,22443,22444,22445,22446]);
+], [3053,3054,3055,3056,3057,3058,3059,3060,3061,10755,10756,10757,10758,10759,10760,10761,10762,10763,10764,10765,10766,10767,10768,10769,10770,10771,10772,10773,10774,10775,10776,10777,10778,22407,22408,22409,22410,22411,22412,22413,22414,22415,22416,22417,22418,22419,22420,22421,22422,22423,22424,22425,22426,22427,22428,22429,22430,22431,22432,22433,22434,22435,22436,22437,22438,22439,22440,22441,22442,22443,22444,22445,22446,54341,54342]);

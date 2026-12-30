@@ -959,5 +959,26 @@ rows: [
 { brand: 'Mopar spec', part: '12V battery (each, by VIN/label) — group size HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> this catalog held the Pacifica Hybrid\'s 12V size in its gas entry (\'held until a manufacturer guide names its size\') and nothing read this run names the 2026 Hybrid fitment — so no group size or CCA is printed for this scope. The gas van\'s H6/H7 stop-start fitments in this catalog are NOT carried into the Hybrid scope. Match the group size and rating on the battery in YOUR van, or confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 2734: Chrysler Pacifica 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Chrysler', model: 'Pacifica', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Chrysler Pacifica',
+oemBrand: 'Chrysler (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chrysler (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chrysler (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chrysler source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2732-2736). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This van takes the 3.6L Pentastar V6 GAS only for 2026 - there is no plug-in hybrid Pacifica this year (the earlier Pacifica Hybrid is a separate application and its assemblies do NOT interchange on headline alone), and the van application differs from other Pentastar applications. The 2026 pick is separate from the other Pacifica year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Chrysler', model: 'Pacifica', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Chrysler Pacifica',
+oemBrand: 'Chrysler (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chrysler (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chrysler (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chrysler source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2732-2736). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes: a 9-speed automatic only - units differ by FWD vs AWD and they do NOT interchange, and they do NOT interchange with the earlier hybrid eFlite transaxle. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2073,2074,2075,2076,2077,2078,2079,2080,2081,2082,4587,4588,4589,4590,4591,4592,4593,4594,4595,4596,9632,9633,9634,9635,9636,9637,9638,9639,9640,9641,9642,9643,9644,9645,9646,9647,9648,9649,9650,9651,9652,9653,9654,22167,22168,22169,22170,22171,22172,22173,22174,22175,22176,22177,22178,22179,22180,22181,22182,22183,22184,22185,22186,22187,22188,22189,22190,22191,22192,22193,22194,22195,22196,22197,22198,22199,22200,22201,22202,22203,22204,22205,22206]);
+], [2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2073,2074,2075,2076,2077,2078,2079,2080,2081,2082,4587,4588,4589,4590,4591,4592,4593,4594,4595,4596,9632,9633,9634,9635,9636,9637,9638,9639,9640,9641,9642,9643,9644,9645,9646,9647,9648,9649,9650,9651,9652,9653,9654,22167,22168,22169,22170,22171,22172,22173,22174,22175,22176,22177,22178,22179,22180,22181,22182,22183,22184,22185,22186,22187,22188,22189,22190,22191,22192,22193,22194,22195,22196,22197,22198,22199,22200,22201,22202,22203,22204,22205,22206,54345,54346]);

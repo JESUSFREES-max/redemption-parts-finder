@@ -490,5 +490,26 @@ rows: [
 { brand: 'Genesis spec', part: 'A/C condenser (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a condenser number for the 2026 car, and on an EV the front heat exchangers serve the combined cabin/battery thermal system — buy by VIN, never by a gas-GV70 condenser listing or a pre-facelift year. Grey rows are placeholders only.'
+},
+// Batch 2736: Genesis Electrified GV70 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'Electrified GV70', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Genesis Electrified GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. This entry is the ELECTRIFIED (battery-electric) GV70 only - the gasoline GV70 is a separate model entry with its own engine assembly. Entry recorded 2026-12-30 (batches 2732-2736, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+{
+partId: 'transmission-assembly', make: 'Genesis', model: 'Electrified GV70', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Genesis Electrified GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2732-2736). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: single-speed electric drive units, front AND rear - the Electrified GV70 is dual-motor all-wheel drive only, there is no single-motor or conventional automatic/CVT/manual version, and the front and rear units do NOT interchange. Units do NOT interchange with the Hyundai Ioniq 5 / Kia EV6 units on headline alone. Order by the unit actually fitted (front/rear); drive-unit replacement involves high-voltage procedures and software/configuration work with Genesis/Hyundai-capable tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3405,3406,3407,3408,3409,3410,3411,3412,3413,22527,22528,22529,22530,22531,22532,22533,22534,22535,22536,22537,22538,22539,22540,22541,22542,22543,22544,22545,22546,22547,22548,22549,22550,22551,22552,22553,22554,22555,22556,22557,22558,22559,22560,22561,22562,22563,22564,22565,22566]);
+], [3405,3406,3407,3408,3409,3410,3411,3412,3413,22527,22528,22529,22530,22531,22532,22533,22534,22535,22536,22537,22538,22539,22540,22541,22542,22543,22544,22545,22546,22547,22548,22549,22550,22551,22552,22553,22554,22555,22556,22557,22558,22559,22560,22561,22562,22563,22564,22565,22566,54349,54350]);
