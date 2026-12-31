@@ -772,5 +772,26 @@ rows: [
 { brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2631-2635). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a CVT only - units differ by FWD vs AWD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2806: Acura ADX 2025 engine/transmission assemblies (340-tree reopen, single-year pick, all-new model) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Acura', model: 'ADX', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Acura ADX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2802-2806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This subcompact luxury SUV is ALL-NEW for 2025 (Acura\'s entry SUV, on the Honda HR-V platform) and takes ONE GAS engine on every grade (ADX, A-Spec, A-Spec Advance), per Acura\'s own 2025 ADX specifications: the 1.5L direct-injection DOHC VTEC turbocharged 4-cylinder (190 hp at 6,000 rpm, 179 lb-ft at 1,700-5,000 rpm). Front-wheel drive standard, all-wheel drive available on every grade. No hybrid, diesel or electric version of this pick - do NOT substitute the HR-V\'s non-turbo 2.0L assembly, which does not interchange. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'ADX', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Acura ADX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2802-2806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a continuously variable transmission (CVT) with paddle shifters on every 2025 grade - no manual or conventional automatic version. FWD and AWD units are ordered separately (AWD adds the rear differential drive unit). It does NOT interchange with the HR-V CVT without verification - order by the unit actually fitted. Order by the unit actually fitted and drive; use only the specified CVT fluid (HCF-2 class), and TCM programming and adaptation relearn with a capable scan tool (HDS-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3522,3523,3524,3525,3526,3527,3528,3529,3530,11125,11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,11136,11137,11138,11139,11140,11141,11142,11143,11144,11145,11146,11147,11148,21327,21328,21329,21330,21331,21332,21333,21334,21335,21336,21337,21338,21339,21340,21341,21342,21343,21344,21345,21346,21347,21348,21349,21350,21351,21352,21353,21354,21355,21356,21357,21358,21359,21360,21361,21362,21363,21364,21365,21366,21367,21368,54145,54146]);
+], [3522,3523,3524,3525,3526,3527,3528,3529,3530,11125,11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,11136,11137,11138,11139,11140,11141,11142,11143,11144,11145,11146,11147,11148,21327,21328,21329,21330,21331,21332,21333,21334,21335,21336,21337,21338,21339,21340,21341,21342,21343,21344,21345,21346,21347,21348,21349,21350,21351,21352,21353,21354,21355,21356,21357,21358,21359,21360,21361,21362,21363,21364,21365,21366,21367,21368,54145,54146,54489,54490]);

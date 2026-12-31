@@ -700,5 +700,26 @@ rows: [
 { brand: 'Toyota spec', part: '12V charging (service) — no part number', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2024 Venza Owner Manual p.486, read first-hand: 12-volt battery open voltage is <b>12.0 V or higher at 68 F (20 C)</b> (power switch OFF, high beams on for 30 seconds first); if lower, charge the battery. Charging rates: <b>quick charge 15 A max, slow charge 5 A max</b> — never exceed them. The live car-battery-12v entry carries the battery group at 2021-2024 scope. No charger part number is printed or sold here. Grey rows.'
+},
+// Batch 2805: Toyota Venza 2024 engine/transmission assemblies (340-tree reopen, single-year pick, hybrid only, final year) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Venza', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132024 Toyota Venza',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2802-2806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This crossover is HYBRID-ONLY for 2024, its final US model year (replaced by the Crown Signia), per Toyota USA Newsroom\'s own 2024 Venza release: the 2.5L DOHC 4-cylinder hybrid system (gas engine 176 hp / 163 lb-ft; 219 total system hp, three electric motors, lithium-ion battery) on every grade (LE, XLE, Nightshade Edition, Limited). Electronic On-Demand All-Wheel Drive is standard on every car (separate rear electric motor, no driveshaft). No gas-only, diesel, plug-in or electric version of this pick. Order by the VIN; a core charge applies on reman assemblies, and hybrid assemblies carry high-voltage handling requirements. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Venza', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024\u20132024 Toyota Venza',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2802-2806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this crossover actually takes: the electronically controlled continuously variable transmission (eCVT - planetary hybrid transaxle with the motor-generators integrated) on every 2024 grade - no conventional automatic or manual version. The rear axle is driven by the separate rear electric motor unit, ordered separately; there is no transfer case. Order by the unit actually fitted; use only the specified fluid, and hybrid-system programming, calibration and relearn with a capable scan tool (Techstream-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [593,594,595,596,1902,1903,1904,1905,1906,1907,1908,1909,7992,7993,7994,7995,7996,7997,7998,7999,8000,8001,8002,8003,8004,8005,8006,8007,8008,8009,8010,8011,8012,14822,14823,14824,14825,14826,14827,14828,14829,14830,14831,14832,14833,14834,14835,14836,14837,14838,14839,14840,14841,14842,14843,14844,14845,14846,14847,14848,14849,14850,14851,14852,14853,14854,14855]);
+], [593,594,595,596,1902,1903,1904,1905,1906,1907,1908,1909,7992,7993,7994,7995,7996,7997,7998,7999,8000,8001,8002,8003,8004,8005,8006,8007,8008,8009,8010,8011,8012,14822,14823,14824,14825,14826,14827,14828,14829,14830,14831,14832,14833,14834,14835,14836,14837,14838,14839,14840,14841,14842,14843,14844,14845,14846,14847,14848,14849,14850,14851,14852,14853,14854,14855,54487,54488]);
