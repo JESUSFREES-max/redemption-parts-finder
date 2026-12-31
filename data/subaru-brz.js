@@ -999,5 +999,47 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed manual or a 6-speed automatic, RWD only - the manual and automatic units do NOT interchange. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2747: Subaru BRZ 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'BRZ', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Subaru BRZ',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe takes the 2.4L naturally aspirated horizontally-opposed (BOXER) 4-cylinder GAS (FA24, 228 hp) only for 2025 - one engine across all trims (Premium, Limited, tS), no turbo, diesel or hybrid version. The 2025 pick is separate from the other BRZ year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'BRZ', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Subaru BRZ',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed close-ratio manual OR a 6-speed automatic - rear-wheel drive only, no CVT or AWD version. Premium and tS are manual only; Limited offers both. Manual and automatic units do NOT interchange (different final-drive ratios). Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2748: Subaru BRZ 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Subaru BRZ',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe takes the same 2.4L naturally aspirated horizontally-opposed (BOXER) 4-cylinder GAS (FA24, 228 hp) for 2026 - a carryover engine, no turbo, diesel or hybrid version. Trims for 2026 are Limited, tS and the limited Series.Yellow (Premium discontinued). The 2026 pick is separate from the other BRZ year entries. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Subaru BRZ',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this coupe actually takes: a 6-speed close-ratio manual OR a 6-speed automatic - rear-wheel drive only, no CVT or AWD version. For 2026 the automatic is offered on the Limited only; tS and Series.Yellow are manual only. Manual and automatic units do NOT interchange (different final-drive ratios). Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install on automatic cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [507,508,509,510,3993,3994,3995,3996,3997,3998,3999,4000,4001,4002,4003,16307,16308,16309,16310,16311,16312,16313,16314,16315,16316,16317,16318,16319,16320,16321,16322,16323,16324,16325,16326,16327,16328,16329,16330,16331,16332,16333,16334,16335,16336,16337,16338,16339,16340,16341,16342,16343,16344,16345,16346,22767,22768,22769,22770,22771,22772,22773,22774,22775,22776,22777,22778,22779,22780,22781,22782,22783,22784,22785,22786,22787,22788,22789,22790,22791,22792,22793,22794,22795,22796,22797,22798,22799,22800,22801,22802,22803,22804,22805,22806,54155,54156]);
+], [507,508,509,510,3993,3994,3995,3996,3997,3998,3999,4000,4001,4002,4003,16307,16308,16309,16310,16311,16312,16313,16314,16315,16316,16317,16318,16319,16320,16321,16322,16323,16324,16325,16326,16327,16328,16329,16330,16331,16332,16333,16334,16335,16336,16337,16338,16339,16340,16341,16342,16343,16344,16345,16346,22767,22768,22769,22770,22771,22772,22773,22774,22775,22776,22777,22778,22779,22780,22781,22782,22783,22784,22785,22786,22787,22788,22789,22790,22791,22792,22793,22794,22795,22796,22797,22798,22799,22800,22801,22802,22803,22804,22805,22806,54155,54156,54371,54372,54373,54374]);

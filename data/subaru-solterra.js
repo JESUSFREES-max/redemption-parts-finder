@@ -662,5 +662,26 @@ rows: [
 { brand: 'Subaru spec', part: 'Tire repair kit (each) — kit number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2026 Subaru Solterra Owner\'s Manual (mirror read first-hand this run) (2026 book): the sealant in the emergency puncture repair kit is <b>rated for outside temperatures between -40°F (-40°C) and 140°F (60°C) and is a single-use fix for one tire</b> — this car carries a repair kit, not a spare tire, so there is no spare wheel to sell. Kit and sealant-bottle numbers HELD; check the sealant expiry date on the bottle in the car before relying on it.'
+},
+// Batch 2749: Subaru Solterra 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'Solterra', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Subaru Solterra',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. '
+},
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'Solterra', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Subaru Solterra',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: single-ratio (single-speed) electric drive units - one eAxle transaxle at the front and one at the rear, all-wheel drive only on every 2026 trim; there is no FWD/single-motor version, no multi-gear automatic, CVT or manual. Front and rear units do NOT interchange. XT trims (Limited XT / Touring XT, 338 hp combined) use uprated motors versus the 233 hp standard cars, so XT and non-XT units do NOT interchange either - verify the unit position and trim against the parts catalog before ordering. Order by the unit actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install; high-voltage procedures apply. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2257,2258,2259,2260,2261,2262,2263,6662,6663,6664,6665,6666,6667,6668,6669,6670,6671,6672,6673,6674,6675,6676,6677,6678,6679,6680,22087,22088,22089,22090,22091,22092,22093,22094,22095,22096,22097,22098,22099,22100,22101,22102,22103,22104,22105,22106,22107,22108,22109,22110,22111,22112,22113,22114,22115,22116,22117,22118,22119,22120,22121,22122,22123,22124,22125,22126]);
+], [2257,2258,2259,2260,2261,2262,2263,6662,6663,6664,6665,6666,6667,6668,6669,6670,6671,6672,6673,6674,6675,6676,6677,6678,6679,6680,22087,22088,22089,22090,22091,22092,22093,22094,22095,22096,22097,22098,22099,22100,22101,22102,22103,22104,22105,22106,22107,22108,22109,22110,22111,22112,22113,22114,22115,22116,22117,22118,22119,22120,22121,22122,22123,22124,22125,22126,54375,54376]);

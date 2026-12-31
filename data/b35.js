@@ -914,5 +914,38 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering.  Entry recorded 2026-12-30 (batches 2737-2741, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+// Batch 2749: Subaru Solterra 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'Solterra', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Subaru Solterra',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. '
+},
+// Batch 2750: Toyota bZ4X 2025 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'bZ4X', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Toyota bZ4X',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. '
+},
+// Batch 2751: Toyota bZ4X 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV - renamed Toyota bZ in the US) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'bZ4X', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Toyota bZ4X',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. Note: for 2026 Toyota renamed this model from bZ4X to Toyota bZ in the US; this entry is the catalogued 2026 bZ4X pick for that same car.'
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379]);

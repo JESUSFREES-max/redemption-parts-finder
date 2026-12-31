@@ -1117,5 +1117,47 @@ rows: [
 { brand: 'Toyota', part: 'Wiper motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no wiper motor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> diagnose the motor against the switch, fuse/relay and linkage before ordering — a dead wiper is not automatically a dead motor. <b>Carried, labelled:</b> the live 2026 wiper-motor entry holds this same part on this same basis and notes front and any rear motors are separate parts, both HELD by VIN; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 2750: Toyota bZ4X 2025 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'bZ4X', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Toyota bZ4X',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. '
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'bZ4X', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Toyota bZ4X',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a single-speed electric drive unit (eAxle) per motor - there is no multi-gear automatic, CVT or manual. FWD cars carry a single front unit (150 kW motor, 201 hp) and have no rear unit; AWD cars carry front AND rear units (80 kW each, 214 hp combined), and the AWD front motor is a DIFFERENT, lower-output unit than the FWD front motor - front units do NOT interchange between FWD and AWD cars, and front vs rear units do NOT interchange. Nightshade is AWD only; XLE and Limited offer FWD or AWD. Order by the unit actually fitted, drivetrain and position (front/rear); drive-unit programming and relearn with a capable scan tool after install; high-voltage procedures apply. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2751: Toyota bZ4X 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV - renamed Toyota bZ in the US) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'bZ4X', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Toyota bZ4X',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. Note: for 2026 Toyota renamed this model from bZ4X to Toyota bZ in the US; this entry is the catalogued 2026 bZ4X pick for that same car.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'bZ4X', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Toyota bZ4X',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a single-speed electric drive unit (eAxle) per motor - there is no multi-gear automatic, CVT or manual. The 2026 car (renamed Toyota bZ in the US) uses upgraded eAxles with silicon-carbide semiconductors that do NOT interchange with the 2025 bZ4X units. FWD cars carry a single front unit - 165 hp on the base XLE FWD (57.7 kWh battery) and 221 hp on XLE FWD Plus / Limited FWD (74.7 kWh) - and AWD cars (74.7 kWh only) carry front AND rear units at 338 hp combined; front vs rear units do NOT interchange, and FWD vs AWD units do NOT interchange. Grades are XLE and Limited only (Nightshade dropped). Order by the unit actually fitted, drivetrain, battery and position (front/rear); drive-unit programming and relearn with a capable scan tool after install; high-voltage procedures apply. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2248,2249,2250,2251,2252,2253,2254,2255,2256,10552,10553,10554,10555,10556,10557,10558,10559,10560,10561,10562,10563,10564,10565,10566,10567,10568,10569,10570,10571,10572,10573,22207,22208,22209,22210,22211,22212,22213,22214,22215,22216,22217,22218,22219,22220,22221,22222,22223,22224,22225,22226,22227,22228,22229,22230,22231,22232,22233,22234,22235,22236,22237,22238,22239,22240,22241,22242,22243,22244,22245,22246,25711,25712,25713,25714,25715,25716,25717,25718,25719,25720,25721,25722,25723,25724,25725,25726,25727,25728,25729,25730,25731,25732,25733,25734,25735,25736,25737,25738,25739,25740,25741,25742,25743,25744,25745,25746,25747,25748,25749,25750]);
+], [2248,2249,2250,2251,2252,2253,2254,2255,2256,10552,10553,10554,10555,10556,10557,10558,10559,10560,10561,10562,10563,10564,10565,10566,10567,10568,10569,10570,10571,10572,10573,22207,22208,22209,22210,22211,22212,22213,22214,22215,22216,22217,22218,22219,22220,22221,22222,22223,22224,22225,22226,22227,22228,22229,22230,22231,22232,22233,22234,22235,22236,22237,22238,22239,22240,22241,22242,22243,22244,22245,22246,25711,25712,25713,25714,25715,25716,25717,25718,25719,25720,25721,25722,25723,25724,25725,25726,25727,25728,25729,25730,25731,25732,25733,25734,25735,25736,25737,25738,25739,25740,25741,25742,25743,25744,25745,25746,25747,25748,25749,25750,54377,54378,54379,54380]);
