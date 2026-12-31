@@ -551,5 +551,26 @@ rows: [
 { brand: 'BMW spec', part: 'Spark plugs (set of 6, 3.0L Turbo (B58) / set of 8, 4.4L V8 (S68)) — numbers HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number for either engine, so none is headlined — the job quantities (set of 6 / set of 8) are the only headline, because a single plug or a six-pack on the V8 is never the job. This catalog\'s live 2025 X6 layer HELD the B58 plug on the same basis — the pre-LCI plug <b>12122455258</b> (NGK SILZKGR8E8S / 96206) is verified there only through 2023 and is NOT carried forward to the LCI car. The S68 plug that stands in the live 2025 layer (12120057704, verified there under the separate X6 M60i picker model, with an S68 change interval of about 40,000 miles per BMW SIB 62 02 25 as recorded there) is named here only as labelled context and is NOT asserted for 2026. <b>Trap:</b> the B58 car\'s NGK 96206 plugs do NOT fit the S68. Counterfeit floor is checked on seller/listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2844: BMW X6 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 BMW X6',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2842-2846). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe-SUV takes THREE gasoline powertrains for 2025 that do NOT interchange as complete assemblies: the xDrive40i 3.0L turbocharged inline-6 GAS with 48V mild hybrid (375 hp, 398 lb-ft), the M60i 4.4L twin-turbo V8 GAS with 48V mild hybrid (523 hp, 553 lb-ft), and the X6 M Competition 4.4L twin-turbo V8 (617 hp, 535 lb-ft) - the M Competition engine is a distinct higher-output unit and does NOT interchange with the M60i V8. No hybrid plug-in, diesel or electric version of this US pick. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 BMW X6',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2842-2846). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed Steptronic Sport automatic on the xDrive40i and M60i and an 8-speed M Steptronic on the X6 M Competition - the M unit is ordered separately. xDrive all-wheel drive is standard on every version; the transfer case is a separate assembly. There is no manual version of this US pick. Order by powertrain and the unit actually fitted; use only the specified transmission fluid, and programming and shift adaptation relearn with BMW-level tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1604,1605,1606,1607,1608,1609,1610,15696,15697,15698,15699,15700,15701,15702,15703,15704,15705,15706,15707,15708,15709,15710,15711,15712,15713,15714,15715,15716,15717,15718,15719,15720,15721,15722,15723,15724,15725,15726,15727,15728,15729,15730,15731,15732,23355,23356,23357,23358,23359,23360,23361,23362,23363,23364]);
+], [1604,1605,1606,1607,1608,1609,1610,15696,15697,15698,15699,15700,15701,15702,15703,15704,15705,15706,15707,15708,15709,15710,15711,15712,15713,15714,15715,15716,15717,15718,15719,15720,15721,15722,15723,15724,15725,15726,15727,15728,15729,15730,15731,15732,23355,23356,23357,23358,23359,23360,23361,23362,23363,23364,54565,54566]);

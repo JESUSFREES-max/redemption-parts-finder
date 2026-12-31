@@ -800,5 +800,26 @@ rows: [
 { brand: 'Ford', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> Ford\'s own parts catalog titles in this catalog\'s earlier work name a 2.3L pump \'Bronco/Explorer/Ranger — PW620\' and a V6 pump \'2.7L/3.0L Bronco/Ranger — PW661\' for the earlier P703 years — but <b>no 2026-by-name Ford line was read this run</b>, so neither number is carried to 2026 here. Confirm by VIN and engine at a Ford parts counter. Refill only with the coolant in the coolant entry. Grey rows are placeholders only.'
+},
+// Batch 2846: Ford Ranger 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Ranger', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ford Ranger',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2842-2846). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This midsize pickup takes THREE gasoline powertrains for 2026 that do NOT interchange as complete assemblies, per Ford\'s own 2026 Ranger technical specifications: the standard 2.3L EcoBoost turbocharged 4-cylinder GAS (270 hp, 310 lb-ft) on XL, XLT and Lariat, the available 2.7L EcoBoost twin-turbo V6 GAS (315 hp, 400 lb-ft) on XLT and Lariat, and the Raptor-only 3.0L EcoBoost twin-turbo V6 GAS (405 hp, 430 lb-ft, premium fuel). No diesel, hybrid or electric version of this US pick. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Ranger', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ford Ranger',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2842-2846). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this pickup actually takes: a 10-speed SelectShift electronically controlled automatic behind every 2026 engine - there is no manual version of this US pick. Rear-wheel drive (4x2) is standard on XL, XLT and Lariat with an electronic shift-on-the-fly 4x4 transfer case available; the Raptor carries the advanced 4x4 with automatic on-demand engagement as standard, and its transfer case differs from the standard 4x4 unit. Transfer cases are separate assemblies. Order by powertrain, drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [223,224,225,226,3642,3643,3644,3645,3646,3647,3648,3649,5172,5173,5174,5175,5176,5177,5178,5179,5180,5181,5182,5183,5184,5185,5186,5187,5188,5189,5190,5191,20404,20405,20406,20407,20408,20409,20410,20411,20412,20413,20414,20415,20416,20417,20418,20419,20420,20421,20422,20423,20424,20425,20426,20427,20428,20429,20430,20431,20432,20433,20434,20435,20436,20437,20438,20439,20440,20441,20442,20443,20444,20445]);
+], [223,224,225,226,3642,3643,3644,3645,3646,3647,3648,3649,5172,5173,5174,5175,5176,5177,5178,5179,5180,5181,5182,5183,5184,5185,5186,5187,5188,5189,5190,5191,20404,20405,20406,20407,20408,20409,20410,20411,20412,20413,20414,20415,20416,20417,20418,20419,20420,20421,20422,20423,20424,20425,20426,20427,20428,20429,20430,20431,20432,20433,20434,20435,20436,20437,20438,20439,20440,20441,20442,20443,20444,20445,54569,54570]);
