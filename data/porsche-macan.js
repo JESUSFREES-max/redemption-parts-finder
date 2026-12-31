@@ -1022,5 +1022,26 @@ rows: [
 { brand: 'Porsche spec', part: 'TPMS sensor (each, by VIN) — number/frequency HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 TPMS sensor number or frequency, so neither is printed. Confirm the sensor by VIN, match the sensor coming out of the wheel, and relearn after fitting. This scope is new in the 2026 layer. Grey rows are placeholders only.'
+},
+// Batch 2775: Porsche Macan 2026 engine/transmission assemblies (340-tree reopen, gasoline pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Porsche', model: 'Macan', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Porsche Macan',
+oemBrand: 'Porsche (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Porsche (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Porsche source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the GASOLINE Macan (the Macan Electric is a separate electric model line, not this entry). It takes TWO GAS engines for 2026 that do NOT interchange as complete assemblies: the 2.0L turbocharged 4-cylinder (261 hp, 295 lb-ft; Macan and Macan T) and the 2.9L twin-turbo V6 (375 hp / 383 lb-ft in the S, 434 hp / 405 lb-ft in the GTS - the catalog\'s own 2026 Macan engine-spec entries carry these same figures). 2026 is the final year of US gasoline Macan production. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Porsche', model: 'Macan', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Porsche Macan',
+oemBrand: 'Porsche (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Porsche (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Porsche source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 7-speed PDK dual-clutch automatic on every gasoline 2026 trim, Porsche Traction Management all-wheel drive standard - no manual, conventional automatic or rear-wheel-drive version of the gasoline car. Order by the unit actually fitted; TCU programming and clutch adaptation relearn with a capable scan tool (PIWIS-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2522,2523,2524,2525,2526,2527,2528,2529,2530,2531,2532,2533,2534,2535,2536,2537,2538,2539,2540,15437,15438,15439,15440,15441,15442,15443,15444,15445,15446,15447,15448,15449,15450,15451,15452,15453,15454,15455,15456,15457,15458,15459,15460,15461,15462,15463,15464,15465,15466,15467,15468,15469,15470,15471,15472,15473,23087,23088,23089,23090,23091,23092,23093,23094,23095,23096,23097,23098,23099,23100,23101,23102,23103,23104,23105,23106,23107,23108,23109,23110,23111,23112,23113,23114,23115,23116,23117,23118,23119,23120,23121,23122,23123,23124,23125,23126]);
+], [2522,2523,2524,2525,2526,2527,2528,2529,2530,2531,2532,2533,2534,2535,2536,2537,2538,2539,2540,15437,15438,15439,15440,15441,15442,15443,15444,15445,15446,15447,15448,15449,15450,15451,15452,15453,15454,15455,15456,15457,15458,15459,15460,15461,15462,15463,15464,15465,15466,15467,15468,15469,15470,15471,15472,15473,23087,23088,23089,23090,23091,23092,23093,23094,23095,23096,23097,23098,23099,23100,23101,23102,23103,23104,23105,23106,23107,23108,23109,23110,23111,23112,23113,23114,23115,23116,23117,23118,23119,23120,23121,23122,23123,23124,23125,23126,54427,54428]);

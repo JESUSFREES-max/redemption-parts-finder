@@ -698,5 +698,26 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90919-01289 (DENSO FC16HR-Q8) (set of 4) — plug type and gap verified for 2026 in the 2026 owner\'s manual; Toyota-box number CARRIED from the live 2023-2025 Hybrid layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Verified for 2026, in part: the 2026 owner\'s manual (OM0A108U) Ignition system table, read first-hand this run, prints <b>make DENSO FC16HR-Q8, gap 0.031 in (0.8 mm)</b>, with the book notice to <b>use only iridium-tipped spark plugs and not adjust the gap</b> — the plug type and gap are 2026-verified. The job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, confirmed a 4-cylinder in the 2026 EPA pages and the book\'s engine table; a single plug is never the job). CARRIED inside this entry, labelled: the Toyota-box number <b>90919-01289</b> — the book prints the DENSO make/type, not the Toyota box number; the pairing is carried from this catalog\'s live 2023-2025 Hybrid spark-plug entry, where the 2023/2024/2025 hybrid manuals name 90919-01289 = DENSO FC16HR-Q8 for the M20A-FXS. <b>Mirror trap:</b> 90919-01297 / DENSO FC20HR-Q8 is the GAS car\'s plug and is WRONG here — listings push each car\'s plug for the other. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2776: Toyota Corolla Cross Hybrid 2023-2025 engine/transmission assemblies (340-tree reopen) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Corolla Cross Hybrid', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023\u20132025 Toyota Corolla Cross Hybrid',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes ONE hybrid powertrain across 2023-2025: the M20A-FXS 2.0L GAS 4-cylinder (Dual VVT-i) working with three electric motors in Toyota\'s 5th-generation hybrid system, 196 hp system net combined, per Toyota\'s own pressroom specifications. There is no non-hybrid version of this Hybrid pick (the gas Corolla Cross is a separate pick), and no plug-in or electric version in the US. Order by the VIN engine code; a core charge applies on reman assemblies, plus hybrid-system precautions. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Corolla Cross Hybrid', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023\u20132025 Toyota Corolla Cross Hybrid',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an electronically controlled continuously variable transmission (eCVT) hybrid transaxle on every grade, with electronic on-demand all-wheel drive standard (rear axle driven by its own electric motor - there is no conventional transfer case or driveshaft). It does NOT interchange with the gas Corolla Cross CVT. Order by the unit actually fitted; initialization and relearn with a capable scan tool after install, plus hybrid-system precautions. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [477,478,479,480,4544,4545,4546,4547,4548,4549,4550,4551,4552,4553,4554,4555,5809,5810,5811,5812,5813,5814,5815,5816,5817,5818,5819,5820,5821,5822,5823,5824,5825,5826,5827,5828,23725,23726,23727,23728,23729,23730,23731,23732,23733,23734]);
+], [477,478,479,480,4544,4545,4546,4547,4548,4549,4550,4551,4552,4553,4554,4555,5809,5810,5811,5812,5813,5814,5815,5816,5817,5818,5819,5820,5821,5822,5823,5824,5825,5826,5827,5828,23725,23726,23727,23728,23729,23730,23731,23732,23733,23734,54429,54430]);

@@ -739,5 +739,26 @@ rows: [
 { brand: 'Nissan spec', part: 'Bulbs by chart (each) — see companion for wattage/number by position', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2025 Nissan Versa Owner Manual (book OM25EM 0N18U1) p.403 chart, in full: fog light <b>35W H8</b> (Type B fog assembly daytime running light <b>21W W21W</b>), door mirror turn signal no number, map light <b>10W W10W</b>, room light <b>8W, no number</b>, trunk light <b>3.4W 158</b>, rear turn <b>WY21W</b>, stop/tail <b>W21/5W</b>, backup <b>W16W</b>, side markers <b>W5W</b>, license plate <b>5W, no number</b>. P.402: always use the same number and wattage as shown in the chart. Positions the chart leaves blank are HELD, not filled from another Nissan. Grey rows.'
+},
+// Batch 2774: Nissan Versa 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Versa', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Nissan Versa',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This sedan - the final US model year for the Versa - takes ONE engine on every 2025 trim: the HR16DE 1.6L GAS DOHC 4-cylinder (122 hp at 6300 rpm, 114 lb-ft at 4000 rpm, naturally aspirated). No turbo, hybrid or electric version for 2025 in the US. Order by the VIN engine code; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Versa', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Nissan Versa',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this sedan actually takes: TWO units that do NOT interchange - a 5-speed manual (base S trim only) and the Xtronic CVT (optional on S, standard on SV and SR). Front-wheel drive only - no all-wheel-drive version. Order by the unit actually fitted; on CVT units, TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1170,1171,1172,1173,3940,3941,3942,3943,3944,3945,3946,3947,3948,3949,3950,8769,8770,8771,8772,8773,8774,8775,8776,8777,8778,8779,8780,8781,8782,8783,8784,8785,8786,8787,8788,14510,14511,14512,14513,14514,14515,14516,14517,14518,14519,14520,14521,14522,14523,14524,14525,14526,14527,14528,14529,14530,14531,14532,14533,14534,14535,14536,14537,14538,14539,14540,14541,14542,14543,14544]);
+], [1170,1171,1172,1173,3940,3941,3942,3943,3944,3945,3946,3947,3948,3949,3950,8769,8770,8771,8772,8773,8774,8775,8776,8777,8778,8779,8780,8781,8782,8783,8784,8785,8786,8787,8788,14510,14511,14512,14513,14514,14515,14516,14517,14518,14519,14520,14521,14522,14523,14524,14525,14526,14527,14528,14529,14530,14531,14532,14533,14534,14535,14536,14537,14538,14539,14540,14541,14542,14543,14544,54425,54426]);
