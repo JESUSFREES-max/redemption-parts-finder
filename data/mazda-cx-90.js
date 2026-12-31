@@ -1052,5 +1052,26 @@ rows: [
 { brand: 'Mazda spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified for 2026, number held:</b> the official 2026 Specification Deck and Mazda\'s 2026 release (read first-hand this run) list the <b>Electric Parking Brake (EPB) with Auto-hold Function as standard on every 2026 CX-90</b>, both engines — rear pad service is EPB service-mode work; never force a rear piston back by hand. Actuator integration (caliper-mounted vs separate), service mode detail and part numbers were not read in a 2026 primary source — HELD; confirm the assembly by VIN before selling a loose actuator. Grey rows.'
+},
+// Batch 2818: Mazda CX-90 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-90', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Mazda CX-90',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2817-2821). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This three-row SUV takes TWO gasoline engine families for 2026 that do NOT interchange as complete assemblies: the 3.3L turbo inline-6 with 48V M-Hybrid Boost mild hybrid (e-Skyactiv G - 280 hp, 332 lb-ft in standard tune; 340 hp, 369 lb-ft on premium in the Turbo S tune, 319 hp on regular) and the 2.5L naturally aspirated inline-4 in the e-Skyactiv PHEV plug-in hybrid (323 hp, 369 lb-ft combined system output, 17.8 kWh battery, up to 26-mile EV range). Per Mazda USA\'s own 2026 CX-90 fact sheet those are the two engine lines. The standard and Turbo S tunes of the 3.3 are ordered separately, and the PHEV 2.5 assembly is a different engine entirely. No diesel version of this US pick. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-90', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Mazda CX-90',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2817-2821). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed automatic (Skyactiv-Drive, wet multi-plate clutch in place of a conventional torque converter) on every 2026 powertrain, gas and PHEV - no manual and no CVT version. Rear-biased i-Activ all-wheel drive is standard on every grade. The PHEV unit integrates its electric drive motor and is ordered separately from the 3.3 mild-hybrid unit. Order by the powertrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [876,877,878,1994,1996,1998,1999,2002,4063,4064,4065,4066,4067,4068,4069,4070,4071,4072,4073,4074,4075,4076,15215,15216,15217,15218,15219,15220,15221,15222,15223,15224,15225,15226,15227,15228,15229,15230,15231,15232,15233,15234,15235,15236,15237,15238,15239,15240,15241,15242,15243,15244,15245,15246,15247,15248,15249,15250,15251,19312,19313,19314,19315,19316,19317,19318,19319,19320,19321,19322,19323,19324,19325,19326,19327,19328,19329,19330,19331,19332,19333,19334,19335,19336,19337,19338,19339,19340,19341,19342,19343,19344,19345,19346,19347,19348,19349,19350,19351,19352,19353]);
+], [876,877,878,1994,1996,1998,1999,2002,4063,4064,4065,4066,4067,4068,4069,4070,4071,4072,4073,4074,4075,4076,15215,15216,15217,15218,15219,15220,15221,15222,15223,15224,15225,15226,15227,15228,15229,15230,15231,15232,15233,15234,15235,15236,15237,15238,15239,15240,15241,15242,15243,15244,15245,15246,15247,15248,15249,15250,15251,19312,19313,19314,19315,19316,19317,19318,19319,19320,19321,19322,19323,19324,19325,19326,19327,19328,19329,19330,19331,19332,19333,19334,19335,19336,19337,19338,19339,19340,19341,19342,19343,19344,19345,19346,19347,19348,19349,19350,19351,19352,19353,54513,54514]);

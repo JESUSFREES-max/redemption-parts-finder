@@ -616,5 +616,26 @@ rows: [
 { brand: 'Porsche', part: '9A790560150 (NGK 93560 / SILKGR9A7ES) for the 3.0L V6 — CARRIED from the live 2025 layer, see companion; 4.0L V8 plug HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Porsche primary source read this run prints a plug number for either engine. CARRIED CONTEXT (labelled): this catalog\'s live 2025 Cayenne layer records for the <b>3.0L V6 — Porsche 9A790560150 (VAG 06M905606F), NGK 93560 / SILKGR9A7ES, set of 6</b>, standing there on NGK application data naming the Cayenne (9YA) 3.0; plugs are pre-gapped and no gap figure was verified in that layer. <b>4.0L V8 plug HELD</b> — held in the live 2025 layer and held here: the V6 number is verified for the V6 ONLY, the circulating \'fits all engines incl. V8\' claim is unprimary and conflicts with NGK V8 application data, and no source read this run ties a V8 plug number to the 2026 car — V8 owners (set of 8) order by VIN and match the number on a plug removed from the car. Never order the V6 plug for a V8 car. Grey rows.'
+},
+// Batch 2821: Porsche Cayenne 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Porsche Cayenne',
+oemBrand: 'Porsche (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Porsche (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Porsche source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2817-2821). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This luxury SUV takes SEVERAL powertrains for 2025 that do NOT interchange as complete assemblies: the 3.0L turbo V6 GAS (348 hp, 368 lb-ft, base Cayenne); the 4.0L twin-turbo V8 GAS (468 hp, 442 lb-ft in the S; 493 hp, 486 lb-ft in the GTS; 650 hp, 626 lb-ft in the Coupe-only Turbo GT); and the plug-in hybrid lines built on those engines - E-Hybrid (3.0 V6 + electric motor, 463 hp, 479 lb-ft combined), S E-Hybrid (512 hp, 553 lb-ft combined) and Turbo E-Hybrid (4.0 V8 + electric motor, 729 hp, 700 lb-ft combined). Gas-only and E-Hybrid assemblies are ordered separately even where the base engine is shared, and SUV and Coupe bodies share powertrains by grade. No diesel version of this US pick. Order by the VIN, grade and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Porsche Cayenne',
+oemBrand: 'Porsche (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Porsche (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Porsche source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2817-2821). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed Tiptronic S automatic on every 2025 powertrain, gas and E-Hybrid - no manual version, and NOT the PDK dual-clutch used in Porsche sports cars. Porsche Traction Management all-wheel drive is standard on every grade. On E-Hybrid grades the electric motor is integrated in the transmission housing, so hybrid and gas-only units do NOT interchange. Order by grade, powertrain and the unit actually fitted; use only the specified transmission fluid, and TCU programming and adaptation relearn with PIWIS-class tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2627,2628,2629,2630,2631,2632,2633,2634,2635,2636,2637,2638,15511,15512,15513,15514,15515,15516,15517,15518,15519,15520,15521,15522,15523,15524,15525,15526,15527,15528,15529,15530,15531,15532,15533,15534,15535,15536,15537,15538,15539,15540,15541,15542,15543,15544,15545,15546,15547,23305,23306,23307,23308,23309,23310,23311,23312,23313,23314]);
+], [2627,2628,2629,2630,2631,2632,2633,2634,2635,2636,2637,2638,15511,15512,15513,15514,15515,15516,15517,15518,15519,15520,15521,15522,15523,15524,15525,15526,15527,15528,15529,15530,15531,15532,15533,15534,15535,15536,15537,15538,15539,15540,15541,15542,15543,15544,15545,15546,15547,23305,23306,23307,23308,23309,23310,23311,23312,23313,23314,54519,54520]);
