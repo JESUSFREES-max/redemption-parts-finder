@@ -1063,5 +1063,26 @@ rows: [
 { brand: 'Mopar spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no 2026 primary source read this run verifies a coil number for the 2026 HEMI, so none is printed. The coil verified for 2019-2024 in this catalog (68238603AB) is NOT carried into 2026 scope without a 2026 Mopar line. Gas only — the Cummins has no ignition coils. Confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 2837: Ram 3500 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Ram', model: '3500', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ram 3500',
+oemBrand: 'Ram (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ram (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ram (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ram source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2837-2841). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This heavy-duty pickup takes TWO powertrains for 2026 that do NOT interchange as complete assemblies and are NEVER interchangeable across fuel types: the standard 6.4L HEMI V8 GAS (405 hp, 429 lb-ft) and the available High-Output 6.7L Cummins turbocharged inline-6 DIESEL (430 hp, 1,075 lb-ft) - the only Cummins tune on this pick; the old standard-output diesel is gone. GAS and DIESEL long blocks are ordered separately, and neither fits the other fuel\'s truck without a full powertrain conversion. Single-rear-wheel and dual-rear-wheel trucks share engines by powertrain but are ordered by VIN. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ram', model: '3500', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ram 3500',
+oemBrand: 'Ram (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ram (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ram (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ram source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2837-2841). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this pickup actually takes, by powertrain: the TorqueFlite 8-speed automatic (8HP75-LCV) behind the 6.4L HEMI gas, and the reinforced TorqueFlite HD 8-speed automatic (8AP1075) behind the High-Output Cummins diesel - the diesel unit is built for 1,075 lb-ft and the two units do NOT interchange. There is no manual version of this US pick. 4x2 and 4x4 versions are ordered separately; the 4x4 transfer case is a separate assembly. Order by powertrain, drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [958,959,960,961,962,963,11341,11342,11343,11344,11345,11346,11347,11348,11349,11350,11351,11352,11353,11354,11355,11356,11357,11358,11359,11360,11361,11362,11363,11364,12466,12467,12468,12469,12470,12471,12472,12473,12474,12475,12476,12477,12478,12479,12480,12481,12482,12483,12484,12485,12486,12487,12488,12489,12490,12491,12492,12493,12494,12495,19564,19565,19566,19567,19568,19569,19570,19571,19572,19573,19574,19575,19576,19577,19578,19579,19580,19581,19582,19583,19584,19585,19586,19587,19588,19589,19590,19591,19592,19593,19594,19595,19596,19597,19598,19599,19600,19601,19602,19603,19604,19605]);
+], [958,959,960,961,962,963,11341,11342,11343,11344,11345,11346,11347,11348,11349,11350,11351,11352,11353,11354,11355,11356,11357,11358,11359,11360,11361,11362,11363,11364,12466,12467,12468,12469,12470,12471,12472,12473,12474,12475,12476,12477,12478,12479,12480,12481,12482,12483,12484,12485,12486,12487,12488,12489,12490,12491,12492,12493,12494,12495,19564,19565,19566,19567,19568,19569,19570,19571,19572,19573,19574,19575,19576,19577,19578,19579,19580,19581,19582,19583,19584,19585,19586,19587,19588,19589,19590,19591,19592,19593,19594,19595,19596,19597,19598,19599,19600,19601,19602,19603,19604,19605,54551,54552]);
