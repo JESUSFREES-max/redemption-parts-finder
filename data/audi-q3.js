@@ -1113,5 +1113,26 @@ rows: [
 { brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2641-2645). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 7-speed S tronic dual-clutch automatic only, quattro AWD only in the US - the DCT unit does NOT interchange with the previous generation\'s conventional automatic. Order by the unit actually fitted; mechatronic coding and adaptation relearn with capable Audi tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2778: Audi Q3 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Audi Q3',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2777-2781). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV (second generation, final year before the redesign) takes ONE GAS engine family for 2025 - the 2.0L turbocharged 4-cylinder - in the two tunes this catalog carries for the year, which do NOT interchange as complete assemblies without verification: the 40 TFSI (184 hp, 221 lb-ft) and the 45 TFSI (228 hp). No diesel, hybrid or electric version of this pick for 2025 in the US. Order by the VIN engine code and the tune actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Audi Q3',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2777-2781). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed Tiptronic torque-converter automatic (09P) on every 2025 trim - NOT a DSG/dual-clutch (the catalog\'s own 2025 Q3 transmission-fluid entry states the same 8-speed Tiptronic 09P, NOT a DSG call). quattro all-wheel drive is standard on this pick - no front-wheel-drive version. Order by the unit actually fitted and tune; TCM programming and adaptation relearn with a capable scan tool (VCDS/ODIS-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1281,1282,1283,1284,1285,1286,10048,10049,10050,10051,10052,10053,10054,10055,10056,10057,10058,10059,10060,10061,10062,10063,10064,10065,10066,10067,10068,10069,15775,15776,15777,15778,15779,15780,15781,15782,15783,15784,15785,15786,15787,15788,15789,15790,15791,15792,15793,15794,15795,15796,15797,15798,15799,15800,15801,15802,15803,15804,15805,15806,15807,15808,15809,15810,15811,22847,22848,22849,22850,22851,22852,22853,22854,22855,22856,22857,22858,22859,22860,22861,22862,22863,22864,22865,22866,22867,22868,22869,22870,22871,22872,22873,22874,22875,22876,22877,22878,22879,22880,22881,22882,22883,22884,22885,22886,54167,54168]);
+], [1281,1282,1283,1284,1285,1286,10048,10049,10050,10051,10052,10053,10054,10055,10056,10057,10058,10059,10060,10061,10062,10063,10064,10065,10066,10067,10068,10069,15775,15776,15777,15778,15779,15780,15781,15782,15783,15784,15785,15786,15787,15788,15789,15790,15791,15792,15793,15794,15795,15796,15797,15798,15799,15800,15801,15802,15803,15804,15805,15806,15807,15808,15809,15810,15811,22847,22848,22849,22850,22851,22852,22853,22854,22855,22856,22857,22858,22859,22860,22861,22862,22863,22864,22865,22866,22867,22868,22869,22870,22871,22872,22873,22874,22875,22876,22877,22878,22879,22880,22881,22882,22883,22884,22885,22886,54167,54168,54433,54434]);
