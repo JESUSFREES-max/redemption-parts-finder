@@ -430,5 +430,26 @@ rows: [
 { brand: 'GM spec', part: '12V AGM/VRLA battery — 2026 Escalade IQ Owner Manual (GM 18783002), Battery sections pp.317-319; group size, CCA and capacity HELD (manual: use the replacement number on the original battery label)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Verified for 2026 in this truck\'s own book, read first-hand this run — not carried from the 2025 layer. The 2026 Escalade IQ Owner Manual (GM 18783002): <b>\'The vehicle is equipped with an AGM/VRLA 12-volt battery\'</b> (pp.317-319) — an AGM/VRLA-compatible charger must be used with the appropriate setting, a standard flooded battery in its place will result in reduced 12-volt battery life, the original-equipment battery is maintenance-free, and the 12V battery must not be disconnected during storage. That AGM construction is part of the fitment — a flooded battery is not a like-for-like swap — and a flat 12V battery leaves this EV unresponsive even with a charged traction battery. <b>Held honestly:</b> group size, cold-cranking amps, amp-hour capacity and GM part number — the book prints none of them; it directs the owner to <b>the replacement number shown on the original battery label</b>, and that label is the authority until a GM source prints this truck\'s spec. <b>Trap, stated plainly:</b> the Vistiq\'s verified 60 Ah / 680 ENCCA line belongs to the Vistiq\'s order data — the Escalade IQ is a much larger truck on a different platform (GM BT1), so that figure was NOT carried across, exactly as the live 2025 IQ entry already refused to do. Grey rows.'
+},
+// Batch 2811: Cadillac Escalade IQ 2025 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'Escalade IQ', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Cadillac Escalade IQ',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle (GM Ultium platform) and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Per Cadillac\'s own 2025 Escalade IQ release it uses front and rear drive motors as an eAWD system (680 hp in Normal Mode, up to 750 hp and 785 lb-ft with driver-selectable Velocity Max) fed by a 24-module Ultium battery of more than 200 kWh. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this vehicle\'s single-speed drive units. This entry is NOT the gasoline Escalade, whose V8 assemblies do not apply here.'
+},
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'Escalade IQ', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Cadillac Escalade IQ',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2807-2811). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this electric SUV actually takes: TWO single-speed electric drive units - one front (final drive 13.26:1 per Cadillac\'s published specifications) and one rear (11.63:1) - working together as eAWD. There is no multi-gear transmission, clutch or torque converter, and no rear-wheel-drive-only version. Front and rear drive units do NOT interchange. Drive units integrate the motor, single-speed gearing and power electronics. Order by the unit actually fitted and position (front/rear); drive-unit work carries high-voltage handling requirements, and software pairing/calibration with GM-class tooling (Techline Connect / SPS-class) is required after install. No core-charge assumption - GM service exchange terms vary. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3270,3271,3272,3273,3274,3275,3276,3277,3278,11053,11054,11055,11056,11057,11058,11059,11060,11061,11062,11063,11064,11065,11066,11067,11068,11069,11070,11071,11072,11073,11074,11075,11076,23715,23716,23717,23718,23719,23720,23721,23722,23723,23724]);
+], [3270,3271,3272,3273,3274,3275,3276,3277,3278,11053,11054,11055,11056,11057,11058,11059,11060,11061,11062,11063,11064,11065,11066,11067,11068,11069,11070,11071,11072,11073,11074,11075,11076,23715,23716,23717,23718,23719,23720,23721,23722,23723,23724,54499,54500]);

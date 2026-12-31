@@ -969,5 +969,16 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit(s). '
+},
+// Batch 2811: Cadillac Escalade IQ 2025 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'Escalade IQ', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Cadillac Escalade IQ',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle (GM Ultium platform) and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Per Cadillac\'s own 2025 Escalade IQ release it uses front and rear drive motors as an eAWD system (680 hp in Normal Mode, up to 750 hp and 785 lb-ft with driver-selectable Velocity Max) fed by a 24-module Ultium battery of more than 200 kWh. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this vehicle\'s single-speed drive units. This entry is NOT the gasoline Escalade, whose V8 assemblies do not apply here.'
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383,54477]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383,54477,54499]);
