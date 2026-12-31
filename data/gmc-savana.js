@@ -851,5 +851,26 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: '41-114 (GM 12622441) — set of 6 (4.3L V6) / set of 8 (6.6L V8) — CARRIED from the live 2025 layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 GMC primary source read this run prints a plug number or gap, so none is headlined as 2026-verified — the job quantities (<b>set of 6 for the V6, set of 8 for the V8</b>, one per cylinder) lead, because a single plug is never the job. CARRIED CONTEXT (labelled): this catalog\'s live 2025 Savana spark-plug entries record <b>ACDelco 41-114 / GM 12622441 for both engines</b> (carried there from the live 2021-2024 entry, whose GMC manuals list it for both engines), with the <b>gap verified first-hand for 2025 in the 2025 book: 0.95-1.10 mm (0.037-0.043 in), preset — do not re-gap</b>, and plug replacement every 97,500 miles. <b>Trap:</b> the old 6.0L plug 41-110 does NOT belong in either 2026 engine. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the van. Grey rows are placeholders only.'
+},
+// Batch 2784: GMC Savana 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'GMC', model: 'Savana', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 GMC Savana',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2782-2786). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This full-size van (cargo, passenger and cutaway forms) takes TWO GAS engines for 2025 that do NOT interchange, per GMC\'s own 2025 Savana data: the 4.3L LV1 V6 (276 hp at 5200 rpm, 298 lb-ft) standard, and the 6.6L L8T V8 (401 hp at 5200 rpm, 464 lb-ft) available. No diesel version of this pick for 2025 in the US. Rear-wheel drive only. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'GMC', model: 'Savana', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 GMC Savana',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2782-2786). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes is engine-specific and the units do NOT interchange, per GMC\'s own data: an 8-speed automatic (MTH) behind the 4.3L V6, and an 8-speed heavy-duty automatic (N8X) behind the 6.6L V8 - no manual version. Rear-wheel drive only; wheelbase and GVWR configuration must match. Order by the unit actually fitted and engine; TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1035,1036,1037,1038,1039,1040,1054,1055,1056,1057,1058,1059,9960,9961,9962,9963,9964,9965,9966,9967,9968,9969,9970,9971,9972,9973,9974,9975,9976,9977,9978,9979,9980,9981,16270,16271,16272,16273,16274,16275,16276,16277,16278,16279,16280,16281,16282,16283,16284,16285,16286,16287,16288,16289,16290,16291,16292,16293,16294,16295,16296,16297,16298,16299,16300,16301,16302,16303,16304,16305,16306,23545,23546,23547,23548,23549,23550,23551,23552,23553,23554]);
+], [1035,1036,1037,1038,1039,1040,1054,1055,1056,1057,1058,1059,9960,9961,9962,9963,9964,9965,9966,9967,9968,9969,9970,9971,9972,9973,9974,9975,9976,9977,9978,9979,9980,9981,16270,16271,16272,16273,16274,16275,16276,16277,16278,16279,16280,16281,16282,16283,16284,16285,16286,16287,16288,16289,16290,16291,16292,16293,16294,16295,16296,16297,16298,16299,16300,16301,16302,16303,16304,16305,16306,23545,23546,23547,23548,23549,23550,23551,23552,23553,23554,54445,54446]);

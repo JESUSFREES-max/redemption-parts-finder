@@ -665,5 +665,26 @@ rows: [
 { brand: 'GMC spec', part: 'Full-size spare provision (under-frame carrier) — spare size HELD, match your truck', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held on the size, stated plainly:</b> no spare size is printed for the 2026 XL — the short Yukon\'s 2025-layer spare figure (P265/70R17) is a SHORT-wheelbase figure and is <b>never used as XL verification</b> in this batch; no 2026 GM source read this run pins the XL\'s spare size. What IS <b>verified for 2026</b>: the 2026 manual\'s full-size spare provision on the under-frame carrier. Read the size on YOUR spare before ordering anything. Grey rows are placeholders only.'
+},
+// Batch 2785: GMC Yukon XL 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'GMC', model: 'Yukon XL', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 GMC Yukon XL',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2782-2786). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This extended-wheelbase SUV takes THREE engines for 2026 that do NOT interchange, per GMC\'s own 2026 Yukon/Yukon XL specifications - fuelling is part of the split, so the lanes are labelled: GAS - the 5.3L V8 (355 hp, 383 lb-ft, standard on Elevation and AT4) and the 6.2L V8 (420 hp, 460 lb-ft, standard on Denali/Ultimate trims, optional on AT4); DIESEL - the 3.0L Duramax turbo-diesel I-6 (305 hp, 495 lb-ft, late availability, available on all trims). A GAS assembly never substitutes for the DIESEL or the other way round. This entry is the long-wheelbase XL - the standard-wheelbase Yukon is a separate model pick. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'GMC', model: 'Yukon XL', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 GMC Yukon XL',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2782-2786). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic behind ALL three engines, per GMC\'s own specifications - no manual version. Two-wheel-drive and four-wheel-drive units do NOT interchange, and transfer-case configuration must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [982,983,984,985,986,987,997,998,999,1000,1001,6438,6439,6440,6441,6442,6443,6444,6445,21244,21245,21246,21247,21248,21249,21250,21251,21252,21253,21254,21255,21256,21257,21258,21259,21260,21261,21262,21263,21264,21265,21266,21267,21268,21269,21270,21271,21272,21273,21274,21275,21276,21277,21278,21279,21280,21281,21282,21283,21284,21285]);
+], [982,983,984,985,986,987,997,998,999,1000,1001,6438,6439,6440,6441,6442,6443,6444,6445,21244,21245,21246,21247,21248,21249,21250,21251,21252,21253,21254,21255,21256,21257,21258,21259,21260,21261,21262,21263,21264,21265,21266,21267,21268,21269,21270,21271,21272,21273,21274,21275,21276,21277,21278,21279,21280,21281,21282,21283,21284,21285,54447,54448]);
