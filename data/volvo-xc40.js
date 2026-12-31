@@ -1213,5 +1213,26 @@ rows: [
 { brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2752-2756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed Geartronic automatic, all-wheel drive standard on every 2025 trim - no FWD, manual or CVT version under this entry, and the EX40 electric drive unit is a different model\'s part and does NOT interchange. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2757: Volvo XC40 2026 engine/transmission assemblies (340-tree reopen, single-year pick, B4+B5 mild hybrid) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Volvo XC40',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2757-2761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. For 2026 in the US this SUV takes the 2.0L turbocharged GAS 4-cylinder with 48V mild-hybrid assistance in TWO tunes that do NOT interchange as complete assemblies: the B4 (194 hp, 221 lb-ft, front-wheel drive) and the B5 (247 hp, 258 lb-ft, all-wheel drive, standard on Ultra trims). No diesel or plug-in version. The fully electric version is the separate EX40 model and is NOT this entry. Order by the VIN engine code and the tune actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Volvo XC40',
+oemBrand: 'Volvo (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volvo source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2757-2761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed Geartronic automatic on every trim - no manual or CVT version. The B4 unit is front-wheel drive and the B5 unit is all-wheel drive; FWD and AWD units do NOT interchange, and the EX40 electric drive unit is a different model\'s part. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2105,2106,2107,2108,2109,2110,2111,2112,2113,2114,2115,2116,10356,10357,10358,10359,10360,10361,10362,10363,10364,10365,10366,10367,10368,10369,10370,10371,10372,10373,10374,10375,10376,10377,15887,15888,15889,15890,15891,15892,15893,15894,15895,15896,15897,15898,15899,15900,15901,15902,15903,15904,15905,15906,15907,15908,15909,15910,15911,15912,15913,15914,15915,15916,15917,15918,15919,15920,15921,15922,15923,15924,15925,15926,22727,22728,22729,22730,22731,22732,22733,22734,22735,22736,22737,22738,22739,22740,22741,22742,22743,22744,22745,22746,22747,22748,22749,22750,22751,22752,22753,22754,22755,22756,22757,22758,22759,22760,22761,22762,22763,22764,22765,22766,54169,54170,54389,54390]);
+], [2105,2106,2107,2108,2109,2110,2111,2112,2113,2114,2115,2116,10356,10357,10358,10359,10360,10361,10362,10363,10364,10365,10366,10367,10368,10369,10370,10371,10372,10373,10374,10375,10376,10377,15887,15888,15889,15890,15891,15892,15893,15894,15895,15896,15897,15898,15899,15900,15901,15902,15903,15904,15905,15906,15907,15908,15909,15910,15911,15912,15913,15914,15915,15916,15917,15918,15919,15920,15921,15922,15923,15924,15925,15926,22727,22728,22729,22730,22731,22732,22733,22734,22735,22736,22737,22738,22739,22740,22741,22742,22743,22744,22745,22746,22747,22748,22749,22750,22751,22752,22753,22754,22755,22756,22757,22758,22759,22760,22761,22762,22763,22764,22765,22766,54169,54170,54389,54390,54391,54392]);

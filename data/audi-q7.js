@@ -1101,5 +1101,26 @@ rows: [
 { brand: 'Audi', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no primary source read this run printed a CV axle number for the 2026 Q7; shafts differ by side and by engine fitment — so none is printed rather than guessed. Confirm by VIN and side at an Audi dealer before ordering. Grey rows are placeholders only.'
+},
+// Batch 2761: Audi Q7 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Audi', model: 'Q7', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Audi Q7',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2757-2761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Per Audi USA, this SUV takes TWO turbocharged GAS engines with mild-hybrid assistance for 2026 that do NOT interchange as complete assemblies: the 45 TFSI 2.0L 4-cylinder (261 hp, 273 lb-ft) and the 55 TFSI 3.0L V6 (335 hp, 369 lb-ft). The SQ7\'s V8 is a separate model entry and is NOT this entry. No diesel or plug-in version is sold for 2026 in the US. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'Q7', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Audi Q7',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2757-2761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed Tiptronic automatic with quattro all-wheel drive standard on every trim and both engines - no FWD, manual, CVT or dual-clutch version. Units are ordered by engine pairing and drivetrain as fitted. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1322,1323,1324,1325,1326,1327,1328,1329,1330,1331,10246,10247,10248,10249,10250,10251,10252,10253,10254,10255,10256,10257,10258,10259,10260,10261,10262,10263,10264,10265,10266,10267,15622,15623,15625,15626,15628,15629,15631,15633,15634,15635,15637,15638,15639,15640,15641,15642,15644,15645,15646,15647,15648,15649,15650,15651,15652,15653,15654,15655,15656,15657,15658,20362,20363,20364,20365,20366,20367,20368,20369,20370,20371,20372,20373,20374,20375,20376,20377,20378,20379,20380,20381,20382,20383,20384,20385,20386,20387,20388,20389,20390,20391,20392,20393,20394,20395,20396,20397,20398,20399,20400,20401,20402,20403]);
+], [1322,1323,1324,1325,1326,1327,1328,1329,1330,1331,10246,10247,10248,10249,10250,10251,10252,10253,10254,10255,10256,10257,10258,10259,10260,10261,10262,10263,10264,10265,10266,10267,15622,15623,15625,15626,15628,15629,15631,15633,15634,15635,15637,15638,15639,15640,15641,15642,15644,15645,15646,15647,15648,15649,15650,15651,15652,15653,15654,15655,15656,15657,15658,20362,20363,20364,20365,20366,20367,20368,20369,20370,20371,20372,20373,20374,20375,20376,20377,20378,20379,20380,20381,20382,20383,20384,20385,20386,20387,20388,20389,20390,20391,20392,20393,20394,20395,20396,20397,20398,20399,20400,20401,20402,20403,54399,54400]);
