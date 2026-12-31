@@ -1104,5 +1104,26 @@ rows: [
 { brand: 'GM spec', part: 'Timing/oil pump belt (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Carried, basis stated:</b> <b>replace the timing/oil pump belt every 200,000 mi or 15 years</b> — carried from this catalog\'s verified 2025 Suburban entry (2025 GM Duramax supplement, p.41 basis, book wording kept); the 2026 supplement was not read this run, so the interval is labelled carried. Exactly which belt(s), tensioners, seals and one-time-use hardware the job touches is not in the owner book and is HELD for GM service data, never guessed from other Duramax engines. <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
+},
+// Batch 2825: Chevrolet Suburban 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Suburban', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Chevrolet Suburban',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2822-2826). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This full-size SUV takes THREE powertrains for 2026 that do NOT interchange as complete assemblies: the 5.3L EcoTec3 V8 GAS (355 hp); the 6.2L EcoTec3 V8 GAS (420 hp, standard on the upper grades); and the 3.0L Duramax turbo-diesel inline-6 (495 lb-ft). The two V8s are different displacements ordered separately, and the diesel is a different engine entirely. No hybrid or electric version of this US pick; the Tahoe is the shorter-wheelbase sibling and its assemblies are ordered by that model, not this one. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Suburban', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Chevrolet Suburban',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2822-2826). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 10-speed automatic on every 2026 powertrain, gas V8 and diesel alike - no manual version. Two-wheel drive and four-wheel drive versions are ordered separately; the transfer case on 4WD models is a separate assembly. Order by engine, drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [888,889,890,891,970,971,972,973,974,975,5490,5491,5492,5493,5494,5495,5496,5497,5498,5499,5500,5501,5502,5503,5504,5505,5506,5507,5508,5509,6237,12617,12618,12619,12620,12621,12622,12623,12624,12625,12626,12627,12628,12629,12630,12631,12632,12633,12634,12635,12636,12637,12638,12639,12640,12641,12642,12643,12644,12645,12646,12647,19270,19271,19272,19273,19274,19275,19276,19277,19278,19279,19280,19281,19282,19283,19284,19285,19286,19287,19288,19289,19290,19291,19292,19293,19294,19295,19296,19297,19298,19299,19300,19301,19302,19303,19304,19305,19306,19307,19308,19309,19310,19311]);
+], [888,889,890,891,970,971,972,973,974,975,5490,5491,5492,5493,5494,5495,5496,5497,5498,5499,5500,5501,5502,5503,5504,5505,5506,5507,5508,5509,6237,12617,12618,12619,12620,12621,12622,12623,12624,12625,12626,12627,12628,12629,12630,12631,12632,12633,12634,12635,12636,12637,12638,12639,12640,12641,12642,12643,12644,12645,12646,12647,19270,19271,19272,19273,19274,19275,19276,19277,19278,19279,19280,19281,19282,19283,19284,19285,19286,19287,19288,19289,19290,19291,19292,19293,19294,19295,19296,19297,19298,19299,19300,19301,19302,19303,19304,19305,19306,19307,19308,19309,19310,19311,54527,54528]);

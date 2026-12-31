@@ -991,5 +991,16 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle (Hyundai E-GMP platform) and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Per Hyundai USA\'s own 2026 Ioniq 9 specifications it uses permanent-magnet synchronous electric motors fed by a 110.3 kWh lithium-ion battery: a single rear motor on the RWD S (215 hp, 258 lb-ft) and dual motors on the AWD grades (303 hp / 446 lb-ft on SE and SEL; 422 hp / 516 lb-ft on Limited, Calligraphy and Calligraphy Design). The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this vehicle\'s single-speed reduction-gear drive units. No gasoline Ioniq 9 exists.'
+},
+// Batch 2823: Acura ZDX 2024 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Acura', model: 'ZDX', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132024 Acura ZDX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The 2024 ZDX is Acura\'s Ultium-platform battery-electric SUV: A-Spec single-motor rear-wheel drive and dual-motor all-wheel drive, and the Type S dual-motor all-wheel drive. There is no gasoline, hybrid or diesel version of this pick. The electric drive unit(s) are this car\'s transmission entry (see the transmission-assembly entry for this pick). Grey rows are placeholders only.'
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383,54477,54499,54507]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383,54477,54499,54507,54523]);

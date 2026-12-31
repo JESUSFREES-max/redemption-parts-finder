@@ -319,5 +319,26 @@ rows: [
 { brand: 'Acura spec', part: 'Mirror assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2024 manual p.215: if equipped, Surround Vision side cameras are <b>on the bottom of the outside mirrors</b> (front camera in grille/emblem, rear above the plate); pp.7-8: auto mirror folding/unfolding if equipped, by remote key if enabled. <b>Trap:</b> a plain mirror shell can delete a camera or folding function — order by VIN and equipment. Glass, motor and assembly numbers HELD. Grey rows.'
+},
+// Batch 2823: Acura ZDX 2024 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Acura', model: 'ZDX', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132024 Acura ZDX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The 2024 ZDX is Acura\'s Ultium-platform battery-electric SUV: A-Spec single-motor rear-wheel drive and dual-motor all-wheel drive, and the Type S dual-motor all-wheel drive. There is no gasoline, hybrid or diesel version of this pick. The electric drive unit(s) are this car\'s transmission entry (see the transmission-assembly entry for this pick). Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'ZDX', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024\u20132024 Acura ZDX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2822-2826). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this electric SUV actually takes: a single-speed electric drive unit at each driven axle - the rear drive unit on the single-motor A-Spec, and front AND rear drive units on the dual-motor A-Spec and Type S, which are ordered separately and do NOT interchange front-to-rear. There is no conventional automatic, manual or CVT on this car. Order by drivetrain and the drive unit actually fitted; high-voltage work follows the maker\'s isolation and safety procedure, and drive-unit programming/calibration with capable tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2455,2456,2457,2458,2459,2460,2461,2462,2463,10942,10943,10944,10945,10946,10947,10948,10949,10950,10951,10952,10953,10954,10955,10956,10957,10958,10959,10960,10961,10962,10963,10964]);
+], [2455,2456,2457,2458,2459,2460,2461,2462,2463,10942,10943,10944,10945,10946,10947,10948,10949,10950,10951,10952,10953,10954,10955,10956,10957,10958,10959,10960,10961,10962,10963,10964,54523,54524]);
