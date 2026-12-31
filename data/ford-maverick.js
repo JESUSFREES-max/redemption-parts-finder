@@ -1261,5 +1261,26 @@ rows: [
 { brand: 'Motorcraft (OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Ford catalog line pinning a serviceable fuel filter number to the 2026 Maverick was verified this run — the same hold as the live 2022-2025 entries — so none is printed. Confirm by VIN whether YOUR truck\'s filtration is a serviceable element or part of the in-tank module before ordering anything. Grey rows.'
+},
+// Batch 2827: Ford Maverick 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Maverick', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Ford Maverick',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2827-2831). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This compact pickup takes TWO powertrains for 2026 that do NOT interchange as complete assemblies: the standard 2.5L hybrid 4-cylinder GAS hybrid (184 hp combined system output per Ford\'s own 2026 Maverick technical specifications) and the 2.0L EcoBoost turbocharged 4-cylinder GAS (250 hp, 280 lb-ft). The hybrid long block and the EcoBoost long block are ordered separately. No diesel, V6 or electric version of this US pick; the Bronco Sport and Escape share a platform but their assemblies are ordered by those models, not this one. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Maverick', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Ford Maverick',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2827-2831). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this pickup actually takes: the PowerSplit electronic continuously variable transmission (eCVT) on the 2.5L hybrid, and an 8-speed automatic on the 2.0L EcoBoost - with a 7-speed Quick Shift automatic on the Lobo grade only - and the hybrid and EcoBoost units do NOT interchange. Front-wheel drive and all-wheel drive versions are ordered separately. Order by powertrain, drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [534,535,536,537,538,539,540,5994,5995,5996,5997,5998,5999,6000,6001,6002,6003,6004,6005,6006,6007,6008,6009,6010,6011,6012,6013,6014,6860,6861,6862,6863,6864,6865,6866,6867,6868,6869,6870,6871,6872,6873,6874,6875,6876,6877,6878,6879,14407,14408,14409,14410,14411,14412,14413,14414,14415,14416,14417,14418,14419,14420,14421,14422,14423,14424,14425,14426,14427,14428,14429,14430,14431,14432,14433,14434,14435,14436,14437,14438,14439,14440,18244,18245,18246,18247,18248,18249,18250,18251,18252,18253,18254,18255,18256,18257,18258,18259,18260,18261,18262,18263,18264,18265,18266,18267,18268,18269,18270,18271,18272,18273,18274,18275,18276,18277,18278,18279,18280,18281,18282,18283,18284,18285]);
+], [534,535,536,537,538,539,540,5994,5995,5996,5997,5998,5999,6000,6001,6002,6003,6004,6005,6006,6007,6008,6009,6010,6011,6012,6013,6014,6860,6861,6862,6863,6864,6865,6866,6867,6868,6869,6870,6871,6872,6873,6874,6875,6876,6877,6878,6879,14407,14408,14409,14410,14411,14412,14413,14414,14415,14416,14417,14418,14419,14420,14421,14422,14423,14424,14425,14426,14427,14428,14429,14430,14431,14432,14433,14434,14435,14436,14437,14438,14439,14440,18244,18245,18246,18247,18248,18249,18250,18251,18252,18253,18254,18255,18256,18257,18258,18259,18260,18261,18262,18263,18264,18265,18266,18267,18268,18269,18270,18271,18272,18273,18274,18275,18276,18277,18278,18279,18280,18281,18282,18283,18284,18285,54531,54532]);
