@@ -381,5 +381,26 @@ rows: [
 { brand: 'Lexus spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> as at the front, the 2025 books print no rear pad number — the verified figures are the limits: <b>brake pad wear limit and parking brake lining wear limit both 0.04 in (1.0 mm)</b>. Rear fitment splits by variant and drivetrain just as the front does, and no maker line naming the 2025 RC was verified this run. Identify the caliper and disc on the actual car and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2850: Lexus RC 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'RC', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Lexus RC',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2847-2851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This coupe takes FOUR gasoline powertrains for 2025 that do NOT interchange as complete assemblies, per Lexus\'s own 2025 RC release: the RC 300 rear-wheel drive 2.0L twin-scroll turbocharged 4-cylinder GAS (241 hp, 258 lb-ft), the RC 300 AWD 3.5L V6 GAS (260 hp, 236 lb-ft) - a different engine from the rear-drive RC 300 despite the shared badge, the RC 350 3.5L V6 GAS (311 hp, 280 lb-ft), and the RC F Final Edition\'s 5.0L naturally aspirated V8 GAS (472 hp, 395 lb-ft, the specially assembled 2UR-GSE). 2025 is the RC and RC F\'s final model year. No hybrid, diesel or electric version of this US pick. Order by the VIN, grade and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'RC', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Lexus RC',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2847-2851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this coupe actually takes, by powertrain and drivetrain: an 8-speed Sport Direct-Shift automatic on every rear-wheel drive version (RC 300 RWD, RC 350 RWD and the RC F), and a 6-speed automatic on every all-wheel drive version (RC 300 AWD and RC 350 AWD) - the 6-speed and 8-speed units do NOT interchange, and there is no manual version of this US pick. The RC F\'s rear differential is a separate, specially finished assembly. Order by powertrain, drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [15996,15997,15998,15999,16000,16001,16002,16003,16004,16005,16006,16007,16008,16009,16010,16011,16012,16013,16014,16015,16016,16017,16018,16019,16020,16021,16022,16023,16024,16025,16026,16027,16028,16029,16030,16031,16032,16033]);
+], [15996,15997,15998,15999,16000,16001,16002,16003,16004,16005,16006,16007,16008,16009,16010,16011,16012,16013,16014,16015,16016,16017,16018,16019,16020,16021,16022,16023,16024,16025,16026,16027,16028,16029,16030,16031,16032,16033,54577,54578]);

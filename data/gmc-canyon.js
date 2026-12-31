@@ -1141,5 +1141,26 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2722-2726). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: an 8-speed automatic only - units differ by 2WD vs 4WD and they do NOT interchange, and they do NOT interchange with the previous generation\'s 6-speed or 8-speed units. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2847: GMC Canyon 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'GMC', model: 'Canyon', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 GMC Canyon',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2847-2851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This midsize pickup takes ONE powertrain across every 2025 grade (Elevation, AT4, Denali), per GMC\'s own 2025 Canyon specifications: the TurboMax 2.7L turbocharged 4-cylinder GAS (engine code L3B, 310 hp, 430 lb-ft). There is no V6, diesel, hybrid or electric version of this US pick - the diesel and V6 of the previous generation are gone and do NOT interchange. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'GMC', model: 'Canyon', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 GMC Canyon',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2847-2851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this pickup actually takes: the Hydra-Matic 8L80 eight-speed automatic behind every 2025 Canyon - there is no manual version of this US pick. Rear-wheel drive is standard on Elevation, with four-wheel drive available; the Elevation 4WD uses a single-speed transfer case while AT4 and Denali carry the two-speed Autotrac transfer case - transfer cases are separate assemblies and do NOT interchange between those systems. Order by drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [259,260,261,262,289,290,291,292,299,300,838,839,840,841,9109,9110,9111,9112,9113,9114,9115,9116,9117,9118,9119,9120,9121,9122,9123,9124,9125,9126,9127,9128,12679,12680,12681,12682,12683,12684,12685,12686,12687,12688,12689,12690,12691,12692,12693,12694,12695,12696,12697,12698,12699,12700,12701,12702,12703,12704,12705,12706,12707,12708,12709,20278,20279,20280,20281,20282,20283,20284,20285,20286,20287,20288,20289,20290,20291,20292,20293,20294,20295,20296,20297,20298,20299,20300,20301,20302,20303,20304,20305,20306,20307,20308,20309,20310,20311,20312,20313,20314,20315,20316,20317,20318,20319,54329,54330]);
+], [259,260,261,262,289,290,291,292,299,300,838,839,840,841,9109,9110,9111,9112,9113,9114,9115,9116,9117,9118,9119,9120,9121,9122,9123,9124,9125,9126,9127,9128,12679,12680,12681,12682,12683,12684,12685,12686,12687,12688,12689,12690,12691,12692,12693,12694,12695,12696,12697,12698,12699,12700,12701,12702,12703,12704,12705,12706,12707,12708,12709,20278,20279,20280,20281,20282,20283,20284,20285,20286,20287,20288,20289,20290,20291,20292,20293,20294,20295,20296,20297,20298,20299,20300,20301,20302,20303,20304,20305,20306,20307,20308,20309,20310,20311,20312,20313,20314,20315,20316,20317,20318,20319,54329,54330,54571,54572]);
