@@ -980,5 +980,16 @@ rows: [
 { brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle (GM Ultium platform) and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Per Cadillac\'s own 2025 Escalade IQ release it uses front and rear drive motors as an eAWD system (680 hp in Normal Mode, up to 750 hp and 785 lb-ft with driver-selectable Velocity Max) fed by a 24-module Ultium battery of more than 200 kWh. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this vehicle\'s single-speed drive units. This entry is NOT the gasoline Escalade, whose V8 assemblies do not apply here.'
+},
+// Batch 2815: Hyundai Ioniq 9 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Ioniq 9', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Hyundai Ioniq 9',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle (Hyundai E-GMP platform) and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Per Hyundai USA\'s own 2026 Ioniq 9 specifications it uses permanent-magnet synchronous electric motors fed by a 110.3 kWh lithium-ion battery: a single rear motor on the RWD S (215 hp, 258 lb-ft) and dual motors on the AWD grades (303 hp / 446 lb-ft on SE and SEL; 422 hp / 516 lb-ft on Limited, Calligraphy and Calligraphy Design). The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this vehicle\'s single-speed reduction-gear drive units. No gasoline Ioniq 9 exists.'
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383,54477,54499]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383,54477,54499,54507]);

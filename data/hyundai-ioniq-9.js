@@ -329,5 +329,26 @@ rows: [
 { brand: 'Hyundai spec', part: 'Electric Motor Specs (by VIN)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Hyundai USA 2026 IONIQ 9 compare-specs: <b>PMSM; S RWD 160 kW (215 hp), 350 Nm; SE/SEL AWD 226.1 kW (303 hp), 605 Nm; Limited/Calligraphy/Design 314.6 kW (422 hp), 700 Nm</b>; single-speed reduction gear. Hyundai Emergency Response Guide IONIQ 9 2026MY+ (Dec 2024) adds IPMSM, AWD 70+160 kW or 160+160 kW, but prints <b>555 Nm</b> for the 226.1 kW AWD — <b>conflict with Hyundai USA specs 605 Nm disclosed, specs page used in title</b>. No engine oil, plugs, belts or engine air filter. Motor/inverter/reducer numbers HELD. Grey rows.'
+},
+// Batch 2815: Hyundai Ioniq 9 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Ioniq 9', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Hyundai Ioniq 9',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle (Hyundai E-GMP platform) and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Per Hyundai USA\'s own 2026 Ioniq 9 specifications it uses permanent-magnet synchronous electric motors fed by a 110.3 kWh lithium-ion battery: a single rear motor on the RWD S (215 hp, 258 lb-ft) and dual motors on the AWD grades (303 hp / 446 lb-ft on SE and SEL; 422 hp / 516 lb-ft on Limited, Calligraphy and Calligraphy Design). The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this vehicle\'s single-speed reduction-gear drive units. No gasoline Ioniq 9 exists.'
+},
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Ioniq 9', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Hyundai Ioniq 9',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2812-2816). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this electric SUV actually takes: a single-speed reduction gear on every version - there is no multi-gear transmission, clutch or torque converter. The RWD S carries ONE rear drive unit (reduction ratio 13.16); AWD grades carry TWO drive units, front (10.65) and rear (13.16), working together as HTRAC all-wheel drive, and the higher-output Limited/Calligraphy motors are ordered separately from the SE/SEL units. Front and rear drive units do NOT interchange. Drive units integrate the motor, reduction gearing and power electronics. Order by the unit actually fitted and position (front/rear); drive-unit work carries high-voltage handling requirements, and software pairing/calibration with Hyundai-class tooling (GDS-class) is required after install. No core-charge assumption - Hyundai service exchange terms vary. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3243,3244,3245,3246,3247,3248,3249,3250,3251,11101,11102,11103,11104,11105,11106,11107,11108,11109,11110,11111,11112,11113,11114,11115,11116,11117,11118,11119,11120,11121,11122,11123,11124]);
+], [3243,3244,3245,3246,3247,3248,3249,3250,3251,11101,11102,11103,11104,11105,11106,11107,11108,11109,11110,11111,11112,11113,11114,11115,11116,11117,11118,11119,11120,11121,11122,11123,11124,54507,54508]);
