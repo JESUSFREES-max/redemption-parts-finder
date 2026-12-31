@@ -947,5 +947,16 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. Note: for 2026 Toyota renamed this model from bZ4X to Toyota bZ in the US; this entry is the catalogued 2026 bZ4X pick for that same car.'
+},
+// Batch 2753: Volkswagen ID.4 2026 engine/transmission assemblies (340-tree reopen, single-year pick, pure EV) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Volkswagen', model: 'ID.4', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Volkswagen ID.4',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit. '
 }
-], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379]);
+], [54057,54059,54239,54261,54265,54275,54285,54291,54297,54299,54339,54341,54347,54349,54357,54375,54377,54379,54383]);
