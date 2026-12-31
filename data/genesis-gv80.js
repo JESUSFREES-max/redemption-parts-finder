@@ -620,5 +620,26 @@ rows: [
 { brand: 'Hyundai/Genesis (OEM)', part: 'Alternator (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>HELD:</b> no alternator part number was verified for the 2026 GV80 in a Genesis source read this run. A 150-amp rating appears in secondary window-sticker-derived listings for the 2.5T, but that rating was not read on a Genesis-issued document this run, so it is not printed as the spec. No unverified number is printed — confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 2762: Genesis GV80 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'GV80', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Genesis GV80',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. For 2026 in the US this SUV takes TWO turbocharged GAS engines that do NOT interchange as complete assemblies: the 2.5L turbo 4-cylinder (300 hp, 311 lb-ft; rear-wheel drive base, all-wheel drive on most trims) and the 3.5L twin-turbo V6 (375 hp, 391 lb-ft, all-wheel drive). The GV80 Coupe and its 48V e-supercharger 3.5L variant (409 hp) are a separate body variant and are NOT this entry. No diesel or plug-in version is sold for 2026 in the US. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Genesis', model: 'GV80', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Genesis GV80',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic on every trim and both engines - no manual, CVT or dual-clutch version. Rear-wheel-drive and all-wheel-drive units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2121,2122,2123,2124,2125,2126,2127,2128,4237,4238,4239,4240,4241,4242,4243,4244,4245,4246,4247,4248,21534,21535,21536,21537,21538,21539,21540,21541,21542,21543,21544,21545,21546,21547,21548,21549,21550,21551,21552,21553,21554,21555,21556,21557,21558,21559,21560,21561,21562,21563,21564,21565,21566,21567,21568,21569,21570,21571,21572,21573,21574,21575]);
+], [2121,2122,2123,2124,2125,2126,2127,2128,4237,4238,4239,4240,4241,4242,4243,4244,4245,4246,4247,4248,21534,21535,21536,21537,21538,21539,21540,21541,21542,21543,21544,21545,21546,21547,21548,21549,21550,21551,21552,21553,21554,21555,21556,21557,21558,21559,21560,21561,21562,21563,21564,21565,21566,21567,21568,21569,21570,21571,21572,21573,21574,21575,54401,54402]);

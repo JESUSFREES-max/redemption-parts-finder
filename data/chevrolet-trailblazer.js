@@ -1158,5 +1158,26 @@ rows: [
 { brand: 'GM Genuine Parts', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> the 2026 manual verifies the coolant spec and capacities (own entries) but prints no water pump number, and the pump arrangement is engine-specific across the 1.2L/1.3L split — so none is printed rather than guessed. On the 1.2L, plan the job alongside the timing/oil-pump belt scope (own entry) rather than discovering it mid-teardown. Confirm by VIN and engine at a GM parts counter. Grey rows are placeholders only.'
+},
+// Batch 2766: Chevrolet Trailblazer 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Chevrolet Trailblazer',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes TWO turbocharged GAS 3-cylinder ECOTEC engines for 2026 that do NOT interchange as complete assemblies: the 1.2L turbo (137 hp at 5000 rpm, 162 lb-ft; standard on LS and LT, front-wheel drive only, E85 flex-fuel capable) and the 1.3L turbo (155 hp at 5600 rpm, 174 lb-ft; optional on LS/LT, standard on RS and ACTIV, and the only engine with all-wheel drive). No diesel, hybrid or electric version for 2026 in the US. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Chevrolet Trailblazer',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this SUV actually takes, split by drivetrain: a continuously variable transmission (CVT) on front-wheel-drive cars (both engines), OR a 9-speed automatic on all-wheel-drive cars (1.3L only). CVT and 9-speed units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [800,801,802,803,804,805,4015,4016,4017,4018,4019,4020,4021,4022,4023,4024,4025,4026,9069,9070,9071,9072,9073,9074,9075,9076,9077,9078,9079,9080,9081,9082,9083,9084,9085,9086,9087,9088,12260,12261,12262,12263,12264,12265,12266,12267,12268,12269,12270,12271,12272,12273,12274,12275,12276,12277,12278,12279,12280,12281,12282,12283,12284,12285,12286,12287,12288,12289,20530,20531,20532,20533,20534,20535,20536,20537,20538,20539,20540,20541,20542,20543,20544,20545,20546,20547,20548,20549,20550,20551,20552,20553,20554,20555,20556,20557,20558,20559,20560,20561,20562,20563,20564,20565,20566,20567,20568,20569,20570,20571]);
+], [800,801,802,803,804,805,4015,4016,4017,4018,4019,4020,4021,4022,4023,4024,4025,4026,9069,9070,9071,9072,9073,9074,9075,9076,9077,9078,9079,9080,9081,9082,9083,9084,9085,9086,9087,9088,12260,12261,12262,12263,12264,12265,12266,12267,12268,12269,12270,12271,12272,12273,12274,12275,12276,12277,12278,12279,12280,12281,12282,12283,12284,12285,12286,12287,12288,12289,20530,20531,20532,20533,20534,20535,20536,20537,20538,20539,20540,20541,20542,20543,20544,20545,20546,20547,20548,20549,20550,20551,20552,20553,20554,20555,20556,20557,20558,20559,20560,20561,20562,20563,20564,20565,20566,20567,20568,20569,20570,20571,54409,54410]);

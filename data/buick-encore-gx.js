@@ -1024,5 +1024,26 @@ rows: [
 { brand: 'GM spec', part: 'CR2032 or equivalent — positive side toward the back cover', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Battery <b>verified for 2026</b>: the genuine 2026 manual\'s Remote Key battery procedure (p.16) states: <b>insert the new battery, positive side toward the back cover; replace with a CR2032 or equivalent battery</b>, and keep the silicone mat correctly positioned with no gaps or wrinkles so the halves seal. Confirm against the cell that comes out of YOUR fob. No programming is needed after the swap. Grey rows.'
+},
+// Batch 2765: Buick Encore GX 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Buick', model: 'Encore GX', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Buick Encore GX',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Per GM/Buick published 2026 specifications, this SUV takes TWO turbocharged GAS 3-cylinder ECOTEC engines that do NOT interchange as complete assemblies: the 1.2L turbo (137 hp at 5000 rpm, 162 lb-ft; front-wheel drive) and the 1.3L turbo (155 hp at 5600 rpm, 174 lb-ft; front-wheel or all-wheel drive, and the only engine with AWD). No diesel, hybrid or electric version for 2026 in the US. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Buick', model: 'Encore GX', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Buick Encore GX',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this SUV actually takes, split by drivetrain: a continuously variable transmission (CVT) on front-wheel-drive cars (both engines), OR a 9-speed automatic on all-wheel-drive cars (1.3L only). CVT and 9-speed units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [806,807,808,809,810,811,1954,1955,8849,8850,8851,8852,8853,8854,8855,8856,8857,8858,8859,8860,8861,8862,8863,8864,8865,8866,8867,8868,12406,12407,12408,12409,12410,12411,12412,12413,12414,12415,12416,12417,12418,12419,12420,12421,12422,12423,12424,12425,12426,12427,12428,12429,12430,12431,12432,12433,12434,12435,20614,20615,20616,20617,20618,20619,20620,20621,20622,20623,20624,20625,20626,20627,20628,20629,20630,20631,20632,20633,20634,20635,20636,20637,20638,20639,20640,20641,20642,20643,20644,20645,20646,20647,20648,20649,20650,20651,20652,20653,20654,20655]);
+], [806,807,808,809,810,811,1954,1955,8849,8850,8851,8852,8853,8854,8855,8856,8857,8858,8859,8860,8861,8862,8863,8864,8865,8866,8867,8868,12406,12407,12408,12409,12410,12411,12412,12413,12414,12415,12416,12417,12418,12419,12420,12421,12422,12423,12424,12425,12426,12427,12428,12429,12430,12431,12432,12433,12434,12435,20614,20615,20616,20617,20618,20619,20620,20621,20622,20623,20624,20625,20626,20627,20628,20629,20630,20631,20632,20633,20634,20635,20636,20637,20638,20639,20640,20641,20642,20643,20644,20645,20646,20647,20648,20649,20650,20651,20652,20653,20654,20655,54407,54408]);
