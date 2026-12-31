@@ -689,5 +689,26 @@ rows: [
 { brand: 'Hyundai spec', part: 'Turbocharger (spec held — see note)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Held entry for the 2.5L Turbo only — Hyundai USA verifies the <b>281-hp turbocharged engine itself for 2026</b>, but <b>no Hyundai source read prints a turbocharger part number</b> for the Santa Cruz in any year, and none was retrieved this batch. Turbo part numbers are core-charge, VIN-specific parts: <b>confirm by VIN in the Hyundai parts catalog</b>, and match the tag on the turbo coming off the truck. The non-turbo 2.5L has no turbocharger. Grey rows are placeholders only.'
+},
+// Batch 2768: Hyundai Santa Cruz 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-30
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Santa Cruz', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Hyundai Santa Cruz',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2767-2771). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This compact pickup takes TWO GAS 2.5L 4-cylinder engines for 2026 that do NOT interchange as complete assemblies: the naturally aspirated 2.5L GDI (191 hp, 181 lb-ft; SE, SEL and SEL Activity, front-wheel drive standard, HTRAC all-wheel drive available) and the 2.5L turbocharged T-GDI (281 hp, 311 lb-ft; XRT and Limited, HTRAC all-wheel drive standard). No diesel, hybrid or electric version for 2026 in the US. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Santa Cruz', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Hyundai Santa Cruz',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2767-2771). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this pickup actually takes for 2026: a conventional 8-speed torque-converter automatic on EVERY trim and both engines - the 8-speed wet dual-clutch fitted to 2022-2025 turbo trucks is GONE for 2026 and does NOT interchange. Front-wheel-drive and all-wheel-drive units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1164,1165,1166,2139,2140,2141,2142,2143,2147,2148,5210,5211,5212,5213,5214,5215,5216,5217,5218,5219,5220,5221,5222,5223,5224,5225,5226,5227,21767,21768,21769,21770,21771,21772,21773,21774,21775,21776,21777,21778,21779,21780,21781,21782,21783,21784,21785,21786,21787,21788,21789,21790,21791,21792,21793,21794,21795,21796,21797,21798,21799,21800,21801,21802,21803,21804,21805,21806]);
+], [1164,1165,1166,2139,2140,2141,2142,2143,2147,2148,5210,5211,5212,5213,5214,5215,5216,5217,5218,5219,5220,5221,5222,5223,5224,5225,5226,5227,21767,21768,21769,21770,21771,21772,21773,21774,21775,21776,21777,21778,21779,21780,21781,21782,21783,21784,21785,21786,21787,21788,21789,21790,21791,21792,21793,21794,21795,21796,21797,21798,21799,21800,21801,21802,21803,21804,21805,21806,54413,54414]);
