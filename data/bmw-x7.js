@@ -1258,5 +1258,47 @@ rows: [
 { brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2807-2811). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed Steptronic automatic (ALPINA SWITCH-TRONIC tuning on the XB7) on every 2026 version - no manual version. All versions are xDrive all-wheel drive with a separate transfer case, and the XB7 unit is ordered separately from the 40i and M60i units. Order by the unit actually fitted; use only the specified transmission fluid, and TCM programming, calibration and adaptation relearn with a capable scan tool (ISTA-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2858: BMW X7 2024 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024\u20132024 BMW X7',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2857-2861). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes THREE gasoline powertrains for 2024 that do NOT interchange as complete assemblies, per the BMW and EPA data already carried in this catalog: the xDrive40i 3.0L TwinPower Turbo inline-6 GAS (B58, 375 hp, 398 lb-ft, 48V mild hybrid), the M60i 4.4L M TwinPower Turbo V8 GAS (S68, 523 hp, 553 lb-ft, 48V mild hybrid), and the ALPINA XB7 version of that 4.4L V8, which is ordered separately from both. 2024 is an LCI (facelift) car - pre-LCI assemblies do NOT interchange. No diesel or electric version of this US pick. Order by the VIN, grade and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024\u20132024 BMW X7',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2857-2861). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed Steptronic automatic behind every 2024 powertrain, with xDrive all-wheel drive standard on every version - there is no rear-wheel-drive, dual-clutch or manual version of this US pick. Gearing and calibration differ by powertrain, and the ALPINA XB7 unit is ordered separately, so order by the unit actually fitted. Order by powertrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2859: BMW X7 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 BMW X7',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2857-2861). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes THREE gasoline powertrains for 2025 that do NOT interchange as complete assemblies, per the BMW specification data already carried in this catalog: the xDrive40i 3.0L TwinPower Turbo inline-6 GAS (B58, 375 hp, 398 lb-ft, 48V mild hybrid), the M60i 4.4L M TwinPower Turbo V8 GAS (S68, 523 hp, 553 lb-ft, 48V mild hybrid), and the ALPINA XB7 4.4L Bi-Turbo V8 GAS (631 hp, 590 lb-ft), which is ordered separately from both. No diesel or electric version of this US pick. Order by the VIN, grade and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 BMW X7',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2857-2861). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed Steptronic automatic behind every 2025 powertrain, with xDrive all-wheel drive standard on every version - there is no rear-wheel-drive, dual-clutch or manual version of this US pick. Gearing and calibration differ by powertrain, and the ALPINA XB7 unit is ordered separately, so order by the unit actually fitted. Order by powertrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1268,1269,1270,1271,1272,1273,1274,15474,15475,15476,15477,15478,15479,15480,15481,15482,15483,15484,15485,15486,15487,15488,15489,15490,15491,15492,15493,15494,15495,15496,15497,15498,15499,15500,15501,15502,15503,15504,15505,15506,15507,15508,15509,15510,22887,22888,22889,22890,22891,22892,22893,22894,22895,22896,22897,22898,22899,22900,22901,22902,22903,22904,22905,22906,22907,22908,22909,22910,22911,22912,22913,22914,22915,22916,22917,22918,22919,22920,22921,22922,22923,22924,22925,22926,25019,25020,25021,25022,25023,25024,25025,25026,25027,25028,25039,25040,25041,25042,25043,25044,25045,25046,25047,25048,25079,25080,25081,25082,25083,25084,25085,25086,25087,25088,25123,25124,25125,25126,25127,25128,25129,25130,54497,54498]);
+], [1268,1269,1270,1271,1272,1273,1274,15474,15475,15476,15477,15478,15479,15480,15481,15482,15483,15484,15485,15486,15487,15488,15489,15490,15491,15492,15493,15494,15495,15496,15497,15498,15499,15500,15501,15502,15503,15504,15505,15506,15507,15508,15509,15510,22887,22888,22889,22890,22891,22892,22893,22894,22895,22896,22897,22898,22899,22900,22901,22902,22903,22904,22905,22906,22907,22908,22909,22910,22911,22912,22913,22914,22915,22916,22917,22918,22919,22920,22921,22922,22923,22924,22925,22926,25019,25020,25021,25022,25023,25024,25025,25026,25027,25028,25039,25040,25041,25042,25043,25044,25045,25046,25047,25048,25079,25080,25081,25082,25083,25084,25085,25086,25087,25088,25123,25124,25125,25126,25127,25128,25129,25130,54497,54498,54593,54594,54595,54596]);
