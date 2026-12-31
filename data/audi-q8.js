@@ -500,5 +500,26 @@ rows: [
 { brand: 'Genuine VW/Audi', part: '06M905606F (set of 6) — CARRIED from the live 2025 layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 primary source read this run prints a plug number, so none is headlined as 2026-verified — the job quantity (<b>set of 6</b>) is carried with the number, because a single plug is never the job. CARRIED CONTEXT (labelled): this catalog\'s live Q8 entries verify the plug FOR THE Q8 55 TFSI BY NAME — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>); NGK/TecDoc data for the 93560 names the Q8 (4MN) 55 TFSI Mild Hybrid quattro; <b>factory gap 0.7 mm, preset — do not re-gap; slim M12 thread</b>. The live 2025 layer carried the same number forward on the same basis and records Audi\'s published schedule pattern for this engine family as plugs at 40,000 miles / 6 years — confirm against your car\'s own maintenance booklet. <b>Traps:</b> the supercharged 3.0T plug PFR8S8EG does NOT fit this engine, and no V8 plug is carried into this scope (the live catalog holds the V8 plug unverified, and a V8 takes eight plugs, not six). Counterfeit floor is checked on seller/listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2856: Audi Q8 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Audi', model: 'Q8', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Audi Q8',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2852-2856). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This SUV takes FOUR gasoline powertrains for 2025 that do NOT interchange as complete assemblies: the standard Q8 55 TFSI 3.0L turbocharged V6 GAS with 48-volt mild hybrid (335 hp, 369 lb-ft), the SQ8 4.0L twin-turbo V8 GAS (500 hp, 568 lb-ft), the RS Q8 version of that 4.0L V8 (591 hp, 590 lb-ft), and the RS Q8 performance version (631 hp, 627 lb-ft in US specification) - the three V8 tunes are ordered separately from each other and from the V6. No diesel or electric version of this US pick. Order by the VIN, grade and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'Q8', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Audi Q8',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2852-2856). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed Tiptronic torque-converter automatic behind every 2025 powertrain, V6 and V8 alike - there is no dual-clutch or manual version of this US pick. quattro permanent all-wheel drive with a self-locking center differential is standard on every version; gearing and calibration differ by powertrain, so order by the unit actually fitted. Order by powertrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1332,1333,1334,1335,1336,1337,15733,15736,15739,15742,15745,15746,15749,15750,15751,15752,15753,15754,15755,15756,15757,15760,15761,15762,15763,15764,15765,15766,15767,15768,15769,15770,15771,15772,15773,15774,23405,23406,23407,23408,23409,23410,23411,23412,23413,23414]);
+], [1332,1333,1334,1335,1336,1337,15733,15736,15739,15742,15745,15746,15749,15750,15751,15752,15753,15754,15755,15756,15757,15760,15761,15762,15763,15764,15765,15766,15767,15768,15769,15770,15771,15772,15773,15774,23405,23406,23407,23408,23409,23410,23411,23412,23413,23414,54589,54590]);
