@@ -769,5 +769,26 @@ rows: [
 { brand: 'Kia (OEM)', part: 'HELD — confirm number by VIN at a Kia parts counter', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD — the 2.0 MPI and Smartstream turbo coils must not be assumed interchangeable or borrowed from other Nu/Smartstream applications without a Kia catalog tie to the Seltos, which no pass has retrieved. Sold each, four per car when confirmed by VIN. Grey rows are placeholders only.'
+},
+// Batch 2793: Kia Seltos 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Kia', model: 'Seltos', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Kia Seltos',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2792-2796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This subcompact SUV takes TWO GAS engines for 2026 (US market) that do NOT interchange as complete assemblies: the 2.0L MPI Atkinson-cycle 4-cylinder (147 hp at 6200 rpm, 132 lb-ft at 4500 rpm) on LX, S and EX, and the 1.6L Turbo GDI 4-cylinder (190 hp at 6000 rpm, 195 lb-ft at 1700-4500 rpm, US rating) on the SX. No hybrid, diesel or electric version of this US pick at launch for 2026. Front-wheel drive standard with the 2.0L, all-wheel drive available; the turbo SX is all-wheel drive. Order by the VIN engine code and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'Seltos', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Kia Seltos',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2792-2796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type depends on the engine, and the units do NOT interchange: the 2.0L takes Kia\'s Intelligent Variable Transmission (IVT, a CVT); the 1.6L Turbo takes an 8-speed automatic. Front-wheel-drive and all-wheel-drive units do NOT interchange. Order by the unit actually fitted, engine and drivetrain; use only the specified fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [557,558,559,3588,3589,3590,3591,3592,3593,3594,3595,3596,8909,8910,8911,8912,8913,8914,8915,8916,8917,8918,8919,8920,8921,8922,8923,8924,8925,8926,8927,8928,21807,21808,21809,21810,21811,21812,21813,21814,21815,21816,21817,21818,21819,21820,21821,21822,21823,21824,21825,21826,21827,21828,21829,21830,21831,21832,21833,21834,21835,21836,21837,21838,21839,21840,21841,21842,21843,21844,21845,21846]);
+], [557,558,559,3588,3589,3590,3591,3592,3593,3594,3595,3596,8909,8910,8911,8912,8913,8914,8915,8916,8917,8918,8919,8920,8921,8922,8923,8924,8925,8926,8927,8928,21807,21808,21809,21810,21811,21812,21813,21814,21815,21816,21817,21818,21819,21820,21821,21822,21823,21824,21825,21826,21827,21828,21829,21830,21831,21832,21833,21834,21835,21836,21837,21838,21839,21840,21841,21842,21843,21844,21845,21846,54463,54464]);

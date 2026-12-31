@@ -480,5 +480,26 @@ rows: [
 { brand: 'Land Rover (OEM)', part: 'LR091617 — set of 4 (2.0L P250) / set of 6 (3.0L I6 P340 / P400) — CARRIED from the live 2025 Velar layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 primary source read this run names a plug for this car, so the number is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2025 Velar layer records <b>LR091617, the 12 mm Ingenium plug crossing to NGK SILZKAR8G7Y (93710)</b>, for BOTH Velar engines — carried there from this catalog\'s live entries for the same Ingenium engines (Discovery Sport, Evoque, Discovery, Defender), where it is verified from Land Rover and NGK sources, with the live Defender entry verifying that the 2.0L and 3.0L Ingenium engines take the SAME plug, differing only in quantity. Job quantities: <b>set of 4 for the 2.0L P250, set of 6 for the 3.0L I6</b> — the P340 is the same 3.0L I6 family as the P400, so the set of 6 is stated BY ENGINE FAMILY, not as a P340-specific pinning. <b>Trap:</b> the older Ford-derived 2.0 GTDi plug LR123892 (14 mm) fits no Ingenium car. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+// Batch 2794: Land Rover Range Rover Velar 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Land Rover', model: 'Range Rover Velar', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Land Rover Range Rover Velar',
+oemBrand: 'Land Rover (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Land Rover (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Land Rover source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2792-2796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This luxury SUV takes TWO GAS powertrains for 2025 (US market) that do NOT interchange as complete assemblies: P250 - the 2.0L Ingenium turbocharged 4-cylinder (247 hp, 269 lb-ft) on S and Dynamic SE; P400 - the 3.0L Ingenium inline-six mild hybrid (MHEV, turbocharged with electric supercharger, 395 hp, 406 lb-ft) on Dynamic SE and Dynamic HSE, with a 48-volt mild-hybrid system. No diesel or plug-in hybrid version of this US pick for 2025. All-wheel drive standard on every trim. Order by the VIN engine code and the powertrain actually fitted; a core charge applies on reman assemblies, and the P400 carries 48-volt mild-hybrid handling requirements. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Land Rover', model: 'Range Rover Velar', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Land Rover Range Rover Velar',
+oemBrand: 'Land Rover (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Land Rover (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Land Rover source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2792-2796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the ZF 8-speed automatic on every 2025 trim and engine - no manual or CVT version. Units are calibrated per engine (P250 vs P400) and do NOT interchange without verification; all cars are all-wheel drive with a single-speed transfer box (high range only). Order by the unit actually fitted and engine; TCM programming and shift adaptation relearn with a capable scan tool (SDD/Pathfinder-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [16491,16492,16493,16494,16495,16496,16497,16498,16499,16500,16501,16502,16503,16504,16505,16506,16507,16508,16509,16510,16511,16512,16513,16514,16515,16516,16517,16518,16519,16520,16521,16522,16523,16524,16525,16526,16527,16528,23791,23792,23793,23794,23795,23796,23797,23798,23799,23800]);
+], [16491,16492,16493,16494,16495,16496,16497,16498,16499,16500,16501,16502,16503,16504,16505,16506,16507,16508,16509,16510,16511,16512,16513,16514,16515,16516,16517,16518,16519,16520,16521,16522,16523,16524,16525,16526,16527,16528,23791,23792,23793,23794,23795,23796,23797,23798,23799,23800,54465,54466]);

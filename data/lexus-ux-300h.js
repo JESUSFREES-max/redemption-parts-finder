@@ -440,5 +440,26 @@ rows: [
 { brand: 'DENSO', part: 'FC16HR-Q8 (set of 4) — CARRIED from the live 2025 UX 300h layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Lexus primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, verified as 2.0 L / 4 cyl in both the 2026 Newsroom release and the EPA 2026 listings; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live 2025 UX 300h spark-plug entry records the plug verified in the 2025 UX 300h Owner Manual (p.446) — ignition system make <b>DENSO FC16HR-Q8</b>, plug gap <b>0.031 in. (0.8 mm)</b>, with the printed notice <b>use only iridium-tipped spark plugs — do not adjust the spark plug gap</b>. The Lexus/Toyota dealer part number behind this DENSO designation was not printed in the 2025 book and is not guessed here — the DENSO make is what is rowed. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2795: Lexus UX 300h 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'UX 300h', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Lexus UX 300h',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2792-2796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This subcompact luxury crossover is HYBRID-ONLY in the US for 2025, per Lexus\'s own pressroom release: the fifth-generation Lexus Hybrid System pairs the M20A-FXS 2.0L Atkinson-cycle 4-cylinder gas engine (150 hp, 139 lb-ft) with two motor-generators for 196 total system horsepower, with a lightweight 60-cell lithium-ion battery under the rear seat. It replaces the UX 250h - the earlier nickel-metal-hydride system\'s assemblies do NOT interchange with this fifth-generation pick. No gas-only, diesel or electric version of this pick. Front-wheel drive standard; E-Four all-wheel drive available, adding a rear electric motor (30 kW) at the rear axle. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies, and hybrid assemblies carry high-voltage handling requirements. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'UX 300h', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Lexus UX 300h',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2792-2796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this crossover actually takes: the hybrid transaxle - a planetary-type electronically controlled continuously variable transmission (eCVT) that carries the front motor-generators, new for the fifth-generation system on this pick, with shift-by-wire. It is NOT a belt CVT and does NOT interchange with the UX 250h transaxle. Front-wheel-drive cars have no rear drive unit; E-Four all-wheel-drive cars add a separate rear electric drive unit, and the two configurations do NOT interchange. Order by the unit actually fitted and drivetrain; use only the specified transaxle fluid, and ECU programming and relearn with a capable scan tool (Techstream-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [14754,14755,14756,14757,14758,14759,14760,14761,14762,14763,14764,14765,14766,14767,14768,14769,14770,14771,14772,14773,14774,14775,14776,14777,14778,14779,14780,14781,14782,14783,14784,14785,14786,14787,23745,23746,23747,23748,23749,23750,23751,23752,23753,23754]);
+], [14754,14755,14756,14757,14758,14759,14760,14761,14762,14763,14764,14765,14766,14767,14768,14769,14770,14771,14772,14773,14774,14775,14776,14777,14778,14779,14780,14781,14782,14783,14784,14785,14786,14787,23745,23746,23747,23748,23749,23750,23751,23752,23753,23754,54467,54468]);
