@@ -1041,5 +1041,26 @@ rows: [
 { brand: 'Power Stop (maker fitment)', part: 'HELD for 2026 — live entry: 17-2392 (FMSI D2392), scoped 2022–2025 only', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly for 2026:</b> this catalog\'s live front-pad entry headlines Power Stop <b>17-2392 (FMSI D2392)</b> on maker fitment naming the Carnival — but that entry is scoped <b>2022-2025</b>, and no source read this run extends it to 2026, so it is NOT headlined here as a 2026 fitment; 2026 extension <b>NEEDS CONFIRMATION</b> in Power Stop / Kia EPC data. The Kia boxed pad-kit number was never verified in a Kia EPC/dealer source. Verified 2026 context (Kia Media): ventilated front discs, 12.8 in. Pads are a complete <b>axle set</b>; match the pads coming off and confirm by VIN. <b>Trap:</b> Brembo P30095 / 58101-A9A00 belongs to the previous Sedona (FMSI D1814) — it does NOT fit the KA4. Grey rows are placeholders only.'
+},
+// Batch 2868: Kia Carnival 2026 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Kia', model: 'Carnival', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026\u20132026 Kia Carnival',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2867-2871). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This minivan takes TWO gasoline powertrains for 2026 that do NOT interchange as complete assemblies, per the Kia sources already carried in this catalog: the 3.5L Smartstream G3.5 GDi V6 GAS (287 hp, verified for 2026 in Kia Media), and the 1.6L Turbo Smartstream G1.6 T-GDi Hybrid GAS - the hybrid engine is ordered separately from the V6. No diesel or electric version of this US pick. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'Carnival', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026\u20132026 Kia Carnival',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2867-2871). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this minivan actually takes, by powertrain: an 8-speed automatic behind the 3.5L V6 (ATF SP4M-1, 7.0 L carried from the live 2022-2025 entry), and a 6-speed automatic behind the Hybrid (ATF SP4M-1, 6.0 L carried from the live 2025 entry). Front-wheel drive only on this pick; the two units do NOT interchange. Order by powertrain and the unit actually fitted; use only the specified fluid for that unit type, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [892,893,2186,2187,2188,2189,2190,2191,2192,9009,9010,9011,9012,9013,9014,9015,9016,9017,9018,9019,9020,9021,9022,9023,9024,9025,9026,9027,9028,12996,12997,12998,12999,13000,13001,13002,13003,13004,13005,13006,13007,13008,13009,13010,13011,13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13025,13026,13027,13028,18492,18493,18494,18495,18496,18497,18498,18499,18500,18501,18502,18503,18504,18505,18506,18507,18508,18509,18510,18511,18512,18513,18514,18515,18516,18517,18518,18519,18520,18521,18522,18523,18524,18525,18526,18527,18528,18529,18530,18531,18532]);
+], [892,893,2186,2187,2188,2189,2190,2191,2192,9009,9010,9011,9012,9013,9014,9015,9016,9017,9018,9019,9020,9021,9022,9023,9024,9025,9026,9027,9028,12996,12997,12998,12999,13000,13001,13002,13003,13004,13005,13006,13007,13008,13009,13010,13011,13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13025,13026,13027,13028,18492,18493,18494,18495,18496,18497,18498,18499,18500,18501,18502,18503,18504,18505,18506,18507,18508,18509,18510,18511,18512,18513,18514,18515,18516,18517,18518,18519,18520,18521,18522,18523,18524,18525,18526,18527,18528,18529,18530,18531,18532,54613,54614]);
