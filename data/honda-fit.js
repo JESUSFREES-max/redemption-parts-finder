@@ -401,5 +401,27 @@ rows: [
 { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no coil number is printed — GE Fit 30520-RB0-family and HR-V/Civic coils dominate results and none was verified for the GK direct-injected engine on a Honda or coil-maker primary page. <b>Verified context:</b> four coils over NGK DILZKAR7C11S / DENSO DXE22HCR11S plugs (live spark-plug entry), <b>IG Coil 15 A</b> fuse in the 2018–2019 maps, plugs plus valve-clearance inspection at Maintenance Minder sub-item 4. Swap-test a coil between cylinders before buying a set. Grey rows are placeholders only.'
+},
+// Batch 2949: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2015-2020 Honda Fit',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the GK Fit direct-injected 1.5L, per this catalog\'s verified Fit entries: SAE 0W-20, 3.5 US qt with filter, plugs NGK DILZKAR7C11S / DENSO DXE22HCR11S (Honda 12290-5R0-003 / 12290-5R0-004, set of 4, gap 1.1 mm). Trap carried from the catalog: the roughly 3.7 qt figure on generic pages belongs to the previous GE Fit, not this generation. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2949: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2015-2020 Honda Fit',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified Fit entries: CVT cars run Honda HCF-2 (08200-HCF2), CVT change capacity 3.6 US qt (3.4 L), and HCF-2 must not be mixed with any other CVT fluid. This generation was also sold with a manual gearbox - the unit type must be confirmed by VIN before ordering, and a CVT unit never substitutes for a manual car or vice versa. TCM programming / adaptation relearn with a capable scan tool after install on CVT cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [713,714,715,716,3727,3728,3729,3730,3731,3732,3733,3734,3735,3736,9049,9050,9051,9052,9053,9054,9055,9056,9057,9058,9059,9060,9061,9062,9063,9064,9065,9066,9067,9068]);
+], [713,714,715,716,3727,3728,3729,3730,3731,3732,3733,3734,3735,3736,9049,9050,9051,9052,9053,9054,9055,9056,9057,9058,9059,9060,9061,9062,9063,9064,9065,9066,9067,9068,54775,54776]);

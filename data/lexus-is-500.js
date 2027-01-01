@@ -310,5 +310,27 @@ rows: [
 { brand: 'Lexus spec', part: 'Headlight assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual p.319 shows <b>both designs: single-beam and triple-beam headlights</b>, each with its own vertical aim bolts A and B — order by which lamp your car actually has; interchange between the two is <b>NEEDS CONFIRMATION</b>, nothing in the book says they swap. P.318 aim check needs a full tank, level ground, specified tire pressure and a driver seated. P.320: LED, dealer replacement if burnt out. Assembly numbers, modules and coding HELD. Grey rows.'
+},
+// Batch 2951: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lexus IS 500',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the IS 500 V8, per this catalog\'s verified 2025 manual entries (pp.375-378, IS500 by name): SAE 5W-30 ILSAC GF-6A, 9.1 qt (8.6 L) with filter, DENSO FK20HBR-J8 plugs, gap 0.031 in (0.8 mm), eight-cylinder job - a set of 8. Trap carried from the catalog: the V6 and turbo-four in the same book take different oil and different plugs and are different assemblies. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2951: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lexus IS 500',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries: an automatic on Toyota Genuine ATF WS, 11.4 qt (10.8 L) reference total capacity (manual p.378, IS500 by name) - that is total reference capacity, not a drain-and-fill amount, and other fluid may cause abnormal noise, vibration or damage. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1496,1497,1498,1499,1500,1501,11610,11611,11612,11613,11614,11615,11616,11617,11618,11619,11620,11621,11622,11623,11624,11625,11626,11627,11628,11629,11630,11631,11632,11633]);
+], [1496,1497,1498,1499,1500,1501,11610,11611,11612,11613,11614,11615,11616,11617,11618,11619,11620,11621,11622,11623,11624,11625,11626,11627,11628,11629,11630,11631,11632,11633,54779,54780]);

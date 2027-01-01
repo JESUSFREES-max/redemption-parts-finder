@@ -818,5 +818,27 @@ rows: [
 { brand: 'Honda spec', part: 'Spark plugs (set of 4) — number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity (<b>set of 4</b>, one per cylinder) is the only headline, because a single plug is never the job. The earlier-year number is named here only as a do-not-carry warning: <b>Honda 12290-6A0-A01 = NGK DILKAR8P8SY (stock 92411)</b> is verified in this catalog for the 2022-2025 Civic Si ONLY (the Si\'s own owner\'s-manual Specifications, per the live layer); the 2026 Newsroom sheet read this run prints only a 100k +/- mile no-scheduled-tune-up interval and names no plug. <b>THE trap:</b> 12290-5PA-A01 / NGK ILZKAR8J8SY is the Type R / Type S 2.0T plug — on the 10th-gen Si that number genuinely fit, and tuner content still pushes it, but it does NOT fit this car; 12290-59B-003 is the old non-Si plug and is also wrong here. Honda publishes no gap figure for this plug, so none is printed. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2947: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Honda', model: 'Civic Si', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Honda Civic Si',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the FE1 Civic Si 1.5L turbo L15CA, per this catalog\'s verified Si entries: Honda Genuine 0W-20, 3.7 US qt with filter, NGK DILKAR8P8SY plugs (Honda 12290-6A0-A01, set of 4). Trap carried from the catalog: the Type R 2.0L takes roughly two quarts more oil and is a different assembly - no Type R or regular-Civic figure carries into this pick by assumption. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2947: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Civic Si', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Honda Civic Si',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified Si entries: the Si is manual-only - a 6-speed manual on Honda MTF, change capacity 2.0 US qt (1.9 L). Honda HCF-2 on the same manual page is the CVT car\'s fluid and must NEVER go in this gearbox. The helical limited-slip differential lives inside the transaxle. Order by VIN; no automatic or CVT unit substitutes. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1488,1489,1490,1491,4556,4557,4558,4559,4560,4561,4562,4563,4564,4565,4566,4567,4568,4569,5075,5076,5077,5078,11483,11484,11485,11486,11487,11488,11489,11490,11491,11492,11493,11494,11495,11496,11497,11498,11499,11500,11501,11502,11503,11504,11505,11506,23455,23456,23457,23458,23459,23460,23461,23462,23463,23464]);
+], [1488,1489,1490,1491,4556,4557,4558,4559,4560,4561,4562,4563,4564,4565,4566,4567,4568,4569,5075,5076,5077,5078,11483,11484,11485,11486,11487,11488,11489,11490,11491,11492,11493,11494,11495,11496,11497,11498,11499,11500,11501,11502,11503,11504,11505,11506,23455,23456,23457,23458,23459,23460,23461,23462,23463,23464,54771,54772]);

@@ -299,5 +299,27 @@ rows: [
 { brand: 'Infiniti spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual p.481 refrigerant <b>HFO-1234yf (R-1234yf)</b>, oil <b>Genuine NISSAN A/C System Oil Type PAG (ND-OIL12)</b>, capacities dashes. Pp.485-486: any other refrigerant/oil causes severe damage requiring all components replaced; trained/certified SAE J2845 service, only new SAE J2842 evaporators, never salvaged evaporator. Charge weight on hood label p.491, HELD here. Grey rows.'
+},
+// Batch 2950: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Infiniti', model: 'QX55', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Infiniti QX55',
+oemBrand: 'Nissan/Infiniti (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan/Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan/Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan/Infiniti source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the KR20DDET variable-compression turbo, per this catalog\'s verified QX55 manual entries (p.480): Genuine NISSAN 0W-20 SP, 4.7 L (5 qt) with filter, NGK DILKAR7N9HG plugs, gap 0.035 in (0.9 mm), set of 4 - verified in the QX55 manual itself, not assumed from the QX50. The variable-compression hardware makes this a distinct assembly; no ordinary 2.0L assembly substitutes. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2950: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Infiniti', model: 'QX55', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Infiniti QX55',
+oemBrand: 'Nissan/Infiniti (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan/Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan/Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan/Infiniti source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified QX55 entries: a CVT on Genuine NISSAN CVT Fluid NS-3 ONLY (manual p.480) - do not mix, and never ATF or manual transmission fluid. Fill quantity is printed as dashes in the manual and is HELD here, not borrowed. Order by VIN and drivetrain actually fitted; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2180,2181,2182,2183,2184,2185,11823,11824,11825,11826,11827,11828,11829,11830,11831,11832,11833,11834,11835,11836,11837,11838,11839,11840,11841,11842,11843,11844,11845,11846]);
+], [2180,2181,2182,2183,2184,2185,11823,11824,11825,11826,11827,11828,11829,11830,11831,11832,11833,11834,11835,11836,11837,11838,11839,11840,11841,11842,11843,11844,11845,11846,54777,54778]);
