@@ -1061,5 +1061,27 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries: the 8-speed automatic on Mopar ZF 8 & 9 Speed ATF ONLY (manual pp.333-334, non-SRT and SRT alike) - ATF+4 is the transfer case fluid next door, not this gearbox, and the same fluid line does not prove units interchange. No capacity or level temperature is printed in the tables read, so none is borrowed. RWD and AWD units differ, and the SRT takes a single-speed transfer case; order by the VIN and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2979: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Durango', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026 Dodge Durango',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2977-2981). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick spans FOUR engines per this catalog\'s verified 2026 entries, and they do not substitute: the 3.6L V6 (0W-20 MS-6395, 6 qt), the 5.7L HEMI V8 (0W-20 MS-6395, 7 qt, plugs set of 16), the 6.4L HEMI V8 (0W-40 MS-12633, 7 qt, set of 16) and the 6.2L Supercharged V8 (0W-40 MS-12633, 8.3 qt plus a separate 4.0 qt intercooler circuit). Plug and filter numbers are HELD by VIN in this catalog for 2026 - earlier-year numbers were NOT carried in. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2979: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Durango', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026 Dodge Durango',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2977-2981). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2026 entries: an 8-speed TorqueFlite automatic on Mopar ZF 8 & 9 Speed ATF ONLY - but ratios/units differ by engine (850RE / 8HP70 / 8HP95 per Dodge listings), so the same fluid line does NOT prove units interchange. Trap carried from the catalog: ATF+4 is the transfer case fluid, not this gearbox. Order by VIN and engine; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [372,373,374,375,3631,3632,3633,3634,3635,3636,3637,3638,3639,3640,3641,8647,8648,8649,8650,8651,8652,8653,8654,8655,8656,8657,8658,8659,8660,8661,8662,8663,8664,8665,8666,11987,11988,11989,11990,11991,11992,11993,11994,11995,11996,11997,11998,11999,12000,12001,12002,12003,12004,12005,12006,12007,12008,12009,12010,21967,21968,21969,21970,21971,21972,21973,21974,21975,21976,21977,21978,21979,21980,21981,21982,21983,21984,21985,21986,21987,21988,21989,21990,21991,21992,21993,21994,21995,21996,21997,21998,21999,22000,22001,22002,22003,22004,22005,22006,54761,54762]);
+], [372,373,374,375,3631,3632,3633,3634,3635,3636,3637,3638,3639,3640,3641,8647,8648,8649,8650,8651,8652,8653,8654,8655,8656,8657,8658,8659,8660,8661,8662,8663,8664,8665,8666,11987,11988,11989,11990,11991,11992,11993,11994,11995,11996,11997,11998,11999,12000,12001,12002,12003,12004,12005,12006,12007,12008,12009,12010,21967,21968,21969,21970,21971,21972,21973,21974,21975,21976,21977,21978,21979,21980,21981,21982,21983,21984,21985,21986,21987,21988,21989,21990,21991,21992,21993,21994,21995,21996,21997,21998,21999,22000,22001,22002,22003,22004,22005,22006,54761,54762,54835,54836]);

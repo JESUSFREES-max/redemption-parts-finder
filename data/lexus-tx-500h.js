@@ -380,5 +380,27 @@ rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H (set of 4) — CARRIED from the live 2024-2025 TX 500h layer, see companion; Toyota 90919 box number held', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Lexus primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this 4-cylinder, verified as 4 cyl / 2.4 L in both the 2026 Newsroom release and the EPA 2026 listing; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 TX 500h spark-plug entry records Laser Iridium NGK <b>DILZKAR8E7H</b>, gap <b>0.7 mm</b> preset — the designation verified for the T24A-FTS engine in Toyota\'s own Grand Highlander Hybrid manual and the RX 500h manual (same engine), with the TX 500h\'s own Warranty & Services Guide confirming the turbo <b>40,000-mile</b> plug interval BY NAME. That engine-family sourcing history is disclosed here exactly as the live entry discloses it; it is not re-labelled as a TX 500h 2026 verification. <b>Held inside this entry:</b> the Toyota-box 90919 number — the live entry holds it because the sibling T24A candidate 90919-A1008 is not pinned to the TX by any source, and that hold stands for 2026; the candidate is named here only as do-not-carry context. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2981: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'TX 500h', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lexus TX 500h',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2977-2981). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE powertrain per this catalog\'s verified 2025 entries: the T24A-FTS 2.4L Turbo Hybrid (SAE 0W-20 ILSAC GF-6A, 5.6 qt with filter, spin-on filter 90915-YZZN1, plugs NGK DILZKAR8E7H set of 4, 91 octane premium required), with front 64 kW and rear 75.9 kW motors and a NiMH 288 V hybrid pack. Traps carried from the catalog: do NOT quote TX 550h+ figures, and TX 350 gas-car assemblies/figures do NOT interchange. Order by the VIN; a core charge applies on reman assemblies; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2981: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'TX 500h', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lexus TX 500h',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2977-2981). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries and the carried 2026 verification: a six-speed automatic on Toyota Genuine ATF WS (6.8 qt reference) - NOT the TX 350 eight-speed. Trap carried from the catalog: the SEPARATE rear transaxle / rear electric motor unit takes a DIFFERENT fluid (Toyota Genuine e-Transaxle Fluid TE, 3.2 qt) - front and rear units are separate assemblies and neither fluid substitutes for the other. Order by VIN; hybrid-system programming / relearn per factory procedure after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1629,1630,1631,1632,1633,11437,11438,11439,11440,11441,11442,11443,11444,11445,11446,11447,11448,11449,11450,11451,11452,11453,11454,11455,11456,11457,11458,23665,23666,23667,23668,23669,23670,23671,23672,23673,23674]);
+], [1629,1630,1631,1632,1633,11437,11438,11439,11440,11441,11442,11443,11444,11445,11446,11447,11448,11449,11450,11451,11452,11453,11454,11455,11456,11457,11458,23665,23666,23667,23668,23669,23670,23671,23672,23673,23674,54839,54840]);
