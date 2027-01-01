@@ -508,5 +508,27 @@ rows: [
 { brand: 'GM spec', part: 'Fuses (identical size/rating)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2017 GM manual GMNA-9921197 pp.278-281: check the silver band, replace a bad fuse with the <b>identical size and rating</b>; same-amperage borrowing is temporary only. <b>Engine compartment block is on the driver side near the battery</b>, with a separate instrument panel block. Form factor/amperage by your cover and fuse photo — no generic kit claimed. Not the old-body Limited blocks. No verified specific listing yet — grey rows.'
+},
+// Batch 2964: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Impala', y0: 2014, y1: 2020,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2014-2020 Chevrolet Impala',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2962-2966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the new-body Impala 3.6L V6 LFX - NOT the fleet Impala Limited, a different car with different numbers - per this catalog\'s verified entries: SAE 5W-30 dexos1, 6.0 qt with filter, plugs ACDelco 41-109 set of 6, gap 0.037-0.043 in. Trap carried from the catalog: 41-115 is the 2.5L plug. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2964: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Impala', y0: 2014, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2014-2020 Chevrolet Impala',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2962-2966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: a 6-speed automatic on DEXRON-VI Automatic Transmission Fluid, with no ATF capacity printed in either manual in scope - fill is by level procedure, not a chart figure. Trap carried from the catalog: DEXRON-III and CVT fluid do not apply. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [655,656,657,658,659,4730,4731,4732,4733,4734,4735,4736,4737,4738,4739,4740,4741,4742,4743,4744,4745,4746,4747,4748,4749,9303,9304,9305,9306,9307,9308,9309,9310,9311,9312,9313,9314,9315,9316,9317,9318,9319,9320,9321,9322]);
+], [655,656,657,658,659,4730,4731,4732,4733,4734,4735,4736,4737,4738,4739,4740,4741,4742,4743,4744,4745,4746,4747,4748,4749,9303,9304,9305,9306,9307,9308,9309,9310,9311,9312,9313,9314,9315,9316,9317,9318,9319,9320,9321,9322,54805,54806]);
