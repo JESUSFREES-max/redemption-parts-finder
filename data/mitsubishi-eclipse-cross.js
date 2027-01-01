@@ -522,5 +522,27 @@ rows: [
 { brand: 'Mitsubishi spec', part: 'SILKR7H8 (NGK) — gap .028 to .031 in (0.7 to 0.8 mm) — set of 4 — CARRIED from the live 2022–2025 layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Mitsubishi primary source read this run prints a plug type or gap, so neither is headlined as 2026-verified; the carry rests on MMNA\'s statement that the 2026 car carries over unchanged. CARRIED CONTEXT (labelled): this catalog\'s live 2022–2025 Eclipse Cross layer records from the Engine specifications in the 2023 Eclipse Cross manual — <b>NGK SILKR7H8</b>, gap <b>.028 to .031 in (0.7 to 0.8 mm)</b>, four per engine. The job quantity is a <b>set of 4</b> — a single plug is never the job. No Mitsubishi boxed number is printed in the manual and none is headlined here — confirm the boxed number by VIN at a Mitsubishi parts counter if you need the Mitsubishi-box version. <b>Trap:</b> any guide pairing a US Eclipse Cross with a non-turbo Mitsubishi plug is a copy-over error — the US car has only ever had this 1.5L turbo. Iridium plugs are preset at the factory; check the gap without levering on the fine center electrode, and buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
+},
+// Batch 2986: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2018-2025 Mitsubishi Eclipse Cross',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mitsubishi source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every US car in this scope takes ONE engine per this catalog\'s verified entries: the 1.5L Turbo 4B40 (Mitsubishi Genuine 0W-20 synthetic / ILSAC, 4.3 L total refill including filter and oil cooler, filter MZ690072, plugs NGK SILKR7H8 set of 4, gap 0.028-0.031 in). Trap carried from the catalog: a NEW drain-plug gasket is required at every oil change on this engine. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2986: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2018-2025 Mitsubishi Eclipse Cross',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mitsubishi source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: the Jatco CVT8 continuously variable transmission (F1CJC 2WD / W1CJC AWD) on Mitsubishi Genuine CVTF-J4 ONLY (bottle MZ320185) - the owner manual is absolute that a different fluid could damage the transmission. Capacities carried from the catalog: 7.8 L total, drain-and-fill takes less. Order by VIN and driveline (2WD vs AWD units differ); TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2149,2150,2151,2152,2153,2154,2155,2156,2234,2235,2236,2237,2238,2239,2240,2241,2242,2243,2244,2245,2246,2247,8789,8790,8791,8792,8793,8794,8795,8796,8797,8798,8799,8800,8801,8802,8803,8804,8805,8806,8807,8808,23495,23496,23497,23498,23499,23500,23501,23502,23503,23504]);
+], [2149,2150,2151,2152,2153,2154,2155,2156,2234,2235,2236,2237,2238,2239,2240,2241,2242,2243,2244,2245,2246,2247,8789,8790,8791,8792,8793,8794,8795,8796,8797,8798,8799,8800,8801,8802,8803,8804,8805,8806,8807,8808,23495,23496,23497,23498,23499,23500,23501,23502,23503,23504,54849,54850]);

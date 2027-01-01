@@ -837,5 +837,27 @@ rows: [
 { brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2636-2640). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 10-speed automatic only - units differ by RWD vs AWD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2982: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2020-2024 Lincoln Aviator',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every car in this scope takes ONE engine per this catalog\'s verified entries: the 3.0L EcoBoost (SAE 5W-30, 6.0 qt with filter, cartridge filter FL-2062-A / Ford FT4Z-6731-A). Traps carried from the catalog: FL-500-S is NOT this engine\'s filter despite secondary sites claiming it, and the Grand Touring PHEV figures in the same manuals (two coolant circuits) are a different powertrain, not this gas car. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2982: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2020-2024 Lincoln Aviator',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: the 10-speed automatic on MERCON ULV XT-12-QULV only (WSS-M2C949-A, 12.6 qt approximate dry fill; service refill is far less). Traps carried from the catalog: the 13.7 qt figure is the Grand Touring PHEV modular-hybrid transmission, and MERCON LV belongs in the transfer case, not this gearbox - ULV and LV do not substitute. Order by VIN and driveline; TCM programming / shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1727,1728,1729,1730,1731,1732,1733,1734,10004,10005,10006,10007,10008,10009,10010,10011,10012,10013,10014,10015,10016,10017,10018,10019,10020,10021,10022,10023,10024,10025,16230,16231,16232,16233,16234,16235,16236,16237,16238,16239,16240,16241,16242,16243,16244,16245,16246,16247,16248,16249,16250,16251,16252,16253,16254,16255,16256,16257,16258,16259,16260,16261,16262,16263,16264,16265,16266,16267,16268,16269,23395,23396,23397,23398,23399,23400,23401,23402,23403,23404,54159,54160]);
+], [1727,1728,1729,1730,1731,1732,1733,1734,10004,10005,10006,10007,10008,10009,10010,10011,10012,10013,10014,10015,10016,10017,10018,10019,10020,10021,10022,10023,10024,10025,16230,16231,16232,16233,16234,16235,16236,16237,16238,16239,16240,16241,16242,16243,16244,16245,16246,16247,16248,16249,16250,16251,16252,16253,16254,16255,16256,16257,16258,16259,16260,16261,16262,16263,16264,16265,16266,16267,16268,16269,23395,23396,23397,23398,23399,23400,23401,23402,23403,23404,54159,54160,54841,54842]);

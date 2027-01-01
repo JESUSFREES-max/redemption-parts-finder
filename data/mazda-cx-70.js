@@ -474,5 +474,27 @@ rows: [
 { brand: 'Mazda spec', part: 'LED headlights with auto-leveling, LED daytime running lamps and LED taillights — lamp unit numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Verified equipment for 2026 in Mazda\'s own sources read first-hand this run: the Newsroom release (Oct. 7, 2025) lists standard <b>automatic on/off LED headlights with auto-leveling, LED daytime running lamps and LED taillights</b> on the 3.3 Turbo Preferred and the PHEV SC alike, and the 2026 Specification Deck\'s product summaries repeat LED headlights / DRL / taillights across the lineup (Turbo S cars add Signature headlamps and Adaptive Front-lighting). HELD on numbers: no 2026 primary source read this run prints a lamp-unit part number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer records the manual\'s rule that the LED bulb cannot be replaced as a single unit — a failed lamp means the lamp UNIT, sourced by VIN. Do not order halogen or LED \'bulb upgrades\' sold against generic CX-70 fitments. Grey rows are placeholders only.'
+},
+// Batch 2985: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Mazda CX-70',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick spans TWO powertrains per this catalog\'s verified entries, and they do not substitute: the 3.3L Turbo inline-six e-SKYACTIV G (SAE 0W-20, 6.3 US qt with filter, filter SH01-14-302A, plugs H302-18-110 set of 6) and the 2.5L PHEV four (SAE 0W-20, 4.8 US qt with filter, filter 1WPY-14-302, plugs PE5R-18-110-A set of 4). Trap carried from the catalog: the six\'s 6.3 qt fill would badly overfill the PHEV four. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2985: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Mazda CX-70',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: an 8-speed automatic on Mazda Original Oil ATF-A7 on BOTH powertrains, but at different capacities - 9.0 US qt on the 3.3L Turbo vs 7.7 US qt on the PHEV - so the units are powertrain-split even though the fluid is shared. CRITICAL trap carried from the catalog: ATF-A7 is RED and the older ATF-FZ is BLUE, with NO interchangeability between them, and no universal ATF substitutes. Order by VIN and powertrain; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [879,880,881,1995,1997,2000,2001,6075,6076,6077,6078,6079,6080,6081,6082,6083,6084,6085,6086,6087,6088,6089,6090,6091,6092,6093,6094,23225,23226,23227,23228,23229,23230,23231,23232,23233,23234,23235,23236,23237,23238,23239,23240,23241,23242,23243,23244]);
+], [879,880,881,1995,1997,2000,2001,6075,6076,6077,6078,6079,6080,6081,6082,6083,6084,6085,6086,6087,6088,6089,6090,6091,6092,6093,6094,23225,23226,23227,23228,23229,23230,23231,23232,23233,23234,23235,23236,23237,23238,23239,23240,23241,23242,23243,23244,54847,54848]);

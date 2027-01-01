@@ -1362,5 +1362,49 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified 2026 entries: the gas cars take the SKYACTIV-Drive 6-speed automatic on ATF FZ (the 2026 book\'s ATF A7/FZ conflict is printed in this catalog - verify by VIN/MGSS before filling), while the Hybrid takes a Toyota-pattern eCVT transaxle on ATF WS JWS3324 - two different units with two different fluids, never interchangeable. AWD is standard across this pick; order by the VIN and the powertrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install on the gas unit. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2983: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2025 Mazda CX-50',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This scope spans the SKYACTIV-G engines per this catalog\'s verified entries, and they do not substitute: the 2.5L non-turbo (SAE 0W-20, 4.8 qt with filter) and the 2.5L Turbo (SAE 5W-30, 5.1 qt with filter, plugs PY8V-18-110 set of 4). Traps carried from the catalog: the turbo takes 5W-30, NOT the non-turbo\'s 0W-20, and the 2025 Hybrid (0W-16) is a different powertrain. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2983: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023-2025 Mazda CX-50',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: a 6-speed SKYACTIV-Drive automatic. Fluid split carried from the catalog: 2023-2024 cars take ATF FZ on both engines; for 2025 the non-turbo switched to ATF A7 while the turbo still takes ATF FZ - A7 and FZ are NOT interchangeable, and the fluid follows the engine and year, never the nameplate. Order by VIN and engine; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2984: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-50', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Mazda CX-50',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This 2025 pick spans THREE powertrains per this catalog\'s verified entries, and they do not substitute: the 2.5L non-turbo (plugs P5SP-18-110 set of 4, filter PE01-14-302B), the 2.5L Turbo, and the 2.5L Hybrid (plugs CWA1-18-110 / DENSO FC16HR-Q8, filter CWA1-14-302 - a Toyota-pattern filter). Traps carried from the catalog: do NOT back-apply the 2025 non-turbo plug to 2023-2024 cars (PE5R-18-110), and the gas PE01 filter family does NOT fit the Hybrid. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2984: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-50', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Mazda CX-50',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2982-2986). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries: the gas cars take an automatic transaxle with a fluid split by engine - ATF A7 on the 2.5L non-turbo (7.5 L) and ATF FZ on the 2.5L Turbo (8.0 L); A7 and FZ are NOT interchangeable. The Hybrid takes its own transaxle, a different unit - do not quote gas-car assemblies or fluids for it. Order by VIN and powertrain; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [665,666,667,668,2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,2232,2233,5228,5229,5230,5231,5232,5233,5234,5235,5236,5237,5238,5239,5240,5241,5242,5243,5244,5245,7519,7520,7521,7522,7523,7524,7525,7526,7527,7528,7529,7530,7531,7532,7533,7534,7535,7536,7537,7538,14237,14238,14239,14240,14241,14242,14243,14244,14245,14246,14247,14248,14249,14250,14251,14252,14253,14254,14255,14256,14257,14258,14259,14260,14261,14262,14263,14264,14265,14266,14267,14268,14269,14270,14271,16692,16693,16694,16695,16696,16697,16698,16699,16700,16701,16702,16703,16704,16705,16706,16707,16708,16709,16710,16711,16712,16713,16714,16715,16716,16717,16718,16719,16720,16721,16722,16723,16724,16725,16726,16727,16728,16729,16730,16731,16732,16733,54735,54736]);
+], [665,666,667,668,2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,2232,2233,5228,5229,5230,5231,5232,5233,5234,5235,5236,5237,5238,5239,5240,5241,5242,5243,5244,5245,7519,7520,7521,7522,7523,7524,7525,7526,7527,7528,7529,7530,7531,7532,7533,7534,7535,7536,7537,7538,14237,14238,14239,14240,14241,14242,14243,14244,14245,14246,14247,14248,14249,14250,14251,14252,14253,14254,14255,14256,14257,14258,14259,14260,14261,14262,14263,14264,14265,14266,14267,14268,14269,14270,14271,16692,16693,16694,16695,16696,16697,16698,16699,16700,16701,16702,16703,16704,16705,16706,16707,16708,16709,16710,16711,16712,16713,16714,16715,16716,16717,16718,16719,16720,16721,16722,16723,16724,16725,16726,16727,16728,16729,16730,16731,16732,16733,54735,54736,54843,54844,54845,54846]);
