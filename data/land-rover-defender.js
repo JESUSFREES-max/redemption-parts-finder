@@ -580,5 +580,27 @@ rows: [
 { brand: 'Land Rover spec', part: 'Spark plugs (set of 4, 2.0L I4 / set of 6, 3.0L I6 / set of 8, V8 cars) — numbers HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number for any engine, and the V8 / OCTA plug numbers were HELD in this catalog\'s live 2025 layer too, so none is headlined — the job quantities (set of 4 / 6 / 8 by engine) are the only headline, because a single plug or a four-pack on an eight-cylinder car is never the job. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium plug as NGK <b>SILZKAR8G7Y (93710)</b> / Land Rover <b>LR091617</b>, factory gap 0.7 mm, for both Ingenium petrol engines — set of 4 for the 2.0L P300 (90/110), set of 6 for the P400 AND for the six-cylinder Defender 130 P300 despite its badge. That plug is NOT asserted for either V8, and the 5.0L and 4.4L engines are unrelated designs — do not assume they share a plug either. Counterfeit floor is checked on seller/listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2889: Land Rover Defender 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Land Rover Defender',
+oemBrand: 'Land Rover (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Land Rover (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Land Rover source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2887-2891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This single-year pick spans the 90, 110 and 130 bodies and FIVE gasoline powertrains, per this catalog\'s verified engine-specifications entries: P300 2.0L turbo I4 (296 hp / 295 lb-ft, 90/110), the Defender 130\'s P300 which is a 3.0L Ingenium I6 in a 296 hp / 374 lb-ft tune (NOT the 2.0L four), P400 3.0L Ingenium I6 MHEV (395 hp / 406 lb-ft), the 5.0L supercharged V8 in P500 (493 hp / 450 lb-ft) and P525 (518 hp / 461 lb-ft) tunes, and the OCTA\'s P635 4.4L twin-turbo V8 MHEV (626 hp / 553 lb-ft, 110 only). None of these engines interchange across families, and the two P300s do not interchange with each other. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2889: Land Rover Defender 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Land Rover Defender',
+oemBrand: 'Land Rover (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Land Rover (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Land Rover source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2887-2891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type every version of this pick actually takes, per this catalog\'s verified fluid entry: the ZF 8HP 8-speed automatic (ZF LifeguardFluid 8, Land Rover LR023288). No manual is offered. The twin-speed transfer box is separate from this entry and takes its own fluid. Order by the body, engine and drivetrain actually fitted, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2671,2672,2673,2674,2675,2676,2677,2678,2679,2680,15659,15660,15661,15662,15663,15664,15665,15666,15667,15668,15669,15670,15671,15672,15673,15674,15675,15676,15677,15678,15679,15680,15681,15682,15683,15684,15685,15686,15687,15688,15689,15690,15691,15692,15693,15694,15695,23375,23376,23377,23378,23379,23380,23381,23382,23383,23384]);
+], [2671,2672,2673,2674,2675,2676,2677,2678,2679,2680,15659,15660,15661,15662,15663,15664,15665,15666,15667,15668,15669,15670,15671,15672,15673,15674,15675,15676,15677,15678,15679,15680,15681,15682,15683,15684,15685,15686,15687,15688,15689,15690,15691,15692,15693,15694,15695,23375,23376,23377,23378,23379,23380,23381,23382,23383,23384,54655,54656]);
