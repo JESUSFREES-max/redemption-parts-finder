@@ -342,5 +342,27 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90919-A1008 (NGK DILZKAR8E7H) (set of 4) — CARRIED from the live 2025 Hybrid MAX layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Toyota primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, confirmed a 4-cylinder in the 2026 EPA page and the 2026 Newsroom release; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live 2025 Grand Highlander Hybrid MAX spark-plug entry records the plug verified from the 2025 hybrid manual\'s Ignition table — <b>NGK DILZKAR8E7H</b>, iridium, gap <b>0.03 in (0.7 mm), do NOT adjust</b> — with Toyota\'s Fast Moving Parts chart pairing it with Toyota-box <b>90919-A1008</b> for the T24A Grand Highlander; the turbo plug interval on this engine family is about 40,000 miles. <b>Warning:</b> the 2.5L hybrid\'s DENSO FC16HR-Q8 / 90919-01289 (gap 0.8 mm) does NOT fit the MAX — the two plug families never cross, and DENSO makes no OE plug for this engine. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2958: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Toyota Grand Highlander Hybrid MAX',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the Hybrid MAX 2.4L turbo T24A-FTS hybrid, per this catalog\'s verified 2025 manual entries (pp.572-574): ILSAC GF-6A SAE 0W-20, 5.6 US qt (5.3 L) with filter, plugs Toyota 90919-A1008 = NGK DILZKAR8E7H, set of 4, gap 0.7 mm. Trap carried from the catalog: the 2.5L Hybrid in the same book is 0W-8 at 4.5 qt with different plugs - a different assembly. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2958: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Toyota Grand Highlander Hybrid MAX',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries (manual p.575): a Direct Shift 6-speed automatic hybrid front unit on Toyota Genuine ATF WS, 6.8 US qt (6.4 L) reference. Verified boundary: the REAR unit takes Toyota Genuine e-Transaxle Fluid TE (the 2.5L Hybrid pages give the rear split) - do not present the front fill as the rear fill or the reverse. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [6508,6509,6510,6511,6512,6513,6514,6515,6516,6517,6518,6519,6520,6521,6522,6523,6524,6525,6526,15284,15285,15286,15287,15288,23801,23802,23803,23804,23805,23806,23807,23808,23809,23810]);
+], [6508,6509,6510,6511,6512,6513,6514,6515,6516,6517,6518,6519,6520,6521,6522,6523,6524,6525,6526,15284,15285,15286,15287,15288,23801,23802,23803,23804,23805,23806,23807,23808,23809,23810,54793,54794]);

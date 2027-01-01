@@ -676,5 +676,27 @@ rows: [
 { brand: 'Genuine VW/Audi', part: 'Brake master cylinder (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-master-cylinder entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a master-cylinder number to the 2025 car</b>, so none is printed rather than borrowed. Confirm by VIN whether the cylinder is serviced alone or with its reservoir, and match the bore, ports and reservoir shape to the unit removed — do not borrow a GTI or Mk7 number. A master-cylinder replacement is followed by a complete brake-system bleed in the maker’s sequence. Grey rows are placeholders only.',
+},
+// Batch 2961: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Volkswagen Golf R',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volkswagen source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the Mk8 Golf R 2.0L EA888 evo4 turbo, per this catalog\'s carried 2022-2024 layer (labelled carried, not 2025-verified): VW 504 00 / 507 00 SAE 0W-30, 5.7 L (6.0 qt) with filter, cartridge filter VW 06L115562B. Held honestly in this catalog: the US spark-plug number is HELD for this car family, so no plug number is printed here rather than guessed. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2961: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Volkswagen Golf R',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Volkswagen source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entry: every 2025 US Golf R has the 7-speed DSG dual-clutch automatic (DQ381, gearbox code 0GC) - no manual assembly is offered on this pick. Fluid carried honestly from the 2022-2024 layer: VW G 055 529 A2, drain-and-fill about 5.2-5.5 L, labelled carried, never 2025-verified. Order by VIN; DSG mechatronic programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1502,1503,1504,4570,4571,4572,4573,4574,4575,5086,5087,5088,5089,5090,5091,5092,5093,5094,5095,5096,5097,5098,23851,23852,23853,23854,23855,23856,23857,23858,23859,23860,24971,24972,24973,24974,24975,24976,24977,24978,24979,24980,25176,25177,25178,25179,25210,25211,25212,25213,25214,25240,25241,25242,25243,25244]);
+], [1502,1503,1504,4570,4571,4572,4573,4574,4575,5086,5087,5088,5089,5090,5091,5092,5093,5094,5095,5096,5097,5098,23851,23852,23853,23854,23855,23856,23857,23858,23859,23860,24971,24972,24973,24974,24975,24976,24977,24978,24979,24980,25176,25177,25178,25179,25210,25211,25212,25213,25214,25240,25241,25242,25243,25244,54799,54800]);

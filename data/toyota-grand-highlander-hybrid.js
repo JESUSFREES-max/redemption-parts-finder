@@ -861,5 +861,27 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90919-01289 (DENSO FC16HR-Q8) (set of 4) — CARRIED from the live 2025 Hybrid layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Toyota primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, confirmed a 4-cylinder in both 2026 EPA pages; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live Grand Highlander Hybrid spark-plug entries record the plug verified from the hybrid owner\'s manuals — <b>DENSO FC16HR-Q8</b>, iridium, gap <b>0.03 in (0.8 mm), do NOT adjust</b> — with Toyota\'s Fast Moving Parts chart pairing it with Toyota-box <b>90919-01289</b> for this exact car. <b>Warning:</b> the gas and Hybrid MAX turbo cars\' NGK DILZKAR8E7H / 90919-A1008 does NOT fit the hybrid — the two plug families never cross. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2959: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Grand Highlander Hybrid', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024 Toyota Grand Highlander Hybrid',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the 2.5L Hybrid A25A-FXS, per this catalog\'s verified 2024 manual entries: JASO GLV-1 SAE 0W-8, 4.5 qt with filter, plugs Toyota 90919-01289 = DENSO FC16HR-Q8, set of 4, gap 0.8 mm. Traps carried from the catalog: the gas Grand Highlander takes 0W-20 / 5.6 qt and the Hybrid MAX turbo plugs do NOT fit this hybrid. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2959: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Grand Highlander Hybrid', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024 Toyota Grand Highlander Hybrid',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a hybrid transaxle (eCVT-type) paired with the A25A-FXS, per this catalog\'s verified 2024 entries (manual p.573): Toyota Genuine ATF WS, 4.6 qt (4.4 L) reference; the AWD rear differential / rear electric motor unit also takes ATF WS, 1.8 qt. Trap carried from the catalog: the Hybrid MAX front unit is 6.8 qt and its rear takes e-Transaxle Fluid TE - neither line belongs to this car. Order by VIN; hybrid transaxle programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [613,614,615,616,4532,4533,4534,4535,4536,4537,4538,4539,4540,4541,4542,4543,11413,11414,11415,11416,11417,11418,11419,11420,11421,11422,11423,11424,11425,11426,11427,11428,11429,11430,11431,11432,11433,11434,11435,11436,15272,15273,15274,15275,15276,15277,15278,15279,15280,15281,15282,15283,23685,23686,23687,23688,23689,23690,23691,23692,23693,23694]);
+], [613,614,615,616,4532,4533,4534,4535,4536,4537,4538,4539,4540,4541,4542,4543,11413,11414,11415,11416,11417,11418,11419,11420,11421,11422,11423,11424,11425,11426,11427,11428,11429,11430,11431,11432,11433,11434,11435,11436,15272,15273,15274,15275,15276,15277,15278,15279,15280,15281,15282,15283,23685,23686,23687,23688,23689,23690,23691,23692,23693,23694,54795,54796]);

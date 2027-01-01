@@ -627,5 +627,27 @@ rows: [
 { brand: 'Toyota spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual pp.323-324: check the gauge holes, refill below second hole from bottom (LOW) on US cars; Canada cars add when a washer does not work or warning appears. <b>No soapy water or engine antifreeze</b> — streaking and pump damage; dilute per freezing temperatures on the bottle label, and do not add with engine hot/running because washer fluid contains alcohol. No intercooler-spray reservoir or procedure was found in manual pages read, so none is claimed. Capacity/pump HELD. Grey rows.'
+},
+// Batch 2957: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'GR Corolla', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026 Toyota GR Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the GR Corolla G16E-GTS 1.6L inline-three turbo, per this catalog\'s verified 2026 manual entries (p.406-407): ILSAC GF-6A SAE 0W-20, 4.5 qt (4.3 L) with filter, NGK DILKAR8U7G iridium plugs, gap 0.027 in (0.7 mm), set of 3 - not 4. Trap carried from the catalog: regular Corolla and hybrid Corolla oils (0W-16 / 0W-8) and plug counts do not apply to this car. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2957: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'GR Corolla', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026 Toyota GR Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type splits on this car, per this catalog\'s verified entries: the 6-speed manual takes Toyota Genuine MT Gear Oil LV GL-4 75W only (2.1 qt with LSD, 2.2 qt without - GL-5 attacks the brass synchros), while the 8-speed automatic takes Toyota Genuine ATF WS, 7.8 qt (7.4 L) total reference (manual p.408, dealer-level procedure). The manual and automatic assemblies do not substitute. Order by VIN and the transmission actually fitted; programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1484,1485,1486,1487,4466,4467,4468,4469,4470,4471,4472,4473,4474,4475,5080,5081,5082,5083,5084,5085,11507,11508,11509,11510,11511,11512,11513,11514,11515,11516,11517,11518,11519,11520,11521,11522,11523,11524,11525,11526,11527,11528,11529,11530]);
+], [1484,1485,1486,1487,4466,4467,4468,4469,4470,4471,4472,4473,4474,4475,5080,5081,5082,5083,5084,5085,11507,11508,11509,11510,11511,11512,11513,11514,11515,11516,11517,11518,11519,11520,11521,11522,11523,11524,11525,11526,11527,11528,11529,11530,54791,54792]);
