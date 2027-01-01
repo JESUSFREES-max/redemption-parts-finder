@@ -430,5 +430,27 @@ rows: [
 { brand: 'Ford spec', part: 'Fuel (87 min / 91+ recommended)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2019 Ford manual gasoline section (p.138): <b>87 (R+M)/2 minimum, premium 91 or higher recommended for best overall performance, no diesel, methanol, MMT, leaded fuel, or fuel containing more than 15% ethanol or E85</b>. The E85 section (pp.136–137) is for yellow-identifier Flex Fuel cars only and does not make the SHO an E85 car. No verified specific listing — grey rows.'
+},
+// Batch 2923: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2013-2019 Ford Taurus',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2922-2926). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick spans engines verified at both ends of the run in this catalog: the 3.5L V6 (SAE 5W-20, 6.0 qt with filter, WSS-M2C945-A in the 2013 book / WSS-M2C945-B1 in the 2019 book) and the twin-turbo 3.5L EcoBoost SHO (SAE 5W-30, 6.0 qt with filter, WSS-M2C946-A in the 2013 book) - same capacity, different grade and a turbocharged assembly that shares nothing with the naturally aspirated V6; neither substitutes for the other. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2923: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+title: 'Transmission Assembly (Complete) \u2014 2013-2019 Ford Taurus',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2922-2926). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified manual entries at both ends of the run: an automatic only on MERCON LV ATF XT-10-QLV only (WSS-M2C938-A in the 2019 book) - the manuals warn that transmissions requiring MERCON LV should only use MERCON LV, and dry-fill capacity splits by gearbox code, so unit variants behind this pick are never assumed interchangeable. FWD and AWD units differ; order by the VIN and drivetrain actually fitted, and TCM programming / shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [4990,4991,4992,4993,4994,4995,4996,4997,4998,4999,5000,5001,5002,5003,5004,5005,5006,5007,5008,5009,5010,5011,9383,9384,9385,9386,9387,9388,9389,9390,9391,9392,9393,9394,9395,9396,9397,9398,9399,9400,9401,9402]);
+], [4990,4991,4992,4993,4994,4995,4996,4997,4998,4999,5000,5001,5002,5003,5004,5005,5006,5007,5008,5009,5010,5011,9383,9384,9385,9386,9387,9388,9389,9390,9391,9392,9393,9394,9395,9396,9397,9398,9399,9400,9401,9402,54723,54724]);

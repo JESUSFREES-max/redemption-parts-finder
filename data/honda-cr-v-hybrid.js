@@ -431,5 +431,27 @@ rows: [
 { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Honda or coil-maker (NGK / Denso / Hitachi) number for the CR-V Hybrid\'s ignition coil was verified from a primary catalog source this pass, so none is printed — a retailer lead for a Hybrid coil exists but was not confirmed by Honda or a maker catalog, and a verified plug does not verify its coil. <b>Verified context:</b> coil-on-plug, one per cylinder, <b>four total</b>, firing the verified NGK DILZKAR7G11Y plugs (Honda 12290-6MA-J01 — see the spark-plugs entry) at Maintenance Minder sub item 4 for the plugs. Diagnose a misfire by swapping the suspect coil to another cylinder and watching whether the code follows it before ordering a set. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+// Batch 2924: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Honda', model: 'CR-V Hybrid', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2025 Honda CR-V Hybrid',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2922-2926). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE engine, per this catalog\'s verified Honda specifications entries: the 2.0L Atkinson-cycle DOHC I-4 (1,993 cc) of the two-motor hybrid system (Honda Genuine 0W-20, 4.2 US qt with filter; NGK DILZKAR7G11Y plugs; 204 hp combined system output) - it is NOT the gas CR-V\'s 1.5L turbo (different oil capacity, 3.7 qt), and the gas assembly never substitutes here. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2924: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'CR-V Hybrid', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023-2025 Honda CR-V Hybrid',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2922-2926). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified Honda specifications entries: Honda\'s two-motor Direct Drive Unit (marketed as e-CVT) on Honda HEVF-Type 1 only - change 2.5 US qt 2WD / 3.0 US qt AWD. Critical trap stated in this catalog: this is NOT the gas car\'s HCF-2 belt-CVT fluid and NOT DW-1 ATF, and the hybrid does not have the gas car\'s belt CVT - the units and their fluids are never interchangeable. 2WD and AWD units differ; order by the VIN and drivetrain actually fitted. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [617,618,619,620,4359,4360,4361,4362,5520,5521,5522,5523,5524,5525,5526,5527,5528,5529,8420,8421,8422,8423,8424,8425,8426,8427,8428,8429,8430,8431,8432,8433,8434,8435,8436,8437,8438,8439,8440,8441]);
+], [617,618,619,620,4359,4360,4361,4362,5520,5521,5522,5523,5524,5525,5526,5527,5528,5529,8420,8421,8422,8423,8424,8425,8426,8427,8428,8429,8430,8431,8432,8433,8434,8435,8436,8437,8438,8439,8440,8441,54725,54726]);
