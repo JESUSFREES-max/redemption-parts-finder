@@ -430,5 +430,27 @@ rows: [
 { brand: 'Fiat / Mopar spec', part: 'Wiper blades (sizes + part numbers held) — sizes HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints blade lengths or part numbers, so none is headlined. The live layer held sizes and numbers for 2024-2025 as well; what it records from the 2024 Owner\'s Manual, as context only, is that the car has <b>front wipers AND a rear wiper</b> — the front blade releases with a <b>locking button</b> on the arm, and the rear blade\'s arm is held by a nut under a pivot cap. Wiper-size aggregator figures are NOT printed here as fact — <b>measure the blades coming off the car before ordering</b>. Grey rows are placeholders only.'
+},
+// Batch 2943: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Fiat', model: '500e', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024 Fiat 500e',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit.'
+},
+// Batch 2943: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Fiat', model: '500e', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024 Fiat 500e',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: there is no conventional transmission - the front-drive car runs a single-speed Electric Drive Module (EDM) on Mopar SAE 75W-70, API GL-4, spec 9.55550-MZ14, capacity 0.67 litres (0.18 US gal). Routine fluid and filter changes are NOT required under normal conditions per the manual - change only if contaminated or the unit is disassembled. Order by VIN; drive-unit programming and relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3234,3235,3236,3237,3238,3239,3240,3241,3242,11245,11246,11247,11248,11249,11250,11251,11252,11253,11254,11255,11256,11257,11258,11259,11260,11261,11262,11263,11264,11265,11266,11267,11268,24341,24342,24343,24344,24345,24346,24347,24348,24349,24350]);
+], [3234,3235,3236,3237,3238,3239,3240,3241,3242,11245,11246,11247,11248,11249,11250,11251,11252,11253,11254,11255,11256,11257,11258,11259,11260,11261,11262,11263,11264,11265,11266,11267,11268,24341,24342,24343,24344,24345,24346,24347,24348,24349,24350,54763,54764]);

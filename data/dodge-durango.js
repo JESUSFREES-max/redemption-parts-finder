@@ -1039,5 +1039,27 @@ rows: [
 { brand: 'Mopar spec', part: 'Cabin air filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2026 maintenance guidance (manual maintenance plans, Elgin CDJR transcription with page cites, read this run) keeps <b>cabin air filter replacement every 12,000 miles</b> — the same interval Batch 717 verified in the 2025 book (behind the glove box, arrow toward floor). Number HELD (no number printed either year). Grey rows.'
+},
+// Batch 2942: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Durango', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Dodge Durango',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes THREE engines, per this catalog\'s verified 2025 manual entries (25_WD_OM_EN_E2): the 3.6L and 5.7L (Mopar SAE 0W-20 full synthetic MS-6395; 6 qt and 7 qt with filter) and the SRT 6.2L supercharged (Mopar SAE 0W-40 full synthetic MS-12633; 8.3 qt with filter). Trap carried from the catalog: there is NO 6.4L in the 2025 book, so no SRT 392 assembly or figure carries into this pick. Three different assemblies; none substitutes for another. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2942: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Durango', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Dodge Durango',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries: the 8-speed automatic on Mopar ZF 8 & 9 Speed ATF ONLY (manual pp.333-334, non-SRT and SRT alike) - ATF+4 is the transfer case fluid next door, not this gearbox, and the same fluid line does not prove units interchange. No capacity or level temperature is printed in the tables read, so none is borrowed. RWD and AWD units differ, and the SRT takes a single-speed transfer case; order by the VIN and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [372,373,374,375,3631,3632,3633,3634,3635,3636,3637,3638,3639,3640,3641,8647,8648,8649,8650,8651,8652,8653,8654,8655,8656,8657,8658,8659,8660,8661,8662,8663,8664,8665,8666,11987,11988,11989,11990,11991,11992,11993,11994,11995,11996,11997,11998,11999,12000,12001,12002,12003,12004,12005,12006,12007,12008,12009,12010,21967,21968,21969,21970,21971,21972,21973,21974,21975,21976,21977,21978,21979,21980,21981,21982,21983,21984,21985,21986,21987,21988,21989,21990,21991,21992,21993,21994,21995,21996,21997,21998,21999,22000,22001,22002,22003,22004,22005,22006]);
+], [372,373,374,375,3631,3632,3633,3634,3635,3636,3637,3638,3639,3640,3641,8647,8648,8649,8650,8651,8652,8653,8654,8655,8656,8657,8658,8659,8660,8661,8662,8663,8664,8665,8666,11987,11988,11989,11990,11991,11992,11993,11994,11995,11996,11997,11998,11999,12000,12001,12002,12003,12004,12005,12006,12007,12008,12009,12010,21967,21968,21969,21970,21971,21972,21973,21974,21975,21976,21977,21978,21979,21980,21981,21982,21983,21984,21985,21986,21987,21988,21989,21990,21991,21992,21993,21994,21995,21996,21997,21998,21999,22000,22001,22002,22003,22004,22005,22006,54761,54762]);

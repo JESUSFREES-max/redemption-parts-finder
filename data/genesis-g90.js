@@ -440,5 +440,27 @@ rows: [
 { brand: 'Genesis spec', part: 'CR2032 (lithium) — CARRIED from the live 2026 G90 layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED — labelled honestly, not 2023–2025 verification. SOURCE LAYER: the live 2026 G90 layer ABOVE this gap (same generation), whose manual text specifies smart key battery type <b>CR2032</b>. The previous generation\'s live 2017–2022 G90 entry independently names CR2032 as well — noted as agreement, but this figure is carried from THIS generation\'s layer. No 2023–2025 Genesis primary source read this run prints a fob battery type. Digital/card key hardware is separate and is not fixed by a CR2032 by assumption. Fob numbers held, as in the live layers. Grey rows.'
+},
+// Batch 2945: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026 Genesis G90',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis/Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO powertrains on one manual line, per this catalog\'s verified 2026 entries: the 3.5L T-GDI and the 3.5L T-GDI 48 V MHEV (both SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6; 7.4 US qt with filter) - the MHEV adds the 48-volt hardware and a larger coolant capacity (11.58 qt vs 10.4 qt), so the assemblies are NOT interchangeable even though the oil line is shared. Order by the VIN and the powertrain actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2945: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026 Genesis G90',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis/Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2026 entries: the 8-speed automatic on GS ATF SP-IV-RR, 9.7 US qt total - SP-IV-RR, not plain SP-IV or SP4-M by assumption; severe service replaces the fluid every 60,000 miles. AWD cars add a transfer case on SHELL TF0870B in two small volumes (gear/clutch 0.42 L + actuator 0.27 L) - NOT the G80\'s FUCHS fluid. RWD and AWD units differ; order by the VIN and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2436,2437,2438,2439,2440,2441,2442,2443,2444,2445,11682,11683,11684,11685,11686,11687,11688,11689,11690,11691,11692,11693,11694,11695,11696,11697,11698,11699,11700,11701,11702,11703,11704,11705,24481,24482,24483,24484,24485,24486,24487,24488,24489,24490]);
+], [2436,2437,2438,2439,2440,2441,2442,2443,2444,2445,11682,11683,11684,11685,11686,11687,11688,11689,11690,11691,11692,11693,11694,11695,11696,11697,11698,11699,11700,11701,11702,11703,11704,11705,24481,24482,24483,24484,24485,24486,24487,24488,24489,24490,54767,54768]);

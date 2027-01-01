@@ -330,5 +330,27 @@ rows: [
 { brand: 'GM spec', part: 'Gas struts (by VIN)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2026 manual pp.319-320: visually inspect gas struts for wear/cracks/damage, check hood/trunk/liftgate held open with enough force, do not operate if failing, no tape/hanging objects, do not push/pull struts. Shared Pickup/SUV wording — Pickup has no SUV swing gate assumed; hood vs other struts, length/force/numbers HELD, and no 100,000-mi replacement line was in the 2026 schedule read. Grey rows.'
+},
+// Batch 2946: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'GMC', model: 'Hummer EV Pickup', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026 GMC Hummer EV Pickup',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s single-speed drive unit.'
+},
+// Batch 2946: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'GMC', model: 'Hummer EV Pickup', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026 GMC Hummer EV Pickup',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2942-2946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes, per this catalog\'s verified 2026 entries: there is no conventional transmission - the truck runs electric drive units on DEXRON ULV Automatic Transmission Fluid ONLY (2026 manual fluids p.387; severe-service drive-unit fluid change every 45,000 miles). DEXRON ULV is NOT generic DEXRON VI. Front and rear units do NOT interchange, and front/rear capacities are HELD in this catalog - not borrowed from Silverado EV, Sierra EV or Lyriq. Order by the unit actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3071,3072,3073,3074,3075,3076,3077,3078,3079,11029,11030,11031,11032,11033,11034,11035,11036,11037,11038,11039,11040,11041,11042,11043,11044,11045,11046,11047,11048,11049,11050,11051,11052]);
+], [3071,3072,3073,3074,3075,3076,3077,3078,3079,11029,11030,11031,11032,11033,11034,11035,11036,11037,11038,11039,11040,11041,11042,11043,11044,11045,11046,11047,11048,11049,11050,11051,11052,54769,54770]);
