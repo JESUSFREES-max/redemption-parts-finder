@@ -430,5 +430,27 @@ rows: [
 { brand: 'Lexus spec', part: 'Spark plugs (set of 8) — number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity (<b>set of 8</b>, one per cylinder) is the only headline, because a single plug is never the job. The earlier-year number is named here only as a do-not-carry warning: <b>DENSO FK20HBR-J8, gap 0.031 in. (0.8 mm)</b> is verified in this catalog for the LC 500 up to 2025 ONLY (live layer, from the LC manuals\' Ignition system specification, with the NOTICE to use only iridium-tipped plugs and not adjust the gap) — it is not asserted for 2026 until a 2026 book is read. <b>Trap in the same table:</b> the LC 500h hybrid takes DENSO FK20HBR8 (no \'-J\'), a different plug for a different car; do not cross them, and do not borrow a plug verified for another 2UR-GSE car. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2952: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lexus LC 500',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the LC 500 5.0L V8, per this catalog\'s verified 2025 manual entries (p.441): ILSAC GF-6A SAE 5W-30, 9.1 qt (8.6 L) with filter, DENSO FK20HBR-J8 plugs, gap 0.031 in (0.8 mm), iridium only, set of 8. Trap carried from the catalog: the LC 500h hybrid takes 0W-20 at 6.0 qt and the different FK20HBR8 plug - a different assembly. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2952: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lexus LC 500',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries (manual p.444): an automatic on Toyota Genuine ATF WS, total reference capacity 9.3 qt (8.8 L) without the air-cooled fluid cooler or 9.5 qt (9.0 L) with it - which cooler the car has NEEDS CONFIRMATION, and either figure is total reference, not a drain-and-fill amount. The hybrid transmission figure in the same book is not this car. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3513,3514,3515,3516,3517,3518,3519,3520,3521,11847,11848,11849,11850,11851,11852,11853,11854,11855,11856,11857,11858,11859,11860,11861,11862,11863,11864,11865,11866,11867,11868,11869,11870,23465,23466,23467,23468,23469,23470,23471,23472,23473,23474]);
+], [3513,3514,3515,3516,3517,3518,3519,3520,3521,11847,11848,11849,11850,11851,11852,11853,11854,11855,11856,11857,11858,11859,11860,11861,11862,11863,11864,11865,11866,11867,11868,11869,11870,23465,23466,23467,23468,23469,23470,23471,23472,23473,23474,54781,54782]);

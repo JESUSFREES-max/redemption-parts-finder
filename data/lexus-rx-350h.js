@@ -419,5 +419,27 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90919-01289 (set of 4) — CARRIED from the live 2023-2025 RX 350h layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Lexus primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, verified as 4 cyl / 2.5 L in both the 2026 Newsroom release and the EPA 2026 listing; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live 2023-2025 RX 350h spark-plug entry records <b>90919-01289</b> = DENSO <b>FC16HR-Q8</b> (stock <b>3524</b>), M12 thread, factory gap <b>0.8 mm</b> (0.031 in) — do not adjust — verified FOR THE RX 350h BY NAME: DENSO\'s own catalog ties FC16HR-Q8 to engine <b>A25A-FXS</b>, this hybrid\'s exact engine code, and NAPA\'s DENSO 3524 page names the Lexus RX 350h 2023; NGK cross of the same OE number: <b>DILKAR6T8 (96210)</b>. <b>Interval conflict disclosed, not resolved:</b> Lexus\'s 2023-24 RX 350h guides list a 60,000-mile plug service while a 2026 guide summary puts the 350h at 120,000 miles only — follow your car\'s own maintenance guide; no interval is headlined here. <b>Traps:</b> DENSO FC20HR-Q8 is the GAS-engine plug, and NGK DILZKAR8E7H at 0.7 mm is the RX 350 TURBO manual spec — neither is this car\'s plug. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2953: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'RX 350h', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lexus RX 350h',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the RX 350h 2.5L hybrid A25A-FXS, per this catalog\'s verified entries: ILSAC GF-6B SAE 0W-16, 4.5 qt (4.3 L) with filter (manual pp.567-568), plugs Toyota 90919-01289 = DENSO FC16HR-Q8, set of 4, gap 0.8 mm. Trap carried from the catalog: the RX 500h on the same pages is 5.6 qt of 0W-20 and a different (turbo) assembly. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2953: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'RX 350h', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lexus RX 350h',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a hybrid transaxle (eCVT-type) paired with the A25A-FXS hybrid system. Held honestly in this catalog: the front transaxle fluid table (manual p.570) was not retrieved, so no front fluid type or capacity is printed and none is borrowed. The fluid this catalog does verify for this car - Toyota Genuine ATF WS, 1.8 qt - belongs to the REAR unit and must not be presented as the front fill. Order by VIN; hybrid transaxle programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1531,1532,1533,1534,1535,1536,11586,11587,11588,11589,11590,11591,11592,11593,11594,11595,11596,11597,11598,11599,11600,11601,11602,11603,11604,11605,11606,11607,11608,11609,23655,23656,23657,23658,23659,23660,23661,23662,23663,23664]);
+], [1531,1532,1533,1534,1535,1536,11586,11587,11588,11589,11590,11591,11592,11593,11594,11595,11596,11597,11598,11599,11600,11601,11602,11603,11604,11605,11606,11607,11608,11609,23655,23656,23657,23658,23659,23660,23661,23662,23663,23664,54783,54784]);

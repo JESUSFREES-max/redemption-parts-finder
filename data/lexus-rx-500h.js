@@ -404,5 +404,27 @@ rows: [
 { brand: 'NGK', part: 'DILZKAR8E7H (set of 4) — CARRIED from the live 2023-2025 RX 500h layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Lexus primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, verified as 4 cyl / 2.4 L in both the 2026 Newsroom release and the EPA 2026 listings; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live 2023-2025 RX 500h spark-plug entry records <b>NGK DILZKAR8E7H</b>, iridium-tipped, factory gap <b>0.7 mm</b> (0.027 in) — do not adjust — verified FOR THE RX 500h BY NAME from the RX 500h owner\'s-manual specification (the hybrid runs the SAME plug as the RX 350 turbo, because it is the same T24A-FTS engine with motors added), on the turbo engine\'s <b>40,000-mile</b> replacement interval (Lexus RX 500h services guide: 40k / 80k / 120k). HELD inside this entry, exactly as the live layer held it: the Toyota-box plug number — no clean primary read pins the 90919 number for this engine, so none is printed. <b>Traps:</b> the RX 350h hybrid\'s DENSO FC16HR-Q8 on a 120,000-mile interval is a different powertrain\'s plug and schedule — never cross them; DENSO FK20HBR8 / 90919-01263 is the 2016–2022 V6 plug and DENSO makes no OE plug for this engine. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2954: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'RX 500h', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lexus RX 500h',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is the RX 500h 2.4L turbo hybrid T24A-FTS, per this catalog\'s verified entries: ILSAC GF-6A SAE 0W-20, 5.6 qt (5.3 L) with filter (manual pp.567-568), NGK DILZKAR8E7H plugs, set of 4, gap 0.7 mm, on the turbo 40,000-mile plug interval. Trap carried from the catalog: the RX 350h is GF-6B 0W-16 at 4.5 qt and a different, non-turbo assembly. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2954: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'RX 500h', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lexus RX 500h',
+oemBrand: 'Toyota/Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota/Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: a six-speed automatic hybrid front unit (the 2026 layer verifies the six-speed gearbox for this powertrain). Held honestly in this catalog: the front-unit fluid type and capacity (manual p.570) were not retrieved, so none is printed and none is borrowed. Verified boundary: the REAR transaxle is a separate unit on Toyota Genuine e-Transaxle Fluid TE - do not assume front and rear share fluid. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1512,1513,1514,1515,1516,11531,11532,11533,11534,11535,11536,11537,11538,11539,11540,11541,11542,11543,11544,11545,11546,11547,11548,11549,11550,11551,11552,11553,11554,23735,23736,23737,23738,23739,23740,23741,23742,23743,23744]);
+], [1512,1513,1514,1515,1516,11531,11532,11533,11534,11535,11536,11537,11538,11539,11540,11541,11542,11543,11544,11545,11546,11547,11548,11549,11550,11551,11552,11553,11554,23735,23736,23737,23738,23739,23740,23741,23742,23743,23744,54785,54786]);

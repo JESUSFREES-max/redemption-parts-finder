@@ -408,5 +408,27 @@ rows: [
 { brand: 'Toyota spec', part: 'Spark plugs (set of 4 — both powertrains are four-cylinder) — number HELD for 2026, see companion — plugs differ by powertrain', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b> on either car; both powertrains are four-cylinder, and a single plug is never the job). The earlier-year numbers are named here only as do-not-carry context, and they SPLIT by powertrain: <b>90919-01289, paired in Toyota\'s Fast Moving Parts chart with DENSO FC16HR-Q8, gap 0.03 in. (0.8 mm)</b>, is verified in this catalog for the 2023-2025 Crown 2.5L Hybrid; <b>90919-A1008, paired with NGK DILZKAR8E7H, gap 0.03 in. (0.7 mm)</b>, is the Hybrid MAX plug from the same chart — each car\'s plug does NOT fit the other, and DENSO makes no OE plug for the MAX engine in the live layer. <b>Conflict warning carried:</b> secondary guides pushing 90919-01303 for the Hybrid MAX conflict with Toyota\'s own chart pairing above — 01303 is not published here. Gaps are do-not-adjust in the live layer. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2956: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2025 Toyota Crown',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick splits by powertrain, per this catalog\'s verified Crown manual entries: the 2.5L Hybrid A25A-FXS takes SAE 0W-8 (JASO GLV-1), 4.5 US qt with filter, plugs DENSO FC16HR-Q8 / Toyota 90919-01289 (set of 4); the Hybrid MAX 2.4L turbo T24A-FTS takes SAE 0W-20 GF-6A, 5.6 US qt with filter, plugs NGK DILZKAR8E7H / Toyota 90919-A1008. The two engines, oils and plugs do not interchange. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2956: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023-2025 Toyota Crown',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2952-2956). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type splits by powertrain, per this catalog\'s verified Crown entries: the 2.5L Hybrid uses a hybrid transaxle on Toyota Genuine ATF WS, 4.1 US qt reference, with a separate rear e-motor fill (1.8 qt ATF WS); the Hybrid MAX is the only Crown with a stepped Direct Shift 6-speed automatic, also ATF WS but 6.8 US qt, and its REAR transaxle takes e-Transaxle Fluid TE, NOT ATF WS. No unit substitutes across the split. Order by VIN; programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [625,626,627,628,1947,1949,1950,6015,6016,6017,6018,6019,6020,6021,6022,6023,6024,6025,6026,6027,6028,6029,6030,6031,6032,6033,6034,23585,23586,23587,23588,23589,23590,23591,23592,23593,23594]);
+], [625,626,627,628,1947,1949,1950,6015,6016,6017,6018,6019,6020,6021,6022,6023,6024,6025,6026,6027,6028,6029,6030,6031,6032,6033,6034,23585,23586,23587,23588,23589,23590,23591,23592,23593,23594,54789,54790]);
