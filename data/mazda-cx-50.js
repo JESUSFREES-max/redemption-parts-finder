@@ -1340,5 +1340,27 @@ rows: [
 { brand: 'Mazda spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly for 2026:</b> the rear pad set verified in this catalog, <b>VAY0-26-43ZB</b>, comes from a <b>Mazda bulletin (07/03/2025) whose Parts Information is applicable to 2023-2025 CX-50 including the 2025 Hybrid</b> — the current modified rear pad (electric-parking-brake sticking/clunk fix). The bulletin does not name the 2026 car, so the number is printed here as context only, NOT as a 2026-verified fitment: confirm by VIN before ordering. Service note that does carry: <b>put the EPB in service mode before pushing the rear pistons back</b>. Grey rows are placeholders only.'
+},
+// Batch 2929: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-50', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026 Mazda CX-50',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes THREE engines, per this catalog\'s verified 2026 entries: the SKYACTIV-G 2.5 non-turbo (187 hp; SAE 0W-20, 4.8 qt; filter PE01-14-302B), the SKYACTIV-G 2.5T turbo (256 hp on premium; SAE 5W-30, 5.1 qt - NOT the non-turbo oil or filter), and the Toyota-based 2.5L hybrid (219 hp system; SAE 0W-16, 4.5 qt; Toyota-pattern filter CWA1-14-302 - the gas cars\' PE01 filter does NOT fit the hybrid). Three different assemblies; none substitutes for another. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2929: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-50', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026 Mazda CX-50',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified 2026 entries: the gas cars take the SKYACTIV-Drive 6-speed automatic on ATF FZ (the 2026 book\'s ATF A7/FZ conflict is printed in this catalog - verify by VIN/MGSS before filling), while the Hybrid takes a Toyota-pattern eCVT transaxle on ATF WS JWS3324 - two different units with two different fluids, never interchangeable. AWD is standard across this pick; order by the VIN and the powertrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install on the gas unit. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [665,666,667,668,2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,2232,2233,5228,5229,5230,5231,5232,5233,5234,5235,5236,5237,5238,5239,5240,5241,5242,5243,5244,5245,7519,7520,7521,7522,7523,7524,7525,7526,7527,7528,7529,7530,7531,7532,7533,7534,7535,7536,7537,7538,14237,14238,14239,14240,14241,14242,14243,14244,14245,14246,14247,14248,14249,14250,14251,14252,14253,14254,14255,14256,14257,14258,14259,14260,14261,14262,14263,14264,14265,14266,14267,14268,14269,14270,14271,16692,16693,16694,16695,16696,16697,16698,16699,16700,16701,16702,16703,16704,16705,16706,16707,16708,16709,16710,16711,16712,16713,16714,16715,16716,16717,16718,16719,16720,16721,16722,16723,16724,16725,16726,16727,16728,16729,16730,16731,16732,16733]);
+], [665,666,667,668,2220,2221,2222,2223,2224,2225,2226,2227,2228,2229,2230,2231,2232,2233,5228,5229,5230,5231,5232,5233,5234,5235,5236,5237,5238,5239,5240,5241,5242,5243,5244,5245,7519,7520,7521,7522,7523,7524,7525,7526,7527,7528,7529,7530,7531,7532,7533,7534,7535,7536,7537,7538,14237,14238,14239,14240,14241,14242,14243,14244,14245,14246,14247,14248,14249,14250,14251,14252,14253,14254,14255,14256,14257,14258,14259,14260,14261,14262,14263,14264,14265,14266,14267,14268,14269,14270,14271,16692,16693,16694,16695,16696,16697,16698,16699,16700,16701,16702,16703,16704,16705,16706,16707,16708,16709,16710,16711,16712,16713,16714,16715,16716,16717,16718,16719,16720,16721,16722,16723,16724,16725,16726,16727,16728,16729,16730,16731,16732,16733,54735,54736]);

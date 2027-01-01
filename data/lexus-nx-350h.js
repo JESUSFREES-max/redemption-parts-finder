@@ -732,5 +732,27 @@ rows: [
 { brand: 'Toyota (OEM)', part: '90919-01289 (set of 4) — CARRIED from the live 2022-2024 NX 350h layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Lexus primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, verified as 4 cyl / 2.5 L in both the 2026 Newsroom release and the EPA 2026 listings; a single plug is never the job). CARRIED CONTEXT (labelled): this catalog\'s live 2022-2024 NX 350h spark-plug entry records <b>90919-01289</b> = DENSO <b>FC16HR-Q8</b> (stock <b>3524</b>), gap <b>0.8 mm</b> (0.03 in) — do not adjust — verified FOR THE NX 350h BY NAME from the car\'s own book and DENSO\'s catalog (which names the NX 350h AAZH20 / AAZH25 and pairs the plug to this Toyota-box number); NGK equivalent <b>DILKAR6T8</b> (stock 96210). The live 2025 book entry independently confirms the plug type for the following year — DENSO FC16HR-Q8, iridium-tipped only, gap 0.8 mm, do not adjust (its Toyota-box number was HELD there; the box number carried here rests on the 2022-2024 record). No interval is headlined — none was verified for 2026 this run. <b>Traps:</b> the NX 350 turbo\'s NGK <b>DILZKAR8E7H</b> (0.7 mm gap) does NOT fit this hybrid, and <b>90919-01297 / FC20HR-Q8</b> is the 2.0L gas plug. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2927: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'NX 350h', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lexus NX 350h',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE engine, per this catalog\'s verified 2025 entries: the A25A-FXS 2.5L hybrid (2,487 cc; SAE 0W-16 ILSAC GF-6B, 4.5 qt with filter; DENSO FC16HR-Q8 plugs; front 134 kW + rear 40 kW AWD motors) - it is NOT the gas NX 250 / NX 350 assembly, and neither gas assembly substitutes here. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2927: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'NX 350h', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lexus NX 350h',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota/Lexus source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries: the hybrid power-split transaxle (e-CVT) on Toyota Genuine ATF WS only, 4.2 qt, with the AWD rear e-motor / transaxle unit on ATF WS, 1.8 qt, as a separate unit - there is no conventional automatic or belt CVT on this car, and the gas NX automatic never substitutes. FWD and AWD builds differ at the rear unit; order by the VIN and drivetrain actually fitted. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1421,1422,1423,1424,1425,4498,4499,4500,4501,4502,4503,4504,4505,4506,4507,4508,11561,11562,11563,11564,11565,11566,11567,11568,11569,11570,11571,11572,11573,11574,11575,11576,11577,11578,11579,11580,11581,11582,11583,11584,11585,23705,23706,23707,23708,23709,23710,23711,23712,23713,23714]);
+], [1421,1422,1423,1424,1425,4498,4499,4500,4501,4502,4503,4504,4505,4506,4507,4508,11561,11562,11563,11564,11565,11566,11567,11568,11569,11570,11571,11572,11573,11574,11575,11576,11577,11578,11579,11580,11581,11582,11583,11584,11585,23705,23706,23707,23708,23709,23710,23711,23712,23713,23714,54731,54732]);

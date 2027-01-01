@@ -760,5 +760,27 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2772-2776). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this sedan actually takes: TWO units that do NOT interchange - a 5-speed manual (base S trim only) and the Xtronic CVT (optional on S, standard on SV and SR). Front-wheel drive only - no all-wheel-drive version. Order by the unit actually fitted; on CVT units, TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2930: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2020-2025 Nissan Versa',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE engine, per this catalog\'s verified entries: the HR16DE 1.6L DOHC (1,598 cc, bore x stroke 78.0 x 83.6 mm, compression 10.4:1, 122 hp; SAE 0W-20, 4.1 L with filter; filter 15208-65F0E; NGK DILKAR6K-11 plugs) - the Versa was sold only with this engine in these years, so one assembly lane covers the range; the older Versa engines never substitute. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2930: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2020-2025 Nissan Versa',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2927-2931). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified entries: the Xtronic CVT on Nissan CVT Fluid NS-3 only (999MP-NS300P), and the 5-speed manual whose gear-oil spec CHANGED mid-generation (2020 book: MTF HQ Multi 75W-85; 2024 book: Gear Oil NFX 75W; changeover year unpinned in this catalog) - a CVT unit and a manual unit are never interchangeable, and the manual\'s oil is verified by year/VIN before filling. Order by the VIN and the unit actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install on the CVT. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1170,1171,1172,1173,3940,3941,3942,3943,3944,3945,3946,3947,3948,3949,3950,8769,8770,8771,8772,8773,8774,8775,8776,8777,8778,8779,8780,8781,8782,8783,8784,8785,8786,8787,8788,14510,14511,14512,14513,14514,14515,14516,14517,14518,14519,14520,14521,14522,14523,14524,14525,14526,14527,14528,14529,14530,14531,14532,14533,14534,14535,14536,14537,14538,14539,14540,14541,14542,14543,14544,54425,54426]);
+], [1170,1171,1172,1173,3940,3941,3942,3943,3944,3945,3946,3947,3948,3949,3950,8769,8770,8771,8772,8773,8774,8775,8776,8777,8778,8779,8780,8781,8782,8783,8784,8785,8786,8787,8788,14510,14511,14512,14513,14514,14515,14516,14517,14518,14519,14520,14521,14522,14523,14524,14525,14526,14527,14528,14529,14530,14531,14532,14533,14534,14535,14536,14537,14538,14539,14540,14541,14542,14543,14544,54425,54426,54737,54738]);
