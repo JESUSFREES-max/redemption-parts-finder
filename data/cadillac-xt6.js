@@ -640,5 +640,27 @@ rows: [
 { brand: 'GM spec', part: 'Compact spare (each, by VIN/RPO) — size/number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual pp.334 and 340-341: compact spare <b>60 psi (420 kPa)</b>, temporary use, limit <b>80 km/h (50 mph)</b>, one at a time, never mixed with other wheels/tires, no guide-rail car wash; AWD/ABS/traction may engage until recognized. <b>RPO J56 performance brakes: the original spare will NOT fit the front axle</b> — a rear tire/wheel must move forward and the spare goes on the rear (p.334). Equipment wording is if-equipped and p.359 also lists checking tire sealant expiration if equipped, so spare-vs-sealant fitment <b>NEEDS CONFIRMATION</b> by VIN before ordering. Spare size, jack and sealant numbers HELD. Grey rows.'
+},
+// Batch 2906: engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Cadillac XT6',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2902-2906). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines for 2025, per the 2025 GM Cadillac XT6 Owner Manual as carried in this catalog: the 2.0L L4 turbo (LSY, VIN code 4) and the 3.6L V6 (LGX, VIN code S) - outputs are HELD in this catalog and are not borrowed across years, their oils differ (dexos1 0W-20 / 5.3 qt for the 2.0L, dexos1 5W-30 / 6.0 qt for the 3.6L), and earlier-year interchange NEEDS CONFIRMATION by VIN. Order by the eighth VIN character / engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2906: engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Cadillac XT6',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2902-2906). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per the 2025 XT6 Owner Manual as carried in this catalog: an automatic behind both engines - the manual-based entries in this catalog HOLD the gear count, so no gear count, fluid or capacity is claimed here until a primary XT6 source printing them is read. No manual is offered. Order by the VIN and drivetrain actually fitted (FWD/AWD), and TCM programming / shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1700,1701,1702,1703,1704,1705,1706,1707,1708,10114,10115,10116,10117,10118,10119,10120,10121,10122,10123,10124,10125,10126,10127,10128,10129,10130,10131,10132,10133,10134,10135,12870,12871,12872,12873,12874,12875,12876,12877,12878,12879,12880,12881,12882,12883,12884,12885,12886,12887,12888,12889,12890,12891,12892,12893,12894,12895,12896,12897,12898,12899,12900,12901]);
+], [1700,1701,1702,1703,1704,1705,1706,1707,1708,10114,10115,10116,10117,10118,10119,10120,10121,10122,10123,10124,10125,10126,10127,10128,10129,10130,10131,10132,10133,10134,10135,12870,12871,12872,12873,12874,12875,12876,12877,12878,12879,12880,12881,12882,12883,12884,12885,12886,12887,12888,12889,12890,12891,12892,12893,12894,12895,12896,12897,12898,12899,12900,12901,54689,54690]);

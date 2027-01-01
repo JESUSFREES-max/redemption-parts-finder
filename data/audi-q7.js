@@ -1122,5 +1122,27 @@ rows: [
 { brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2757-2761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed Tiptronic automatic with quattro all-wheel drive standard on every trim and both engines - no FWD, manual, CVT or dual-clutch version. Units are ordered by engine pairing and drivetrain as fitted. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2905: engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Audi Q7',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2902-2906). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines for 2025, per Audi USA\'s own 2025 Q7 technical specifications as carried in this catalog: the 45 TFSI 2.0L turbo four (1,984 cm3, 261 hp, 273 lb-ft) and the 55 TFSI 3.0L turbo V6 (2,995 cm3, 335 hp, 369 lb-ft) - their oil specs and quantities differ in this catalog (504 / 5.2 L for the 2.0T, 508 / 7.6 L for the 3.0T, sticker governs) and the assemblies are never interchangeable. The SQ7 is a separate entry in this catalog and is NOT this pick. This is the facelift 4M car. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2905: engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Audi Q7',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2902-2906). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per Audi USA\'s 2025 Q7 specifications as carried in this catalog: an 8-speed Tiptronic automatic with quattro all-wheel drive, behind both engines. No Q7 fluid specification or capacity is carried onto this entry from the A8 or any other model - where this catalog holds a fluid answer HELD for a sibling, it stays HELD here until a Q7 primary source is read. Order by the VIN, and TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1322,1323,1324,1325,1326,1327,1328,1329,1330,1331,10246,10247,10248,10249,10250,10251,10252,10253,10254,10255,10256,10257,10258,10259,10260,10261,10262,10263,10264,10265,10266,10267,15622,15623,15625,15626,15628,15629,15631,15633,15634,15635,15637,15638,15639,15640,15641,15642,15644,15645,15646,15647,15648,15649,15650,15651,15652,15653,15654,15655,15656,15657,15658,20362,20363,20364,20365,20366,20367,20368,20369,20370,20371,20372,20373,20374,20375,20376,20377,20378,20379,20380,20381,20382,20383,20384,20385,20386,20387,20388,20389,20390,20391,20392,20393,20394,20395,20396,20397,20398,20399,20400,20401,20402,20403,54399,54400]);
+], [1322,1323,1324,1325,1326,1327,1328,1329,1330,1331,10246,10247,10248,10249,10250,10251,10252,10253,10254,10255,10256,10257,10258,10259,10260,10261,10262,10263,10264,10265,10266,10267,15622,15623,15625,15626,15628,15629,15631,15633,15634,15635,15637,15638,15639,15640,15641,15642,15644,15645,15646,15647,15648,15649,15650,15651,15652,15653,15654,15655,15656,15657,15658,20362,20363,20364,20365,20366,20367,20368,20369,20370,20371,20372,20373,20374,20375,20376,20377,20378,20379,20380,20381,20382,20383,20384,20385,20386,20387,20388,20389,20390,20391,20392,20393,20394,20395,20396,20397,20398,20399,20400,20401,20402,20403,54399,54400,54687,54688]);

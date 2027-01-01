@@ -393,5 +393,27 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no filter/strainer number printed. <b>Verified:</b> CVT fluid is <b>Genuine Nissan CVT Fluid NS-3 only, do not mix</b> (2016 9-3; 2023 table), capacity dashes in manuals. Manuals do not name a serviceable pan filter or seal set; do not buy ATF, NS-2, or a generic Jatco kit by resemblance. Confirm unit, filter, pan gasket/O-rings and level procedure by VIN before draining. Grey rows are placeholders only.'
+},
+// Batch 2902: engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2016-2023 Nissan Maxima',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2902-2906). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE engine for 2016-2023, per this catalog\'s verified entries: the 3.5L V6 (the oil-filter, air-filter and spark-plug entries are all scoped to that 3.5L V6; plug type FXE22HR-11 DENSO type). No other engine is catalogued for this pick - do not substitute a 2.5L or a V8 assembly. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2902: engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2016-2023 Nissan Maxima',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2902-2906). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified fluid entry: a CVT on Genuine Nissan CVT Fluid NS-3 only - the manuals prohibit mixing and prohibit ATF/MTF in this CVT outright, and no CVT capacity is printed in this catalog because Nissan\'s manual lists none and secondary figures contradict each other. No conventional automatic or manual is catalogued for this pick. Order by the VIN, and CVT programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [709,710,711,712,3747,3748,3749,3750,3751,3752,3753,3754,3755,3756,9189,9190,9191,9192,9193,9194,9195,9196,9197,9198,9199,9200,9201,9202,9203,9204,9205,9206,9207,9208]);
+], [709,710,711,712,3747,3748,3749,3750,3751,3752,3753,3754,3755,3756,9189,9190,9191,9192,9193,9194,9195,9196,9197,9198,9199,9200,9201,9202,9203,9204,9205,9206,9207,9208,54681,54682]);
