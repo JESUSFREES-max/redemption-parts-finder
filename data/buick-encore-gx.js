@@ -1045,5 +1045,27 @@ rows: [
 { brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this SUV actually takes, split by drivetrain: a continuously variable transmission (CVT) on front-wheel-drive cars (both engines), OR a 9-speed automatic on all-wheel-drive cars (1.3L only). CVT and 9-speed units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2917: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Buick Encore GX',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2917-2921). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines for 2025, per this catalog\'s verified 2025 manual entries: the 1.2L turbo (full-synthetic dexos1 SAE 0W-20, 4.2 qt with filter) and the 1.3L turbo (same oil, 4.8 qt with filter) - the half-quart capacity split proves the assemblies and their ancillaries differ and they are never interchangeable. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2917: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Buick Encore GX',
+oemBrand: 'Buick (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Buick (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Buick source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2917-2921). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified 2025 manual fluid entries: a continuously variable transmission (CVT, High Performance CVT Fluid - dealer fluid) on FWD cars, and a 9-speed automatic (DEXRON VI) on the 1.3L AWD - two different units, never interchangeable, and their fluids are never interchangeable either (DEXRON VI in the CVT or CVT fluid in the 9-speed can damage the unit). Order by the VIN and the unit actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [806,807,808,809,810,811,1954,1955,8849,8850,8851,8852,8853,8854,8855,8856,8857,8858,8859,8860,8861,8862,8863,8864,8865,8866,8867,8868,12406,12407,12408,12409,12410,12411,12412,12413,12414,12415,12416,12417,12418,12419,12420,12421,12422,12423,12424,12425,12426,12427,12428,12429,12430,12431,12432,12433,12434,12435,20614,20615,20616,20617,20618,20619,20620,20621,20622,20623,20624,20625,20626,20627,20628,20629,20630,20631,20632,20633,20634,20635,20636,20637,20638,20639,20640,20641,20642,20643,20644,20645,20646,20647,20648,20649,20650,20651,20652,20653,20654,20655,54407,54408]);
+], [806,807,808,809,810,811,1954,1955,8849,8850,8851,8852,8853,8854,8855,8856,8857,8858,8859,8860,8861,8862,8863,8864,8865,8866,8867,8868,12406,12407,12408,12409,12410,12411,12412,12413,12414,12415,12416,12417,12418,12419,12420,12421,12422,12423,12424,12425,12426,12427,12428,12429,12430,12431,12432,12433,12434,12435,20614,20615,20616,20617,20618,20619,20620,20621,20622,20623,20624,20625,20626,20627,20628,20629,20630,20631,20632,20633,20634,20635,20636,20637,20638,20639,20640,20641,20642,20643,20644,20645,20646,20647,20648,20649,20650,20651,20652,20653,20654,20655,54407,54408,54711,54712]);

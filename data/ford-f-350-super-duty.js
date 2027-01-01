@@ -852,5 +852,27 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2646-2650). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: a 10-speed TorqShift automatic only - units differ by engine, single-rear-wheel vs dual-rear-wheel, PTO provision and 2WD vs 4WD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2921: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024 Ford F-350 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2917-2921). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes THREE engines for 2024, per this catalog\'s verified engine-specification and oil entries: the 6.8L gas V8 and the 7.3L gas V8 (both SAE 5W-30, 8.0 qt) and the 6.7L Power Stroke diesel V8 (10W-30 WSS-M2C171-F1, 15.0 qt) - gas and diesel assemblies share nothing and the two gas V8s differ; none substitutes for another. Single-rear-wheel and dual-rear-wheel chassis do not change the engine, but ancillaries can differ - order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2921: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024 Ford F-350 Super Duty',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2917-2921). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2024 fluid and filter entries: a heavy-duty automatic on MERCON ULV XT-12-QULV only, with a verified filter split - FT-202 behind the 6.8L, FT-221 behind the 7.3L and the diesel (10R140) - so at least two unit variants sit behind this pick and they are never interchangeable; the transfer case behind it takes MERCON LV, never ULV. Order by the VIN and the unit actually fitted, and TCM programming / shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [988,989,990,991,992,993,994,995,996,1002,1003,1004,1005,1006,1007,11706,11707,11708,11709,11710,11711,11712,11713,11714,11715,11716,11717,11718,11719,11720,11721,11722,11723,11724,11725,11726,11727,11728,11729,19732,19733,19734,19735,19736,19737,19738,19739,19740,19741,19742,19743,19744,19745,19746,19747,19748,19749,19750,19751,19752,19753,19754,19755,19756,19757,19758,19759,19760,19761,19762,19763,19764,19765,19766,19767,19768,19769,19770,19771,19772,19773,54175,54176]);
+], [988,989,990,991,992,993,994,995,996,1002,1003,1004,1005,1006,1007,11706,11707,11708,11709,11710,11711,11712,11713,11714,11715,11716,11717,11718,11719,11720,11721,11722,11723,11724,11725,11726,11727,11728,11729,19732,19733,19734,19735,19736,19737,19738,19739,19740,19741,19742,19743,19744,19745,19746,19747,19748,19749,19750,19751,19752,19753,19754,19755,19756,19757,19758,19759,19760,19761,19762,19763,19764,19765,19766,19767,19768,19769,19770,19771,19772,19773,54175,54176,54719,54720]);
