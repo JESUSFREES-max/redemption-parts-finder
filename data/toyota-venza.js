@@ -721,5 +721,27 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2802-2806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this crossover actually takes: the electronically controlled continuously variable transmission (eCVT - planetary hybrid transaxle with the motor-generators integrated) on every 2024 grade - no conventional automatic or manual version. The rear axle is driven by the separate rear electric motor unit, ordered separately; there is no transfer case. Order by the unit actually fitted; use only the specified fluid, and hybrid-system programming, calibration and relearn with a capable scan tool (Techstream-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2974: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Venza', y0: 2021, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2021-2024 Toyota Venza',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2972-2976). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every US Venza in this scope takes ONE powertrain, per this catalog\'s verified entries: the 2.5L Hybrid A25A-FXS (SAE 0W-16, 4.8 qt with filter per the books read, spin-on filter 90915-YZZN1, plugs 90919-01289 = DENSO FC16HR-Q8). There is no gas-only 2021-2024 Venza, and first-generation (2009-2015) Venza assemblies belong to different engines entirely and do NOT interchange. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2974: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Venza', y0: 2021, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2021-2024 Toyota Venza',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2972-2976). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: a hybrid transaxle (eCVT) on Toyota Genuine ATF WS only (quart 00289-ATFWS), 4.1 qt (3.9 L) total reference capacity - despite the eCVT name this is NOT a belt-CVT fluid car, never substitute CVT fluid. Every US Venza is AWD with a SEPARATE rear electric motor unit (its own ATF WS fill, 1.8 qt) and no mechanical driveshaft - front and rear units are separate assemblies and neither figure covers both. Order by VIN; hybrid-system programming / relearn per factory procedure after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [593,594,595,596,1902,1903,1904,1905,1906,1907,1908,1909,7992,7993,7994,7995,7996,7997,7998,7999,8000,8001,8002,8003,8004,8005,8006,8007,8008,8009,8010,8011,8012,14822,14823,14824,14825,14826,14827,14828,14829,14830,14831,14832,14833,14834,14835,14836,14837,14838,14839,14840,14841,14842,14843,14844,14845,14846,14847,14848,14849,14850,14851,14852,14853,14854,14855,54487,54488]);
+], [593,594,595,596,1902,1903,1904,1905,1906,1907,1908,1909,7992,7993,7994,7995,7996,7997,7998,7999,8000,8001,8002,8003,8004,8005,8006,8007,8008,8009,8010,8011,8012,14822,14823,14824,14825,14826,14827,14828,14829,14830,14831,14832,14833,14834,14835,14836,14837,14838,14839,14840,14841,14842,14843,14844,14845,14846,14847,14848,14849,14850,14851,14852,14853,14854,14855,54487,54488,54825,54826]);
