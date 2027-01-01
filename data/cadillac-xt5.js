@@ -728,5 +728,27 @@ rows: [
 { brand: 'GM spec', part: 'Spark plugs — 2.0L set of 4 / 3.6L V6 set of 6 — number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantities are the headline, because a single plug is never the job: <b>set of 4 for the 2.0L, set of 6 for the 3.6L V6</b>. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 XT5 layer records from the 2025 book — <b>2.0L: replace every 60,000 miles, gap 0.65-0.75 mm (0.026-0.030 in), preset, re-gapping not recommended; 3.6L: replace every 97,500 miles, gap 0.80-0.90 mm (0.031-0.035 in), preset</b>; inspect wires and/or boots at the change on both engines. The earlier-year numbers are named here only as a do-not-carry warning: <b>ACDelco 41-103-IP (GM 55504354) for the 2020-2024 2.0L and 41-130 (GM 12646780) for the 2017-2024 3.6L</b> are verified in this catalog for those years ONLY and are not asserted for 2026 until a 2026 GM source is read. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2938: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'XT5', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Cadillac XT5',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2937-2941). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines, per this catalog\'s verified 2025 entries: the 2.0L turbo (full-synthetic dexos1 0W-20, 5.3 qt with filter) and the 3.6L V6 (full-synthetic dexos1 5W-30, 6.0 qt with filter) - two different assemblies with different oil specs, capacities and plug gaps/intervals; neither substitutes for the other. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2938: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'XT5', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Cadillac XT5',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2937-2941). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2025 entries: an automatic on DEXRON-VI only - NOT the 2017 ATF-WS or 2018-2019 AW-1 XT5 fluids, and not DEXRON-HP or ULV. Severe-service fluid change every 45,000 miles; the speed count and capacity are HELD in this catalog and are not borrowed from other GM models, so the unit is identified by VIN before ordering. FWD and AWD units differ; order by the VIN and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1680,1681,1682,1683,1684,1685,1686,1687,1688,1689,9569,9570,9571,9572,9573,9574,9575,9576,9577,9578,9579,9580,9581,9582,9583,9584,9585,9586,9587,9588,12648,12649,12650,12651,12652,12653,12654,12655,12656,12657,12658,12659,12660,12661,12662,12663,12664,12665,12666,12667,12668,12669,12670,12671,12672,12673,12674,12675,12676,12677,12678,23475,23476,23477,23478,23479,23480,23481,23482,23483,23484]);
+], [1680,1681,1682,1683,1684,1685,1686,1687,1688,1689,9569,9570,9571,9572,9573,9574,9575,9576,9577,9578,9579,9580,9581,9582,9583,9584,9585,9586,9587,9588,12648,12649,12650,12651,12652,12653,12654,12655,12656,12657,12658,12659,12660,12661,12662,12663,12664,12665,12666,12667,12668,12669,12670,12671,12672,12673,12674,12675,12676,12677,12678,23475,23476,23477,23478,23479,23480,23481,23482,23483,23484,54753,54754]);

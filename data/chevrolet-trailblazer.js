@@ -1200,5 +1200,27 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Chevrolet source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2777-2781). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes depends on engine and drivetrain, and the units do NOT interchange, per Chevrolet\'s own specifications: a continuously variable transmission (CVT) on every front-wheel-drive car (1.2L and 1.3L), and a 9-speed automatic ONLY on the 1.3L all-wheel-drive car. There is no AWD version of the 1.2L and no manual version. Order by the unit actually fitted, engine and drivetrain; on CVT units use only the specified CVT fluid, and TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2940: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Trailblazer', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Chevrolet Trailblazer',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2937-2941). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines, per this catalog\'s verified 2025 entries: the 1.2L turbo and the 1.3L turbo three-cylinders (both full-synthetic dexos1 0W-20 for 2025 - NOT the 5W-30 printed for the 2023-2024 1.2L; 4.2 qt with filter for the 1.2L, 4.8 qt for the 1.3L) - two different assemblies with different plug gaps, coolant capacities and belt routings; neither substitutes for the other. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2940: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Trailblazer', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Chevrolet Trailblazer',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2937-2941). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified 2025 entries, split by drivetrain: FWD cars take the CVT (code MRG) on High Performance CVT Fluid (see dealer) - never DEXRON VI in the CVT - and AWD cars take the 9-speed automatic (code M3F) on DEXRON VI. The 1.2L pairs with the FWD CVT; the 1.3L takes the FWD CVT or the AWD 9-speed. Capacities are HELD. Order by the VIN, engine and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install on the automatic. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [800,801,802,803,804,805,4015,4016,4017,4018,4019,4020,4021,4022,4023,4024,4025,4026,9069,9070,9071,9072,9073,9074,9075,9076,9077,9078,9079,9080,9081,9082,9083,9084,9085,9086,9087,9088,12260,12261,12262,12263,12264,12265,12266,12267,12268,12269,12270,12271,12272,12273,12274,12275,12276,12277,12278,12279,12280,12281,12282,12283,12284,12285,12286,12287,12288,12289,20530,20531,20532,20533,20534,20535,20536,20537,20538,20539,20540,20541,20542,20543,20544,20545,20546,20547,20548,20549,20550,20551,20552,20553,20554,20555,20556,20557,20558,20559,20560,20561,20562,20563,20564,20565,20566,20567,20568,20569,20570,20571,54409,54410,54439,54440]);
+], [800,801,802,803,804,805,4015,4016,4017,4018,4019,4020,4021,4022,4023,4024,4025,4026,9069,9070,9071,9072,9073,9074,9075,9076,9077,9078,9079,9080,9081,9082,9083,9084,9085,9086,9087,9088,12260,12261,12262,12263,12264,12265,12266,12267,12268,12269,12270,12271,12272,12273,12274,12275,12276,12277,12278,12279,12280,12281,12282,12283,12284,12285,12286,12287,12288,12289,20530,20531,20532,20533,20534,20535,20536,20537,20538,20539,20540,20541,20542,20543,20544,20545,20546,20547,20548,20549,20550,20551,20552,20553,20554,20555,20556,20557,20558,20559,20560,20561,20562,20563,20564,20565,20566,20567,20568,20569,20570,20571,54409,54410,54439,54440,54757,54758]);

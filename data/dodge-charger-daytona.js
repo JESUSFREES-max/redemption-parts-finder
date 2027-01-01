@@ -431,5 +431,27 @@ rows: [
 { brand: 'Dodge spec', part: 'Wheel lug nut/bolt torque 148 ft-lb (200 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 handbook torque table was read this run, so the figure is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona lug entry records, from the Charger book\'s Wheel and Tires torque table, identical in the 2024 and 2025 manuals: <b>lug nut/bolt torque 148 ft-lb (200 N·m)</b>, <b>lug size M14 x 1.50</b>, <b>socket size 22 mm</b>, using a properly calibrated torque wrench with a six-sided (hex) deep wall socket; <b>tighten in a star pattern until each nut/bolt has been tightened twice</b>, use only authorized dealer recommended lug nuts/bolts, and <b>after 25 miles (40 km), check the lug nut/bolt torque</b>. The 2026 car runs the same STLA Large wheel hardware family, including the Track Package\'s 20x11 / 20x11.5 wheels verified for 2026 in the Stellantis release — but confirm against the placard/book for your car before torquing. <b>Trap:</b> this is NOT the Wagoneer S figure — the Jeep on the same platform takes 130 ft-lb, and torquing a Daytona wheel to the Jeep number leaves it 18 ft-lb under spec. Grey rows.'
+},
+// Batch 2941: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Charger Daytona', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Dodge Charger Daytona',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - NOT EQUIPPED (pure electric vehicle - no internal-combustion engine)', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this car. The drive motors are part of the electric drive units; see the Transmission Assembly entry, which carries this car\'s electric drive modules.'
+},
+// Batch 2941: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Charger Daytona', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Dodge Charger Daytona',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2937-2941). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: there is no conventional transmission - the car runs front and rear Electric Drive Modules (EDMs), each filled with Mopar ATF+e meeting MS-A1465, 2.75 qt per module, with a drain-and-fill at 150,000 miles / 15 years in the maintenance plan. Front and rear modules do NOT interchange, and the sibling Wagoneer S fluid spec is NOT this car\'s spec. Order by the module actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3459,3460,3461,3462,3463,3464,3465,3466,3467,11221,11222,11223,11224,11225,11226,11227,11228,11229,11230,11231,11232,11233,11234,11235,11236,11237,11238,11239,11240,11241,11242,11243,11244,23861,23862,23863,23864,23865,23866,23867,23868,23869,23870]);
+], [3459,3460,3461,3462,3463,3464,3465,3466,3467,11221,11222,11223,11224,11225,11226,11227,11228,11229,11230,11231,11232,11233,11234,11235,11236,11237,11238,11239,11240,11241,11242,11243,11244,23861,23862,23863,23864,23865,23866,23867,23868,23869,23870,54759,54760]);
