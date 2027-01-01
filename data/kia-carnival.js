@@ -1062,5 +1062,27 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2867-2871). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this minivan actually takes, by powertrain: an 8-speed automatic behind the 3.5L V6 (ATF SP4M-1, 7.0 L carried from the live 2022-2025 entry), and a 6-speed automatic behind the Hybrid (ATF SP4M-1, 6.0 L carried from the live 2025 entry). Front-wheel drive only on this pick; the two units do NOT interchange. Order by powertrain and the unit actually fitted; use only the specified fluid for that unit type, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2900: 2025 Kia Carnival engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Kia', model: 'Carnival', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Kia Carnival',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2897-2901). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines for 2025, per Kia\'s official US manuals as carried in this catalog: the Smartstream G3.5 GDi V6 (3,470 cc) in its own book, and the Smartstream G1.6 T-GDi hybrid four (1,598 cc) in the separate Carnival Hybrid book - the hybrid is new for Carnival in this catalog year, and Sorento/Sportage hybrid interchange NEEDS CONFIRMATION. The two books\' capacities and parts are never mixed. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2900: 2025 Kia Carnival engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'Carnival', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Kia Carnival',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2897-2901). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this van actually takes, per Kia\'s official US manuals as carried in this catalog: an 8-speed automatic with a shift lever behind the 3.5L V6, and a 6-speed automatic with dial Shift By Wire behind the 1.6L hybrid (SP4M-1 fluid, 6.34 US qt book volume) - the two gearboxes are not interchangeable and their fluids and capacities are never mixed. No manual is offered. Order by the powertrain actually fitted, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [892,893,2186,2187,2188,2189,2190,2191,2192,9009,9010,9011,9012,9013,9014,9015,9016,9017,9018,9019,9020,9021,9022,9023,9024,9025,9026,9027,9028,12996,12997,12998,12999,13000,13001,13002,13003,13004,13005,13006,13007,13008,13009,13010,13011,13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13025,13026,13027,13028,18492,18493,18494,18495,18496,18497,18498,18499,18500,18501,18502,18503,18504,18505,18506,18507,18508,18509,18510,18511,18512,18513,18514,18515,18516,18517,18518,18519,18520,18521,18522,18523,18524,18525,18526,18527,18528,18529,18530,18531,18532,54613,54614]);
+], [892,893,2186,2187,2188,2189,2190,2191,2192,9009,9010,9011,9012,9013,9014,9015,9016,9017,9018,9019,9020,9021,9022,9023,9024,9025,9026,9027,9028,12996,12997,12998,12999,13000,13001,13002,13003,13004,13005,13006,13007,13008,13009,13010,13011,13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13025,13026,13027,13028,18492,18493,18494,18495,18496,18497,18498,18499,18500,18501,18502,18503,18504,18505,18506,18507,18508,18509,18510,18511,18512,18513,18514,18515,18516,18517,18518,18519,18520,18521,18522,18523,18524,18525,18526,18527,18528,18529,18530,18531,18532,54613,54614,54677,54678]);

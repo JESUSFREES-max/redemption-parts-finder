@@ -706,5 +706,27 @@ rows: [
 { brand: 'Motorcraft', part: 'SP-530-X (set of 4) — CARRIED from the live 2025 layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: the 2026 book\'s Motorcraft Parts table and ignition figures were not located in the pages read this run, so the number and gap are labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2025 Corsair spark-plug entry records <b>SP-530-X</b> from the 2025 owner\'s manual Motorcraft Parts - 2.5L table with the wide hybrid gap <b>0.049-0.053 in (1.25-1.35 mm)</b>, coil-on-plug, firing order 1-3-4-2, scheduled replacement every 100,000 mi (160,000 km), and the 2021-2024 hybrid entries name SP-530 / SP-530-X for every hybrid year. The job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder — EPA\'s 2026 page confirms a 4-cylinder; a single plug is never the job). <b>Trap:</b> EcoBoost plugs and gaps do not interchange with this car — the book splits them outright. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2901: 2025 Lincoln Corsair engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Lincoln', model: 'Corsair', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Lincoln Corsair',
+oemBrand: 'Lincoln (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lincoln (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2897-2901). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes TWO engines for 2025, per the 2025 Corsair Owner Manual as carried in this catalog: the 2.0L EcoBoost four (1,995 cc, 10.8:1) and the 2.5L Atkinson-cycle plug-in hybrid four (2,490 cc, 13.0:1) in the Grand Touring. The hybrid\'s wide spark-plug gap (0.049-0.053 in vs the EcoBoost\'s 0.026-0.030 in) is the fastest field check of which engine a plug set belongs to. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2901: 2025 Lincoln Corsair engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Lincoln', model: 'Corsair', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Lincoln Corsair',
+oemBrand: 'Lincoln (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lincoln source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2897-2901). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per the 2025 Corsair Owner Manual as carried in this catalog: an 8-speed automatic on MERCON ULV (XT-12-QULV, WSS-M2C949-A) behind the 2.0L EcoBoost, and the Grand Touring plug-in hybrid\'s electronically controlled continuously variable transmission - whether the eCVT takes the same fluid is flagged NEEDS CONFIRMATION in this catalog and is not assumed here. No manual is offered. Order by the powertrain actually fitted, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1690,1691,1692,1693,1694,1695,1696,1697,1698,1699,1796,1797,1798,1799,1800,1801,1802,1803,14720,14721,14722,14723,14724,14725,14726,14727,14728,14729,14730,14731,14732,14733,14734,14735,14736,14737,14738,14739,14740,14741,14742,14743,14744,14745,14746,14747,14748,14749,14750,14751,14752,14753,23775,23776,23777,23778,23779,23780,23781,23782,23783,23784,23785,23786,23787,23788,23789,23790]);
+], [1690,1691,1692,1693,1694,1695,1696,1697,1698,1699,1796,1797,1798,1799,1800,1801,1802,1803,14720,14721,14722,14723,14724,14725,14726,14727,14728,14729,14730,14731,14732,14733,14734,14735,14736,14737,14738,14739,14740,14741,14742,14743,14744,14745,14746,14747,14748,14749,14750,14751,14752,14753,23775,23776,23777,23778,23779,23780,23781,23782,23783,23784,23785,23786,23787,23788,23789,23790,54679,54680]);
