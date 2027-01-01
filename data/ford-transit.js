@@ -1225,5 +1225,27 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2646-2650). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes: a 10-speed automatic only - units differ by engine and by RWD vs AWD and they do NOT interchange, and they do NOT interchange with the electric E-Transit single-speed drive unit. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2885: Ford Transit 2020-2024 engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2020\u20132024 Ford Transit',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick, as catalogued here, takes TWO gasoline 3.5L V6s, per the entries already carried in this catalog (both read from the Transit owner manuals): the 3.5L PFDi (Duratec) and the 3.5L EcoBoost twin-turbo. The two engines do NOT interchange - different induction, oil specification (5W-20 PFDi vs 5W-30 EcoBoost) and cooling capacities. The E-Transit electric van is a separate vehicle and is not this pick. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2885: Ford Transit 2020-2024 engine/transmission assemblies (340-tree reopen) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2020\u20132024 Ford Transit',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Ford source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this van actually takes: the 10-speed automatic 10R80 (transmission code U on the certification label) behind both engines - per this catalog\'s verified fluid entry, Motorcraft MERCON ULV (XT-12-QULV, WSS-M2C949-A), with the in-pan FT-216 filter. Rear-wheel-drive and all-wheel-drive units differ, and the AWD transfer case is separate from this entry. No manual is offered on this US pick. Order by the drivetrain actually fitted; use only MERCON ULV for this unit, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1041,1042,1043,1044,1045,1046,1047,6095,6096,6097,6098,6099,6100,6101,6102,6103,6104,6105,6106,6107,6108,6109,6110,6111,6112,6113,6114,6115,9807,9808,9809,9810,9811,9812,9813,9814,9815,9816,9817,9818,9819,9820,9821,9822,9823,9824,9825,9826,9827,9828,12318,12319,12320,12321,12322,12323,12324,12325,12326,12327,12328,12329,12330,12331,12332,12333,12334,12335,12336,12337,12338,12339,12340,12341,12342,12343,12344,12345,22687,22688,22689,22690,22691,22692,22693,22694,22695,22696,22697,22698,22699,22700,22701,22702,22703,22704,22705,22706,22707,22708,22709,22710,22711,22712,22713,22714,22715,22716,22717,22718,22719,22720,22721,22722,22723,22724,22725,22726,54179,54180]);
+], [1041,1042,1043,1044,1045,1046,1047,6095,6096,6097,6098,6099,6100,6101,6102,6103,6104,6105,6106,6107,6108,6109,6110,6111,6112,6113,6114,6115,9807,9808,9809,9810,9811,9812,9813,9814,9815,9816,9817,9818,9819,9820,9821,9822,9823,9824,9825,9826,9827,9828,12318,12319,12320,12321,12322,12323,12324,12325,12326,12327,12328,12329,12330,12331,12332,12333,12334,12335,12336,12337,12338,12339,12340,12341,12342,12343,12344,12345,22687,22688,22689,22690,22691,22692,22693,22694,22695,22696,22697,22698,22699,22700,22701,22702,22703,22704,22705,22706,22707,22708,22709,22710,22711,22712,22713,22714,22715,22716,22717,22718,22719,22720,22721,22722,22723,22724,22725,22726,54179,54180,54647,54648]);

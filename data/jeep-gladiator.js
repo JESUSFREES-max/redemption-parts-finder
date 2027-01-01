@@ -1074,5 +1074,27 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Jeep source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2707-2711). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes: an 8-speed automatic only for 2026 - there is no manual Gladiator this year, and the unit does NOT interchange with the Wrangler unit without checking fitment by VIN. Order by the unit actually fitted; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2886: Jeep Gladiator 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Jeep', model: 'Gladiator', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Jeep Gladiator',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jeep source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This single-year pick takes ONE gasoline engine as catalogued here, per this catalog\'s verified entries read from the 2025 Gladiator owner manual: the 3.6L Pentastar V6 (0W-20 MS-6395, 5.0 qt). The book carries no diesel section for this pick and no diesel assembly is claimed here; the Wrangler is a different vehicle and its assemblies are never assumed to interchange. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2886: Jeep Gladiator 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Jeep', model: 'Gladiator', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Jeep Gladiator',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jeep source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this truck actually takes, per this catalog\'s verified fluid entries read from the 2025 book: the 8-speed automatic (Mopar ZF 8 and 9 Speed ATF only) and, if equipped, a manual (Mopar ATF+4 as printed - whether any 2025 US truck was built with the manual is flagged NEEDS CONFIRMATION in this catalog and is not assumed here). The transfer case is separate from this entry (ATF+4, four- vs five-position cases). Order by the transmission and drivetrain actually fitted; use only the VIN-specified fluid for that unit, and TCM programming and shift adaptation relearn with a capable scan tool after install on the automatic. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [499,500,501,502,3622,3623,3624,3625,3626,3627,3628,3629,3630,8627,8628,8629,8630,8631,8632,8633,8634,8635,8636,8637,8638,8639,8640,8641,8642,8643,8644,8645,8646,12290,12291,12292,12293,12294,12295,12296,12297,12298,12299,12300,12301,12302,12303,12304,12305,12306,12307,12308,12309,12310,12311,12312,12313,12314,12315,12316,12317,19354,19355,19356,19357,19358,19359,19360,19361,19362,19363,19364,19365,19366,19367,19368,19369,19370,19371,19372,19373,19374,19375,19376,19377,19378,19379,19380,19381,19382,19383,19384,19385,19386,19387,19388,19389,19390,19391,19392,19393,19394,19395,54293,54294]);
+], [499,500,501,502,3622,3623,3624,3625,3626,3627,3628,3629,3630,8627,8628,8629,8630,8631,8632,8633,8634,8635,8636,8637,8638,8639,8640,8641,8642,8643,8644,8645,8646,12290,12291,12292,12293,12294,12295,12296,12297,12298,12299,12300,12301,12302,12303,12304,12305,12306,12307,12308,12309,12310,12311,12312,12313,12314,12315,12316,12317,19354,19355,19356,19357,19358,19359,19360,19361,19362,19363,19364,19365,19366,19367,19368,19369,19370,19371,19372,19373,19374,19375,19376,19377,19378,19379,19380,19381,19382,19383,19384,19385,19386,19387,19388,19389,19390,19391,19392,19393,19394,19395,54293,54294,54649,54650]);

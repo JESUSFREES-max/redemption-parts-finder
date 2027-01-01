@@ -959,5 +959,27 @@ rows: [
 { brand: 'Toyota spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> no Toyota primary source read this run pins a rear rotor number or diameter to the 2025 GR Supra. Measure the disc fitted and confirm by VIN and brake package before ordering; rotors are priced each and replaced in pairs, and the rear calipers carry the electric parking brake — follow the service procedure rather than forcing pistons back. No BMW rotor number is borrowed as a Toyota number. Grey rows are placeholders only.'
+},
+// Batch 2882: Toyota GR Supra 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'GR Supra', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025\u20132025 Toyota GR Supra',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This single-year pick, as catalogued here, is the 3.0L car only: the B58B30O1 turbocharged inline-six (2998 cm3, US 382 hp / 368 lb-ft per this catalog\'s verified engine-specifications entry, read from the 2025 Supra manual). No 2.0L four-cylinder version is carried on this 2025 pick, and no diesel or hybrid version was sold. The GR Supra is built on a BMW-shared platform, but a BMW assembly number is never borrowed and dressed up as a Toyota number on this entry. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2882: Toyota GR Supra 2025 engine/transmission assemblies (340-tree reopen, single-year pick) - 2026-12-31
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'GR Supra', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025\u20132025 Toyota GR Supra',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes: an 8-speed automatic and a 6-speed manual (a no-cost option on both 2025 grades, per this catalog\'s verified manual-transmission-fluid entry, which specifies MTF-LT-5 for the manual). The two units do NOT interchange and take different fluids; use only the VIN-specified fluid for the unit fitted. Order by the transmission actually fitted, and TCM programming and shift adaptation relearn with a capable scan tool after install on the automatic. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [547,548,549,550,551,552,4519,4520,4521,4522,4523,4524,4525,4526,4527,4528,4529,4530,4531,11634,11635,11636,11637,11638,11639,11640,11641,11642,11643,11644,11645,11646,11647,11648,11649,11650,11651,11652,11653,11654,11655,11656,11657,15927,15928,15929,15930,15931,15932,15933,15934,15935,15936,15937,15938,15939,15940,15941,15942,15943,15944,15945,15946,15947,15948,15949,15950,15951,15952,15953,15954,15955]);
+], [547,548,549,550,551,552,4519,4520,4521,4522,4523,4524,4525,4526,4527,4528,4529,4530,4531,11634,11635,11636,11637,11638,11639,11640,11641,11642,11643,11644,11645,11646,11647,11648,11649,11650,11651,11652,11653,11654,11655,11656,11657,15927,15928,15929,15930,15931,15932,15933,15934,15935,15936,15937,15938,15939,15940,15941,15942,15943,15944,15945,15946,15947,15948,15949,15950,15951,15952,15953,15954,15955,54641,54642]);
