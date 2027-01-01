@@ -734,5 +734,27 @@ rows: [
 { brand: 'GM spec', part: 'Spark plugs (set of 4, 2.0L Turbo / set of 6, 3.0L Twin-Turbo V6) — numbers HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantities (set of 4 / set of 6) are the only headline, because a single plug or a four-pack on the V6 is never the job. CARRIED CONTEXT (labelled): this catalog\'s live 2025 CT5 layer records the 2025 book for both regular engines — <b>gap 0.65-0.75 mm (0.026-0.030 in), preset, re-gapping not recommended; replace every 60,000 mi and inspect wires/boots</b> — and held both numbers by VIN, noting a shared gap does not prove a shared plug. <b>Fences:</b> the Blackwing LT4 gap in that table (0.725-0.875 mm, set of 8) is a different car and is excluded; the 2020-2024 layer numbers (41-103-IP / 41-131) are not carried forward as 2026 headlines. Counterfeit floor is checked on seller/listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
+},
+// Batch 2936: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Cadillac CT5',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes THREE engines, per this catalog\'s verified 2025 entries: the 2.0L LSY (dexos1 0W-20, 5.3 qt), the 3.0L LGY twin-turbo (dexos1 5W-30; RWD 6.0 qt vs AWD 6.5 qt) and the CT5-V Blackwing 6.2L LT4 (dexosR 0W-40, 9.0 qt - NOT dexos1) - three different assemblies; none substitutes for another, and nothing is borrowed from the CT4. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2936: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Cadillac CT5',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified 2025 entries: the automatic on DEXRON ULV only (not DEXRON-VI or DEXRON-HP), and the Blackwing 6-speed manual on DEXRON III ATF - the manual takes neither gear oil nor the automatic\'s ULV. No dipstick on the automatic. RWD and AWD units differ; order by the VIN, engine and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install on the automatic. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1742,1743,1744,1745,1746,1747,1748,1749,1750,1751,10200,10201,10202,10203,10204,10205,10206,10207,10208,10209,10210,10211,10212,10213,10214,10215,10216,10217,10218,10219,10220,10221,12436,12437,12438,12439,12440,12441,12442,12443,12444,12445,12446,12447,12448,12449,12450,12451,12452,12453,12454,12455,12456,12457,12458,12459,12460,12461,12462,12463,12464,12465,23315,23316,23317,23318,23319,23320,23321,23322,23323,23324]);
+], [1742,1743,1744,1745,1746,1747,1748,1749,1750,1751,10200,10201,10202,10203,10204,10205,10206,10207,10208,10209,10210,10211,10212,10213,10214,10215,10216,10217,10218,10219,10220,10221,12436,12437,12438,12439,12440,12441,12442,12443,12444,12445,12446,12447,12448,12449,12450,12451,12452,12453,12454,12455,12456,12457,12458,12459,12460,12461,12462,12463,12464,12465,23315,23316,23317,23318,23319,23320,23321,23322,23323,23324,54749,54750]);

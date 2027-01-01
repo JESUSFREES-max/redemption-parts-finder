@@ -717,5 +717,27 @@ rows: [
 { brand: 'Honda/Acura (OEM)', part: '12290-5PA-A01 (set of 4) — CARRIED from the live 2024-2025 Type S layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Acura primary source read this run prints a plug type, so the plug is labelled carried, never 2026-verified — the job quantity is stated plainly in the headline (<b>set of 4</b> for this four-cylinder, verified as an in-line 4 in the 2026 fact sheet; a single plug is never the job). The 2026 fact sheet\'s tune-up line (100,000 +/- miles, no scheduled tune-ups) is the only plug-adjacent 2026 primary statement read this run and it names no plug. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Integra Type S spark-plug entry records the plug verified FOR THE TYPE S BY NAME from the car\'s own book — the Integra owner-manual Specifications on Honda techinfo carry the plug columns by model and the column explicitly headed <b>INTEGRA TYPE-S names NGK ILZKAR8J8SY</b> (NGK stock <b>95660</b>); Honda/Acura <b>12290-5PA-A01</b> is that plug in a Honda box. <b>Warnings carried with the plug:</b> the 5PA number was ALSO an old 1.5T plug number in earlier Honda use — buy it against THIS car\'s manual column, not an old listing; the current 1.5T plug (DILKAR8P8SY / 12290-6A0-A01) is a DIFFERENT plug and never crosses; the FL5-era secondary claim ILZKAR8H8S / 12290-59B-003 was rejected in the live Civic layer and is not revived here. Honda publishes no gap figure for this plug, so none is printed. Buy the genuine plug when buying — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows.'
+},
+// Batch 2934: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024 Acura Integra Type S',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura/Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE engine, per this catalog\'s verified entries: the 2.0L (1,996 cm3) Type S engine (Acura Genuine 0W-20 SN or higher, 5.7 US qt with filter; premium 93 octane or higher) - it is NOT the 1.5L Integra assembly, and no 1.5L part (including its different A/C compressor oil) substitutes here. Output figures are HELD in this catalog and are not claimed here. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2934: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024 Acura Integra Type S',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura/Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: a 6-speed manual with Rev Match only, on Acura MTF, 2.3 US qt change - there is no automatic or CVT on the Type S, and the 1.5L CVT HCF-2 fluid never goes in this car. Ratios, final drive, LSD hardware and clutch numbers are HELD in this catalog and are not borrowed from the Civic Type R. Order by the VIN. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1407,1408,1409,1410,4454,4455,4456,4457,4458,4459,4460,4461,4462,4463,4464,4465,11389,11390,11391,11392,11393,11394,11395,11396,11397,11398,11399,11400,11401,11402,11403,11404,11405,11406,11407,11408,11409,11410,11411,11412,23675,23676,23677,23678,23679,23680,23681,23682,23683,23684]);
+], [1407,1408,1409,1410,4454,4455,4456,4457,4458,4459,4460,4461,4462,4463,4464,4465,11389,11390,11391,11392,11393,11394,11395,11396,11397,11398,11399,11400,11401,11402,11403,11404,11405,11406,11407,11408,11409,11410,11411,11412,23675,23676,23677,23678,23679,23680,23681,23682,23683,23684,54745,54746]);

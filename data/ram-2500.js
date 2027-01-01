@@ -1131,5 +1131,27 @@ rows: [
 { brand: 'Ram (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Ram source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2832-2836). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this pickup actually takes, by powertrain: the TorqueFlite 8-speed automatic (8HP75-LCV) behind the 6.4L HEMI gas, and the reinforced TorqueFlite HD 8-speed automatic (8AP1075) behind the High-Output Cummins diesel - the diesel unit is built for 1,075 lb-ft and the two units do NOT interchange. There is no manual version of this US pick. 4x2 and 4x4 versions are ordered separately; the 4x4 transfer case is a separate assembly. Order by powertrain, drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2932: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Ram', model: '2500', y0: 2019, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2019-2024 Ram 2500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is scoped, per this catalog\'s verified entries, to the 6.4L Hemi V8 GAS engine only (410 hp; SAE 0W-40 full synthetic, MS-12633 in the 2019-2021 books and MS-A0921 in the 2022-2024 books, 7.0 qt with filter; 16 plugs, two per cylinder) - the 6.7L Cummins diesel is not this entry and its assembly never substitutes here. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2932: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Ram', model: '2500', y0: 2019, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2019-2024 Ram 2500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this pick actually takes, per this catalog\'s verified entries: the ZF 8HP75 8-speed automatic (sticker-named 8HP75-LCV on the 6.4L) on Mopar ZF 8 & 9 Speed ATF only - never ATF+4. There is no dipstick and the manual lists no transmission capacity. 2WD and 4WD units differ (4WD adds the BW 44-46/44-47 transfer case); order by the VIN and drivetrain actually fitted, and TCM programming / shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [742,743,744,745,4156,4157,4158,4159,4160,4161,4162,4163,4164,10290,10291,10292,10293,10294,10295,10296,10297,10298,10299,10300,10301,10302,10303,10304,10305,10306,10307,10308,10309,10310,10311,11927,11928,11929,11930,11931,11932,11933,11934,11935,11936,11937,11938,11939,11940,11941,11942,11943,11944,11945,11946,11947,11948,11949,11950,11951,11952,11953,11954,11955,11956,19522,19523,19524,19525,19526,19527,19528,19529,19530,19531,19532,19533,19534,19535,19536,19537,19538,19539,19540,19541,19542,19543,19544,19545,19546,19547,19548,19549,19550,19551,19552,19553,19554,19555,19556,19557,19558,19559,19560,19561,19562,19563,54549,54550]);
+], [742,743,744,745,4156,4157,4158,4159,4160,4161,4162,4163,4164,10290,10291,10292,10293,10294,10295,10296,10297,10298,10299,10300,10301,10302,10303,10304,10305,10306,10307,10308,10309,10310,10311,11927,11928,11929,11930,11931,11932,11933,11934,11935,11936,11937,11938,11939,11940,11941,11942,11943,11944,11945,11946,11947,11948,11949,11950,11951,11952,11953,11954,11955,11956,19522,19523,19524,19525,19526,19527,19528,19529,19530,19531,19532,19533,19534,19535,19536,19537,19538,19539,19540,19541,19542,19543,19544,19545,19546,19547,19548,19549,19550,19551,19552,19553,19554,19555,19556,19557,19558,19559,19560,19561,19562,19563,54549,54550,54741,54742]);

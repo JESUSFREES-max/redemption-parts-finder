@@ -729,5 +729,27 @@ rows: [
 { brand: 'GM spec', part: 'Spark plugs (set of 4, each base engine) — numbers HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number for either base engine, so none is headlined — the job quantity (<b>set of 4</b> per engine) is the only headline, because a single plug is never the job. CARRIED CONTEXT (labelled): this catalog\'s live 2025 CT4 layer records for BOTH base engines from the 2025 book — <b>gap 0.65-0.75 mm (0.026-0.030 in), preset, re-gapping not recommended; replacement every 60,000 miles</b> — and held both numbers there too: a shared gap is not shared-part proof. The earlier-layer numbers are named here only as do-not-carry warnings: <b>41-103-IP (GM 55504354) for the 2.0L and 41-106-IP (GM 12688094) for the 2.7L</b> are verified in this catalog only through 2024. <b>Traps:</b> the fenced-out Blackwing plug (wider 0.75-0.90 mm gap, set of 6) never fits this scope, and the NGK chart cross for plain 41-103 is not a cross for 41-103-IP. Counterfeit floor is checked on seller/listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 2935: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'CT4', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Cadillac CT4',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes THREE engines, per this catalog\'s verified 2025 entries: the 2.0L LSY (dexos1 0W-20, 5.3 qt), the 2.7L L3B (dexos1 5W-30, 6.0 qt) and the CT4-V Blackwing 3.6L LF4 twin-turbo (dexos1 5W-30, 7.0 qt) - three different assemblies with different oil specs and capacities; none substitutes for another, and the model name alone settles nothing. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2935: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'CT4', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Cadillac CT4',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified 2025 entries: automatics split by unit - the 8-speed takes DEXRON-HP and the 10-speed takes DEXRON ULV, and those fluids are not interchangeable - plus the Blackwing 6-speed manual on DEXRON III ATF. Which speed count the LSY and L3B cars carry is NOT printed in the pages read in this catalog, so the unit is identified by VIN before ordering. RWD and AWD units differ; order by the VIN, engine and drivetrain actually fitted, and TCM programming / adaptation relearn with a capable scan tool after install on automatics. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1735,1736,1737,1738,1739,1740,1741,10709,10710,10711,10712,10713,10714,10715,10716,10717,10718,10719,10720,10721,10722,10723,10724,10725,10726,10727,10728,10729,10730,10731,12586,12587,12588,12589,12590,12591,12592,12593,12594,12595,12596,12597,12598,12599,12600,12601,12602,12603,12604,12605,12606,12607,12608,12609,12610,12611,12612,12613,12614,12615,12616,23385,23386,23387,23388,23389,23390,23391,23392,23393,23394]);
+], [1735,1736,1737,1738,1739,1740,1741,10709,10710,10711,10712,10713,10714,10715,10716,10717,10718,10719,10720,10721,10722,10723,10724,10725,10726,10727,10728,10729,10730,10731,12586,12587,12588,12589,12590,12591,12592,12593,12594,12595,12596,12597,12598,12599,12600,12601,12602,12603,12604,12605,12606,12607,12608,12609,12610,12611,12612,12613,12614,12615,12616,23385,23386,23387,23388,23389,23390,23391,23392,23393,23394,54747,54748]);
