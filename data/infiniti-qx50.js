@@ -302,5 +302,27 @@ rows: [
 { brand: 'Infiniti spec', part: 'EPS (no fluid)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Infiniti 2024 trim specifications: <b>Rack Electric Power Steering (Rack EPS) included across trims</b>, steering ratio 15.3 in press specifications, MacPherson front/multi-link rear. EPS primary-read in 2024 specs; no power-steering fluid appears in the capacities tables read (2019-2021, 2023, 2025), consistent with electric steering, but EPS was not independently confirmed for every year. <b>Any QX50 power steering fluid listing is the old hydraulic car or a generic chart.</b> Steering faults are electrical/rack diagnosis, not a fluid flush. Grey rows placeholders only.'
+},
+// Batch 2911: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2019-2025 Infiniti QX50',
+oemBrand: 'Infiniti (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Infiniti source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2907-2911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick takes ONE engine for 2019-2025, per this catalog\'s verified spec entry: the KR20DDET 2.0L VC-Turbo (268 hp, 280 lb-ft, timing-chain camshaft drive) - the variable-compression hardware is integral to this engine, so no conventional 2.0L assembly substitutes. Note the recall context carried in this catalog for 2019-2022 cars under NHTSA 25V437 before ordering. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2911: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2019-2025 Infiniti QX50',
+oemBrand: 'Infiniti (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Infiniti source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2907-2911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified fluid entry: a CVT on Genuine NISSAN CVT Fluid NS-3 only - capacity is HELD in this catalog because the manuals print a dash for it, so no capacity is claimed here. No conventional automatic or manual is catalogued for this pick. Order by the VIN and drivetrain actually fitted (FWD/AWD), and CVT programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2172,2173,2174,2175,2176,2177,2178,2179,10026,10027,10028,10029,10030,10031,10032,10033,10034,10035,10036,10037,10038,10039,10040,10041,10042,10043,10044,10045,10046,10047]);
+], [2172,2173,2174,2175,2176,2177,2178,2179,10026,10027,10028,10029,10030,10031,10032,10033,10034,10035,10036,10037,10038,10039,10040,10041,10042,10043,10044,10045,10046,10047,54699,54700]);
