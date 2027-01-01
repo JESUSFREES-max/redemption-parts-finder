@@ -373,5 +373,27 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'Rear rotor, 325 mm solid (OEM number held)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Spec-verified entry — Mazda\'s own CX-9 spec decks give the rear disc as <b>325 mm (12.8 in) solid</b>, against a 320 mm (12.6 in) ventilated front disc: <b>the rear disc is larger in diameter than the front, and that is not a typo</b> — do not \'correct\' a rear-rotor listing that shows 325 mm, and do not order a front rotor for the rear axle. <b>Held:</b> the OEM rear rotor number was not verified from a Mazda or maker primary catalog this pass, so no rotor number is printed rather than guessed; confirm by VIN at a Mazda parts counter. The rear axle carries the electric parking brake — follow the factory maintenance-mode procedure before pressing the rear caliper pistons back. Priced each — rotors are replaced in pairs. <b>Trap:</b> the 2007–2015 CX-9\'s brake hardware belongs to a different car and does not carry over. No verified specific listing — grey rows.'
+},
+// Batch 2970: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2016-2023 Mazda CX-9',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2967-2971). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every US CX-9 in this scope takes ONE engine, per this catalog\'s verified entries cross-checked in the 2018, 2019, 2020 and 2023 manuals: the SKYACTIV-G 2.5T turbo (SAE 5W-30, 5.1 US qt with filter, plugs PY8V-18-110). Trap carried from the catalog: do not use the 0W-20 grade of the non-turbo Mazda cars for this turbo, and NGK ILKAR7L11 is the non-turbo plug despite retail pages attaching it to this vehicle. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2970: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2016-2023 Mazda CX-9',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2967-2971). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: the SKYACTIV-Drive 6-speed automatic on Mazda Genuine ATF FZ only (quart 0000-FZ-113E-01, blue), total capacity 8.5 US qt (8.0 L) - a total figure, not a drain-and-fill quantity. Mazda Service Alert SA-079/24 lists the 2016-2023 CX-9 for ATF-FZ only and warns non-FZ fluid is not covered for reliability/warranty. FWD and AWD units differ; order by VIN and drivetrain; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [249,250,251,252,3707,3708,3709,3710,3711,3712,3713,3714,3715,3716,8095,8096,8097,8098,8099,8100,8101,8102,8103,8104,8105,8106,8107,8108,8109,8110,8111,8112,8113,8114,8115]);
+], [249,250,251,252,3707,3708,3709,3710,3711,3712,3713,3714,3715,3716,8095,8096,8097,8098,8099,8100,8101,8102,8103,8104,8105,8106,8107,8108,8109,8110,8111,8112,8113,8114,8115,54817,54818]);
