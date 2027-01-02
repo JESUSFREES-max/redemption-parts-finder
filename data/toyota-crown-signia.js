@@ -928,5 +928,27 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2717-2721). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an eCVT (planetary power-split hybrid transaxle) only for 2026, with electronic on-demand AWD - the rear axle is driven by an electric motor with no mechanical propshaft, so the rear drive unit is part of the drivetrain job, and there is no manual or conventional automatic Crown Signia this year. Order by the unit actually fitted; hybrid system initialization and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3063: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'Crown Signia', y0: 2025, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025-2026 Toyota Crown Signia',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3062-3066). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The engine verified in this pick is the 2.5L A25A-FXS hybrid: oil filter 90915-YZZN1, engine air filter 17801-F0020 (MVP 17801-YZZ16), no accessory drive belt (accessories are electrically driven), and the electric A/C compressor requires ND-OIL 11-type oil. This is a hybrid long block - it does not interchange with a non-hybrid 2.5L assembly. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3063: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'Crown Signia', y0: 2025, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2025-2026 Toyota Crown Signia',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3062-3066). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified entries: the hybrid eCVT transaxle on Toyota Genuine ATF WS only (00289-ATFWS), 4.2 L (4.4 qt) reference capacity, filled to 0-5 mm below the filler-plug lip. Trap: the rear e-motor transaxle on this AWD car is a separate unit - do not order a front transaxle for a rear-unit failure or the reverse. Order by VIN and unit position; programming / relearn per factory procedure after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [648,649,1951,4476,4477,4478,4479,4480,4481,4482,4483,4484,4485,5709,5710,5711,5712,5713,5714,5715,5716,5717,5718,5719,5720,5721,5722,5723,5724,5725,5726,5727,5728,22287,22288,22289,22290,22291,22292,22293,22294,22295,22296,22297,22298,22299,22300,22301,22302,22303,22304,22305,22306,22307,22308,22309,22310,22311,22312,22313,22314,22315,22316,22317,22318,22319,22320,22321,22322,22323,22324,22325,22326,54313,54314]);
+], [648,649,1951,4476,4477,4478,4479,4480,4481,4482,4483,4484,4485,5709,5710,5711,5712,5713,5714,5715,5716,5717,5718,5719,5720,5721,5722,5723,5724,5725,5726,5727,5728,22287,22288,22289,22290,22291,22292,22293,22294,22295,22296,22297,22298,22299,22300,22301,22302,22303,22304,22305,22306,22307,22308,22309,22310,22311,22312,22313,22314,22315,22316,22317,22318,22319,22320,22321,22322,22323,22324,22325,22326,54313,54314,55003,55004]);

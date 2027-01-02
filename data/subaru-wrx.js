@@ -644,5 +644,27 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2872-2876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this sedan actually takes, by trim: a fully-synchronized 6-speed manual (standard on Premium/Limited/tS, paired with the viscous-coupling centre-differential AWD) and the Subaru Performance Transmission - a CVT with 8-speed manual mode and paddle shifters (optional on Premium/Limited, standard and only choice on the GT, paired with Variable Torque Distribution AWD). Symmetrical all-wheel drive is standard on every car. The manual and SPT units do NOT interchange, and their centre differentials differ. Order by transmission type and the unit actually fitted; the manual takes its specified gear oil and the SPT takes only its specified CVT fluid (the exact CVTF for this car is confirmed by VIN - never Extra MT/GL-5 in the CVT), and TCM programming and shift adaptation relearn with a capable scan tool after install on the SPT. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3062: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2022-2024 Subaru WRX',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3062-3066). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The engine verified in this pick is the 2.4L FA24 turbo: oil filter 15208AA170, plugs NGK SILKFR8A6 (96698) set of 4 pre-gapped 0.024 in, oil SAE 0W-20 synthetic API SP / ILSAC GF-6A at 4.8 US qt, coolant SUBARU SUPER COOLANT SOA868V9272. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3062: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2022-2024 Subaru WRX',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3062-3066). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes per its own verified entries: the 6-speed manual (factory fill SUBARU Extra MT, SOA748V0100, capacity 3.5 US qt) and the CVT automatic - the manual and CVT units do NOT interchange, and no CVT fluid number for this pick was verified in this catalog\u2019s WRX entries, so none is printed here. Coolant capacity also splits by transmission (9.0 US qt manual / 9.2 US qt CVT), which is why the transmission fitted must be confirmed first. Order by VIN and transmission type; TCM programming / adaptation relearn with a capable scan tool after install on CVT cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [511,512,513,514,1989,1990,1991,1992,1993,3931,3932,3933,3934,3935,3936,3937,3938,3939,11957,11958,11959,11960,11961,11962,11963,11964,11965,11966,11967,11968,11969,11970,11971,11972,11973,11974,11975,11976,11977,11978,11979,11980,11981,11982,11983,11984,11985,11986,23335,23336,23337,23338,23339,23340,23341,23342,23343,23344,54623,54624]);
+], [511,512,513,514,1989,1990,1991,1992,1993,3931,3932,3933,3934,3935,3936,3937,3938,3939,11957,11958,11959,11960,11961,11962,11963,11964,11965,11966,11967,11968,11969,11970,11971,11972,11973,11974,11975,11976,11977,11978,11979,11980,11981,11982,11983,11984,11985,11986,23335,23336,23337,23338,23339,23340,23341,23342,23343,23344,54623,54624,55001,55002]);
