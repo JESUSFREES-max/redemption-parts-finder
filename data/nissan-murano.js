@@ -1128,5 +1128,27 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2832-2836). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this crossover actually takes: a 9-speed torque-converter automatic on every 2025 grade - new for this generation, replacing the Xtronic CVT of the old car, and the two units do NOT interchange. Front-wheel drive (SV only) and all-wheel drive versions are ordered separately. Order by drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3022: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Murano', y0: 2021, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2021-2024 Nissan Murano',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3022-3026). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. One engine covers every US Murano in this scope per this catalog\'s verified entries: the VQ35DE 3.5L V6 (3,498 cc, DOHC, timing chain, compression 10.3:1; Genuine NISSAN Motor Oil 0W-20, 5-1/8 US qt with filter; plugs FXE22HR-11, gap 0.043 in). The 2025+ Murano is a different 2.0L turbo car and does NOT interchange. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3022: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Murano', y0: 2021, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2021-2024 Nissan Murano',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3022-3026). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes, per this catalog\'s verified entries: a continuously variable transaxle (CVT), front-wheel drive or AWD (AWD adds the transfer case - a separate assembly). Fluid is Genuine NISSAN CVT Fluid NS-3 ONLY - the manuals print no capacity, warn not to mix fluids and not to use ATF or manual fluid in it. Order by VIN and drive; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [597,598,599,608,3737,3738,3739,3740,3741,3742,3743,3744,3745,3746,8687,8688,8689,8690,8691,8692,8693,8694,8695,8696,8697,8698,8699,8700,8701,8702,8703,8704,8705,8706,12806,12807,12808,12809,12810,12811,12812,12813,12814,12815,12816,12817,12818,12819,12820,12821,12822,12823,12824,12825,12826,12827,12828,12829,12830,12831,12832,12833,12834,12835,12836,12837,21847,21848,21849,21850,21851,21852,21853,21854,21855,21856,21857,21858,21859,21860,21861,21862,21863,21864,21865,21866,21867,21868,21869,21870,21871,21872,21873,21874,21875,21876,21877,21878,21879,21880,21881,21882,21883,21884,21885,21886,54367,54368,54545,54546]);
+], [597,598,599,608,3737,3738,3739,3740,3741,3742,3743,3744,3745,3746,8687,8688,8689,8690,8691,8692,8693,8694,8695,8696,8697,8698,8699,8700,8701,8702,8703,8704,8705,8706,12806,12807,12808,12809,12810,12811,12812,12813,12814,12815,12816,12817,12818,12819,12820,12821,12822,12823,12824,12825,12826,12827,12828,12829,12830,12831,12832,12833,12834,12835,12836,12837,21847,21848,21849,21850,21851,21852,21853,21854,21855,21856,21857,21858,21859,21860,21861,21862,21863,21864,21865,21866,21867,21868,21869,21870,21871,21872,21873,21874,21875,21876,21877,21878,21879,21880,21881,21882,21883,21884,21885,21886,54367,54368,54545,54546,54921,54922]);
