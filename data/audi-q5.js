@@ -1143,5 +1143,27 @@ rows: [
 { brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2852-2856). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this SUV actually takes, by generation and powertrain: a 7-speed S tronic dual-clutch automatic behind every 2.0L car of both generations and behind the all-new SQ5, and an 8-speed Tiptronic torque-converter automatic behind the outgoing SQ5 only - the S tronic and Tiptronic units do NOT interchange, and neither do the two generations\' S tronic units. quattro all-wheel drive is standard on every version; there is no manual version of this US pick. Order by generation, powertrain and the unit actually fitted; use only the specified transmission fluid for that unit type, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3067: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Audi', model: 'Q5', y0: 2018, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2018-2025 Audi Q5',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3067-3071). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Engines verified in this pick do NOT interchange: the EA888 2.0T four (also the TFSI e PHEV\'s engine) and the SQ5\'s 3.0L EA839 V6 (7.3 L / 7.7 US qt oil with filter, plugs NGK SILKGR9A7ES set of 6) - even their oil filters differ (2.0T 06L115562B family vs SQ5 06M115561H). Never order a Q5 assembly off the other engine\'s line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3067: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Audi', model: 'Q5', y0: 2018, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2018-2025 Audi Q5',
+oemBrand: 'Audi (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Audi (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Audi source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3067-3071). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types split by engine in this pick and do NOT interchange: the 2.0T / TFSI e PHEV cars take the 7-speed S tronic DL382 (Audi S tronic fluid, 40,000-mile service per this catalog\'s own fluid entry), while the SQ5 takes the 8-speed Tiptronic ZF 8HP (G 060 162 / ZF Lifeguard 8). Order by VIN and the unit actually fitted; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1258,1259,1260,1261,1262,1263,1264,5406,5407,5408,5409,5410,5411,5412,5413,5414,5415,5416,5417,5418,5419,5420,5421,5422,5423,5424,5425,15585,15586,15587,15588,15589,15590,15591,15592,15593,15594,15595,15596,15597,15598,15599,15600,15601,15602,15603,15604,15605,15606,15607,15608,15609,15610,15611,15612,15613,15614,15615,15616,15617,15618,15619,15620,15621,21369,21370,21371,21372,21373,21374,21375,21376,21377,21378,21379,21380,21381,21382,21383,21384,21385,21386,21387,21388,21389,21390,21391,21392,21393,21394,21395,21396,21397,21398,21399,21400,21401,21402,21403,21404,21405,21406,21407,21408,21409,54321,54322,54587,54588]);
+], [1258,1259,1260,1261,1262,1263,1264,5406,5407,5408,5409,5410,5411,5412,5413,5414,5415,5416,5417,5418,5419,5420,5421,5422,5423,5424,5425,15585,15586,15587,15588,15589,15590,15591,15592,15593,15594,15595,15596,15597,15598,15599,15600,15601,15602,15603,15604,15605,15606,15607,15608,15609,15610,15611,15612,15613,15614,15615,15616,15617,15618,15619,15620,15621,21369,21370,21371,21372,21373,21374,21375,21376,21377,21378,21379,21380,21381,21382,21383,21384,21385,21386,21387,21388,21389,21390,21391,21392,21393,21394,21395,21396,21397,21398,21399,21400,21401,21402,21403,21404,21405,21406,21407,21408,21409,54321,54322,54587,54588,55011,55012]);

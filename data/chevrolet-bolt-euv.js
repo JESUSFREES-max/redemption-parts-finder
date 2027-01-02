@@ -329,5 +329,27 @@ rows: [
 { brand: 'GM spec', part: 'Coolant reservoir (identify loop)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Pp.239-241 identify <b>three separate reservoirs</b>: cabin heating, high voltage battery, and SPIM/APM/charger module. HV loop uses A/C compressor to cool and an external HV heater to warm; power electronics loop uses electric cooling fan; cabin loop heated by Coolant Heater Control Module. <b>Tamper resistant pressure caps; coolant should only be serviced by a qualified technician.</b> Check cold fill marks after complete cooling; if level not visible or needs adjustment, contact dealer. Capacities p.299: HV 7.0 L, power electronics 3.8 L, heater 2.0 L; schedule p.293 drain/fill circuits every 150,000 mi or five years. Reservoir/cap numbers HELD. Grey rows.'
+},
+// Batch 3069: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Bolt EUV', y0: 2023, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023 Chevrolet Bolt EUV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative in substance: this is a pure battery-electric car - there is NO internal-combustion engine assembly on this vehicle, so there is no long-block to order. Propulsion is by a single electric drive unit - see the transmission assembly entry, which is this vehicle\'s drive-unit entry. This pick\'s own entries fence the supporting systems (three separate coolant loops with tamper-resistant caps; electric power steering - no PS fluid). This entry exists so the pick is not silently missing from the 340-type tree; do not order an engine for this car. High-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3069: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Bolt EUV', y0: 2023, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2023 Chevrolet Bolt EUV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3067-3071). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: there is no conventional gearbox - propulsion is by a single-speed electric drive / reduction-gear unit. This catalog\'s own Bolt EUV fluid entry holds that unit\'s fluid as \'see your dealer\', so no fluid number or capacity is printed here either. Order by VIN and drive configuration; programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3162,3163,3164,3165,3166,3167,3168,3169,3170,11197,11198,11199,11200,11201,11202,11203,11204,11205,11206,11207,11208,11209,11210,11211,11212,11213,11214,11215,11216,11217,11218,11219,11220]);
+], [3162,3163,3164,3165,3166,3167,3168,3169,3170,11197,11198,11199,11200,11201,11202,11203,11204,11205,11206,11207,11208,11209,11210,11211,11212,11213,11214,11215,11216,11217,11218,11219,11220,55015,55016]);

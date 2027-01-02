@@ -344,5 +344,27 @@ rows: [
 { brand: 'BMW spec', part: 'Spark plugs (set of 4 for the 4-cylinder car / set of 6 for the 6-cylinder car) — number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b> for the 330i four-cylinder, <b>set of 6</b> for the M340i six-cylinder; a single plug is never the job). The earlier-year number is named here only as a do-not-carry warning: <b>BMW 12122455258 = NGK SILZKGR8E8S (stock 96206)</b> is verified in this catalog for the 2019-2024 G20 330i ONLY, and that live entry carries a <b>hard scope stop — 2025 and later cars take a different High Power plug, do NOT use this number on a 2025+ car</b> — so it is expressly NOT carried to 2026. No M340i plug number is carried in the live 3 Series layer and none is invented here. No gap figure is printed, because no primary source read this run or the live layer prints one for 2026. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
+},
+// Batch 3068: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'BMW', model: '3 Series', y0: 2019, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2019-2025 BMW 3 Series',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3067-3071). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Engines verified in this pick do NOT interchange: the 330i\'s 2.0L turbo B46/B48 (0W-20 BMW Longlife-17 FE+, about 5.25 L) and the M340i\'s 3.0L turbo B58 (0W-20 LL-17 FE+). Never order a G20 assembly off the other engine\'s line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3068: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'BMW', model: '3 Series', y0: 2019, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2019-2025 BMW 3 Series',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3067-3071). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified entries: the ZF 8-speed automatic (BMW ATF 3+). Trap: xDrive cars carry a separate transfer case on BMW DTF 1 (83222409710) - it is not the transmission and its fluid does not substitute. Order by VIN, engine and drivetrain (sDrive vs xDrive); TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1227,1228,1229,1230,5266,5267,5268,5269,5270,5271,5272,5273,5274,5275,5276,5277,5278,5279,5280,5281,5282,5283,5284,5285,23565,23566,23567,23568,23569,23570,23571,23572,23573,23574]);
+], [1227,1228,1229,1230,5266,5267,5268,5269,5270,5271,5272,5273,5274,5275,5276,5277,5278,5279,5280,5281,5282,5283,5284,5285,23565,23566,23567,23568,23569,23570,23571,23572,23573,23574,55013,55014]);
