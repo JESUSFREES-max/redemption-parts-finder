@@ -403,5 +403,27 @@ rows: [
 { brand: 'GM spec', part: '12V battery — part number and group size HELD for 2026 (held in the live prior-year layer too), see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'HELD honestly for 2026 — the headline itself is held, exactly as the live prior-year layer holds it. The Blazer EV still carries a conventional 12V battery (under a cover in the underhood compartment) that runs the locks, lights, screens and controls, and a flat 12V battery leaves this EV unresponsive even with a fully charged traction battery — but no primary source read this run (and no GM source retrieved for the live layer either) publishes this car\'s 12V group size, rating or part number, so none is printed and none is carried across from another GM EV. The live layer does NOT verify an AGM construction claim for this car\'s 12V battery, so none is asserted here — the AGM/VRLA wording in the battery-pack entry\'s storage guidance is about the tender used on the 12V battery during storage, carried as recorded. <b>Trap:</b> do not order the gasoline Blazer\'s battery for this car on nameplate logic — the EV is a different vehicle. The label on the battery removed is the fitment authority until a GM catalog number verifies. Grey rows.'
+},
+// Batch 2993: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Blazer EV', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Chevrolet Blazer EV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a pure electric vehicle and has NO internal-combustion engine assembly - there is no engine to order for this vehicle. Propulsion is by electric drive unit(s), which are the transmission-assembly entry for this vehicle (a single-speed drive unit is its transmission entry). Any listing selling an \'engine\' for this vehicle is mislabelled or is a drive-unit/motor listing - check what it actually is before ordering. Per this catalog\'s verified 2025 entries, this EV has multiple coolant circuits (battery, drive units, cabin) on ACDelco Premix DEX-COOL only, GM-approved DOT 4 brake fluid, and no engine coolant in the gas-car sense. Entry recorded 2027-01-01 (batches 2992-2996, 340-tree reopen stocking) so this vehicle is not counted complete without the assembly question answered.'
+},
+// Batch 2993: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Blazer EV', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Chevrolet Blazer EV',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2992-2996). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: single-speed electric drive unit(s) - front on FWD, front and rear on AWD/SS - on DEXRON ULV Automatic Transmission Fluid per the 2025 manual fluids table; the schedule lists a drive-unit fluid change only under Severe Service, every 72,000 km (45,000 mi), with no normal-service interval printed. There is no multi-gear automatic, no torque converter and no clutch pack to order. Traps carried from the catalog: the gas Blazer\'s engine/transmission assemblies do not apply, and the separate HV battery, SPIM/APM/charger and cabin-heater coolant loops are not part of this drive unit. Order by VIN and driveline; programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3171,3172,3173,3174,3175,3176,3177,3178,3179,10897,10898,10899,10900,10901,10902,10903,10904,10905,10906,10907,10908,10909,10910,10911,10912,10913,10914,10915,10916,10917,23811,23812,23813,23814,23815,23816,23817,23818,23819,23820]);
+], [3171,3172,3173,3174,3175,3176,3177,3178,3179,10897,10898,10899,10900,10901,10902,10903,10904,10905,10906,10907,10908,10909,10910,10911,10912,10913,10914,10915,10916,10917,23811,23812,23813,23814,23815,23816,23817,23818,23819,23820,54863,54864]);

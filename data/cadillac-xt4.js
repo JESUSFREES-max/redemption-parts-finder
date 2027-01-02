@@ -741,5 +741,27 @@ rows: [
 { brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Cadillac source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2641-2645). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a 9-speed automatic only - units differ by FWD vs AWD and they do NOT interchange. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2992: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2019-2024 Cadillac XT4',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2992-2996). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The US XT4 in this pick is single-engine, per this catalog\'s verified entries: the 2.0L L4 Turbo (LSY, VIN 4) - SIDI, DOHC VVT, sliding cam, twin-scroll turbo, AFM cylinder deactivation, 237 hp / 258 lb-ft at launch (later pressroom ratings print 235 hp - a rating change, not a different engine). It takes full synthetic dexos1 SAE 0W-20, 5.0 L (5.3 qt) with filter, ACDelco PF66 (not PF64 - different threads, never interchange). Traps carried from the catalog: the US XT4 never got the CT4/CT5 2.7L L3B or the Europe diesel, and 2.7 parts do not belong here. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2992: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2019-2024 Cadillac XT4',
+oemBrand: 'Cadillac (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cadillac (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2992-2996). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: the Hydra-Matic 9T50 (RPO M3H) transverse 9-speed automatic, on DEXRON-VI - severe-service change every 45,000 miles per the owner book; drain/total capacity and filter serviceability were not verified in GM primary data, so no capacity figure is printed here and the level is set by the service procedure. Traps carried from the catalog: Ford\'s co-developed 8-speed ULV/MERCON logic and GM 10-speed DEXRON ULV do not transfer here. Order by VIN and driveline (FWD/AWD); TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1718,1719,1720,1721,1722,1723,1724,1725,1726,9982,9983,9984,9985,9986,9987,9988,9989,9990,9991,9992,9993,9994,9995,9996,9997,9998,9999,10000,10001,10002,10003,16190,16191,16192,16193,16194,16195,16196,16197,16198,16199,16200,16201,16202,16203,16204,16205,16206,16207,16208,16209,16210,16211,16212,16213,16214,16215,16216,16217,16218,16219,16220,16221,16222,16223,16224,16225,16226,16227,16228,16229,54163,54164]);
+], [1718,1719,1720,1721,1722,1723,1724,1725,1726,9982,9983,9984,9985,9986,9987,9988,9989,9990,9991,9992,9993,9994,9995,9996,9997,9998,9999,10000,10001,10002,10003,16190,16191,16192,16193,16194,16195,16196,16197,16198,16199,16200,16201,16202,16203,16204,16205,16206,16207,16208,16209,16210,16211,16212,16213,16214,16215,16216,16217,16218,16219,16220,16221,16222,16223,16224,16225,16226,16227,16228,16229,54163,54164,54861,54862]);

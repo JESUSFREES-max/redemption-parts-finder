@@ -673,5 +673,27 @@ rows: [
 { brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2667-2671). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD only - units differ by engine and they do NOT interchange. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2996: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2022-2025 Genesis GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2992-2996). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick spans TWO engines per this catalog\'s verified entries, and they do not substitute: the 2.5 T-GDI I4 (SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6, 6.5 US qt / 6.2 L with filter) and the 3.5 T-GDI V6 (0W-30 full synthetic, 7.4 qt per the owner manual; its oil filter is the cartridge Genesis 26320-3N000, while the 2.5T filter is a different, still-unverified number - the transverse Sonata/Santa Fe cartridge 26350-2S000 does NOT fit this longitudinal car). Full synthetic is required on both - a lower-grade oil forces the severe schedule. No GV70 plug number is printed in this catalog (held, candidate crosses are not verification). Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2996: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2022-2025 Genesis GV70',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2992-2996). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: an 8-speed automatic on both engines, on GS ATF SP-IV-RR / Genesis-Hyundai genuine ATF SP-IV-RR ONLY, total capacity 9.7 US qt (9.2 L). Under normal usage Genesis requires no check or service; under severe usage replace every 60,000 mi. Do not substitute a generic multi-vehicle ATF that does not name the SP-IV-RR specification. AWD hardware, the transfer case, differentials and the e-LSD (where fitted) are separate assemblies with their own fluid entries in this catalog - they are not part of this transmission assembly. Order by VIN and engine; TCU programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2117,2118,2119,2120,2348,2349,2350,2351,2352,2353,2354,2355,2356,2357,2358,2359,2360,4229,4230,4231,4232,4233,4234,4235,4236,22367,22368,22369,22370,22371,22372,22373,22374,22375,22376,22377,22378,22379,22380,22381,22382,22383,22384,22385,22386,22387,22388,22389,22390,22391,22392,22393,22394,22395,22396,22397,22398,22399,22400,22401,22402,22403,22404,22405,22406,54211,54212]);
+], [2117,2118,2119,2120,2348,2349,2350,2351,2352,2353,2354,2355,2356,2357,2358,2359,2360,4229,4230,4231,4232,4233,4234,4235,4236,22367,22368,22369,22370,22371,22372,22373,22374,22375,22376,22377,22378,22379,22380,22381,22382,22383,22384,22385,22386,22387,22388,22389,22390,22391,22392,22393,22394,22395,22396,22397,22398,22399,22400,22401,22402,22403,22404,22405,22406,54211,54212,54869,54870]);
