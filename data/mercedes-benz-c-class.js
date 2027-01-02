@@ -271,5 +271,27 @@ rows: [
 { brand: 'Mercedes-Benz spec', part: 'Washer fluid (fill as required)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Spec entry — the W205 books carry washer fluid as an <b>as-required fill with no printed reservoir capacity, so none is claimed</b>. Use automotive windshield washer fluid rated for your region\'s freeze protection. Never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+},
+// Batch 3047: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2015-2021 Mercedes-Benz C-Class',
+oemBrand: 'Mercedes-Benz (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mercedes-Benz (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mercedes-Benz source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3047-3051). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The verified C 300 engines in this catalog\'s W205 entries do NOT interchange: the 2015-2018 M274 and the 2019-2021 M264, which share only the cartridge filter A2701800109. Oil is by approval, not brand: MB-Approval 229.51, 229.52 or 229.61 (229.71 recommended), fill with filter 7.0 US qt RWD / 6.3 US qt 4MATIC. This pick\'s range also spans other C-Class trims and engines whose assemblies differ again - never order any C-Class assembly off a C 300 line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3047: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
+title: 'Transmission Assembly (Complete) \u2014 2015-2021 Mercedes-Benz C-Class',
+oemBrand: 'Mercedes-Benz (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mercedes-Benz (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mercedes-Benz source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3047-3051). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified entries: the 9G-Tronic (725.0) automatic on MB 236.17 gold ATF only (genuine A 002 989 06 03 12). Trap: never use the blue MB 236.15 fluid - that is the older 7G-Tronic\'s fluid and it can damage this unit; a handful of earliest 2015 cars were built with the 7-speed, so confirm the unit fitted by VIN. The 9G-Tronic has no separate drop-in filter - its filters live inside the oil pan A7252703707. Order by VIN and drivetrain (RWD vs 4MATIC); TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1231,1232,1233,1234,1235,1236,5306,5307,5308,5309,5310,5311,5312,5313,5314,5315,5316,5317,5318,5319,5320,5321,5322,5323,5324,5325]);
+], [1231,1232,1233,1234,1235,1236,5306,5307,5308,5309,5310,5311,5312,5313,5314,5315,5316,5317,5318,5319,5320,5321,5322,5323,5324,5325,54971,54972]);

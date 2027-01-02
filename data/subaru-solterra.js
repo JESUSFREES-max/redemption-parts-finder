@@ -683,5 +683,27 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2747-2751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: single-ratio (single-speed) electric drive units - one eAxle transaxle at the front and one at the rear, all-wheel drive only on every 2026 trim; there is no FWD/single-motor version, no multi-gear automatic, CVT or manual. Front and rear units do NOT interchange. XT trims (Limited XT / Touring XT, 338 hp combined) use uprated motors versus the 233 hp standard cars, so XT and non-XT units do NOT interchange either - verify the unit position and trim against the parts catalog before ordering. Order by the unit actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install; high-voltage procedures apply. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3049: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Subaru', model: 'Solterra', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2025 Subaru Solterra',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative in substance: this is a pure battery-electric car - there is NO internal-combustion engine assembly on this vehicle, so there is no long-block to order. Traction is by the type 1YM permanent-magnet motors (AWD: 80 kW front + 80 kW rear per the owner\'s manual specifications) fed by the 96-cell lithium-ion traction battery (355.2 V nominal, 205 Ah AWD). The propulsion unit is the electric drive unit - see the transmission assembly entry, which is this vehicle\'s drive-unit entry. This entry exists so the pick is not silently missing from the 340-type tree; do not order an engine for this car. High-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3049: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Subaru', model: 'Solterra', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023-2025 Subaru Solterra',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Subaru source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3047-3051). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: there is no conventional gearbox - propulsion is by single-speed electric drive unit(s), front on FWD cars and front + rear on AWD cars, and the front and rear units do not interchange. No drive-unit fluid number or capacity for this pick was verified first-hand in this catalog\'s Solterra entries, so none is printed here. Order by VIN and drive configuration (FWD vs AWD); programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2257,2258,2259,2260,2261,2262,2263,6662,6663,6664,6665,6666,6667,6668,6669,6670,6671,6672,6673,6674,6675,6676,6677,6678,6679,6680,22087,22088,22089,22090,22091,22092,22093,22094,22095,22096,22097,22098,22099,22100,22101,22102,22103,22104,22105,22106,22107,22108,22109,22110,22111,22112,22113,22114,22115,22116,22117,22118,22119,22120,22121,22122,22123,22124,22125,22126,54375,54376]);
+], [2257,2258,2259,2260,2261,2262,2263,6662,6663,6664,6665,6666,6667,6668,6669,6670,6671,6672,6673,6674,6675,6676,6677,6678,6679,6680,22087,22088,22089,22090,22091,22092,22093,22094,22095,22096,22097,22098,22099,22100,22101,22102,22103,22104,22105,22106,22107,22108,22109,22110,22111,22112,22113,22114,22115,22116,22117,22118,22119,22120,22121,22122,22123,22124,22125,22126,54375,54376,54975,54976]);
