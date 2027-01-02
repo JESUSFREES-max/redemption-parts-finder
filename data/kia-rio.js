@@ -357,5 +357,27 @@ rows: [
 { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no belt number or length printed — manuals read publish none and no Kia catalog line was verified by name. Two engines plus A/C equipment make one assumed belt unsafe: photograph routing, record engine (GDI vs MPI) and VIN, confirm the exact belt and inspect tensioner/idlers while in there. Accent belts are not evidence. Grey rows are placeholders only.'
+},
+// Batch 3045: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Kia', model: 'Rio', y0: 2018, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2018-2023 Kia Rio',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3042-3046). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Two engines cover this pick per this catalog\'s verified Rio entries, and they do NOT interchange: the 2018-2019 1.6 GDI and the 2020-2023 1.6 MPI. One spin-on filter serves both (26300-35505, superseding 26300-35504), but the engines themselves, their management and their internals differ - confirm which engine the car has by VIN and year before ordering. Coolant is phosphate-based ethylene glycol (P-HOAT) on both. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3045: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'Rio', y0: 2018, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2018-2023 Kia Rio',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3042-3046). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. No transmission-fluid number or gearbox assembly number for this pick was verified first-hand in this catalog\'s Rio entries, so none is printed here - the Rio run spans the 2018-2019 GDI cars and the 2020-2023 MPI cars, whose gearbox pairings differ, and one assumed unit would be unsafe across that split. Order by VIN, engine and model year; TCM programming / adaptation relearn with a capable scan tool after an automatic install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3553,3554,3555,3556,3557,3558,3559,3560,3561,3562,3563,3564,3565,3566,3567,9149,9150,9151,9152,9153,9154,9155,9156,9157,9158,9159,9160,9161,9162,9163,9164,9165,9166,9167,9168]);
+], [3553,3554,3555,3556,3557,3558,3559,3560,3561,3562,3563,3564,3565,3566,3567,9149,9150,9151,9152,9153,9154,9155,9156,9157,9158,9159,9160,9161,9162,9163,9164,9165,9166,9167,9168,54967,54968]);

@@ -226,5 +226,27 @@ rows: [
 { brand: 'Infiniti spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Coin cell — the Q60 Owner\'s Manual\'s Intelligent Key battery replacement section states: \'Recommended battery: <b>CR2032 or equivalent</b>.\' One cell per key; the manual warns against touching the cell\'s faces and circuit board during the swap. No verified specific listing yet — grey rows.'
+},
+// Batch 3044: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Infiniti', model: 'Q60', y0: 2017, y1: 2022,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2017-2022 Infiniti Q60',
+oemBrand: 'Nissan / Infiniti (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan / Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan / Infiniti (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan/Infiniti source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3042-3046). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The verified engine in this catalog\'s Q60 entries is the VR30DDTT 3.0L twin-turbo V6: oil Genuine Nissan Motor Oil 0W-20 SN, 5-1/8 qt (4.8 L) RWD / 5-3/4 qt (5.4 L) AWD with filter, plugs NGK DILKAR8K8G (96008), set of 6, gap 0.031 in, filter 15208-65F0E. Trap: the 2.0L turbo Q60 takes a different, Mercedes-sourced filter and is a different engine - never order a VR30 assembly for a 2.0L car or the reverse. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3044: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Infiniti', model: 'Q60', y0: 2017, y1: 2022,
+title: 'Transmission Assembly (Complete) \u2014 2017-2022 Infiniti Q60',
+oemBrand: 'Nissan / Infiniti (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan / Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan / Infiniti (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan/Infiniti source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3042-3046). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its Owner\'s Manual: a 7-speed automatic on Genuine Nissan Matic S ATF ONLY - do not mix, and non-equivalent fluid may damage the transmission; the manual states no ATF capacity, so none is invented here. AWD trap: the transfer case takes Genuine Nissan Matic J ATF only - Matic J is NOT the transmission fluid. RWD and AWD units are not assumed interchangeable. Order by VIN and drivetrain; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [202,5749,5750,5751,5752,5753,5754,5755,5756,5757,5758,5759,5760,5761,5762,5763,5764,5765,5766,5767,5768]);
+], [202,5749,5750,5751,5752,5753,5754,5755,5756,5757,5758,5759,5760,5761,5762,5763,5764,5765,5766,5767,5768,54965,54966]);

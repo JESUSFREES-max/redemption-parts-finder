@@ -1162,5 +1162,27 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary GMC source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2847-2851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this pickup actually takes: the Hydra-Matic 8L80 eight-speed automatic behind every 2025 Canyon - there is no manual version of this US pick. Rear-wheel drive is standard on Elevation, with four-wheel drive available; the Elevation 4WD uses a single-speed transfer case while AT4 and Denali carry the two-speed Autotrac transfer case - transfer cases are separate assemblies and do NOT interchange between those systems. Order by drivetrain and the unit actually fitted; use only the specified transmission fluid, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3042: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'GMC', model: 'Canyon', y0: 2023, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2024 GMC Canyon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3042-3046). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. One engine only covers this pick per this catalog\'s verified Canyon manuals (2023 GMNA 16510661; 2024 GMNA 17725387): the 2.7L L4 turbo (L3B), VIN code K, oil SAE 5W-30 dexos1, 6.0 qt with filter, plug gap 0.65-0.75 mm preset, plugs every 60,000 mi, filter PF66. Colorado-twin trap: the Colorado book also lists the lower-output L2R (VIN C) - the Canyon book does not, so never order a Canyon assembly off an L2R line. Diesel trap: no 2.8L Duramax in this generation. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3042: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'GMC', model: 'Canyon', y0: 2023, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2023-2024 GMC Canyon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3042-3046). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes per its own fluids tables: an automatic on DEXRON-HP only. Trap: the transfer case (4WD) takes DEXRON-VI, 1.5 L (1.6 qt) - two DEXRONs, two units, never swap them. Severe service: change automatic transmission fluid and filter every 45,000 mi; no transmission capacity is printed in the manuals, so none is invented here. Order by VIN and drivetrain (2WD vs 4WD); TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [259,260,261,262,289,290,291,292,299,300,838,839,840,841,9109,9110,9111,9112,9113,9114,9115,9116,9117,9118,9119,9120,9121,9122,9123,9124,9125,9126,9127,9128,12679,12680,12681,12682,12683,12684,12685,12686,12687,12688,12689,12690,12691,12692,12693,12694,12695,12696,12697,12698,12699,12700,12701,12702,12703,12704,12705,12706,12707,12708,12709,20278,20279,20280,20281,20282,20283,20284,20285,20286,20287,20288,20289,20290,20291,20292,20293,20294,20295,20296,20297,20298,20299,20300,20301,20302,20303,20304,20305,20306,20307,20308,20309,20310,20311,20312,20313,20314,20315,20316,20317,20318,20319,54329,54330,54571,54572]);
+], [259,260,261,262,289,290,291,292,299,300,838,839,840,841,9109,9110,9111,9112,9113,9114,9115,9116,9117,9118,9119,9120,9121,9122,9123,9124,9125,9126,9127,9128,12679,12680,12681,12682,12683,12684,12685,12686,12687,12688,12689,12690,12691,12692,12693,12694,12695,12696,12697,12698,12699,12700,12701,12702,12703,12704,12705,12706,12707,12708,12709,20278,20279,20280,20281,20282,20283,20284,20285,20286,20287,20288,20289,20290,20291,20292,20293,20294,20295,20296,20297,20298,20299,20300,20301,20302,20303,20304,20305,20306,20307,20308,20309,20310,20311,20312,20313,20314,20315,20316,20317,20318,20319,54329,54330,54571,54572,54961,54962]);
