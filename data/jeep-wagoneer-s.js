@@ -390,5 +390,27 @@ rows: [
 { brand: 'Jeep spec', part: 'Wheel lug nut/bolt torque 130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Wagoneer S owner\'s manual was reachable this run, so the figures are labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024–2025 Wagoneer S lug entry records, from the book\'s Wheel and Tires torque specifications, identical in the 2024 and 2025 manuals: <b>lug nut/bolt torque 130 ft-lb (176 N·m)</b>, <b>lug size M14 x 1.50</b>, <b>socket size 22 mm</b>, tightened in a star pattern until each nut/bolt has been tightened twice with a properly calibrated torque wrench and a six-sided (hex) deep wall socket, rechecked <b>after 25 miles (40 km)</b>. The figures were stable across both prior year books, which is why they carry. <b>Trap:</b> they are NOT the Charger Daytona\'s figure — the Dodge on the same EV platform takes 148 ft-lb, so do not swap the two. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+// Batch 3015: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Jeep', model: 'Wagoneer S', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024 Jeep Wagoneer S',
+oemBrand: 'Jeep / Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jeep / Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep / Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3012-3016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Verified negative in substance: this is a pure battery-electric vehicle - there is NO internal-combustion engine assembly on this vehicle, so there is no long-block to order. Propulsion is the electric drive unit(s) - see the transmission assembly entry, which is this vehicle\'s drive-unit entry. The sealed lithium-ion HV pack is a separate assembly (see the hybrid-battery-pack entry); high-voltage work is trained-tech work. This entry exists so the pick is not silently missing from the 340-type tree; do not order an engine for this vehicle. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3015: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Jeep', model: 'Wagoneer S', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024 Jeep Wagoneer S',
+oemBrand: 'Jeep / Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jeep / Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep / Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3012-3016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this vehicle actually takes, per this catalog\'s verified entries: there is no conventional gearbox - propulsion is by electric drive / reduction-gear unit(s). Front and rear units do not interchange. Drive-unit fluid type and capacity are HELD in this catalog (no Mopar number verified in this build), so no fluid is printed here. Order by VIN and drive configuration; programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3468,3469,3470,3471,3472,3473,3474,3475,3476,10989,10990,10991,10992,10993,10994,10995,10996,10997,10998,10999,11000,11001,11002,11003,11004,11005,11006,11007,11008,23881,23882,23883,23884,23885,23886,23887,23888,23889,23890]);
+], [3468,3469,3470,3471,3472,3473,3474,3475,3476,10989,10990,10991,10992,10993,10994,10995,10996,10997,10998,10999,11000,11001,11002,11003,11004,11005,11006,11007,11008,23881,23882,23883,23884,23885,23886,23887,23888,23889,23890,54907,54908]);

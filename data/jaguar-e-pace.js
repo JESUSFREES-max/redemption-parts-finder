@@ -265,5 +265,27 @@ note: 'The non-heated-windscreen 2.0 petrol alternator: <b>T2H18582</b> (Jaguar 
 ]
 },
 companion: 'Alternators from Jaguar\'s Trade Parts Catalogue (E-PACE ALTERNATOR, 2.0TP): WITH heated windscreen <b>T2H34202</b>; WITHOUT <b>T2H18582</b> — BOTH designs presented; match your car\'s equipment, and compare the pulley and connector on the old unit before fitting. Diesel alternators carry additional check-fitment numbers (T2H26974) and are not covered here. No verified specific listing yet — grey rows.'
+},
+// Batch 3013: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2018-2024 Jaguar E-Pace',
+oemBrand: 'Jaguar / JLR (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar/JLR source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3012-3016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. US-market E-Pace is the 2.0L Ingenium petrol (AJ200P) per this catalog\'s verified entries (oil filter JDE37128, plugs JDE38685, SAE 0W-20 STJLR.03.5006 from the 2018 changeover). The 2.0 Ingenium diesel sold in other markets is a different assembly and does NOT interchange. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3013: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2018-2024 Jaguar E-Pace',
+oemBrand: 'Jaguar / JLR (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar/JLR source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3012-3016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: the transverse ZF 9-speed automatic (9HP48/9HP50 family) on Jaguar oil 02JDE26444 / ZF LifeguardFluid 9 only - LifeguardFluid 8 (the longitudinal 8HP fluid) does NOT substitute. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2721,2722,2723,2724,2725,2726,2727,2728,2729,2730,2902,2903,2904,2905,2906,2907,2908,2909,2910,2911]);
+], [2721,2722,2723,2724,2725,2726,2727,2728,2729,2730,2902,2903,2904,2905,2906,2907,2908,2909,2910,2911,54903,54904]);

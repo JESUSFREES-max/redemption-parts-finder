@@ -797,5 +797,27 @@ rows: [
 { brand: 'Jaguar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only, AWD - units differ by engine and they do NOT interchange. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with capable Jaguar tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3014: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2021-2024 Jaguar F-Pace',
+oemBrand: 'Jaguar / JLR (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar/JLR source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3012-3016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick\'s verified catalog entries cover the petrol Ingenium engines (P250 2.0 I4: oil filter JDE37128, plugs JDE38685, SAE 0W-20 STJLR.03.5006; OAT coolant STJLR.651.5003 50/50). Engines in this range do not substitute for each other - order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3014: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2021-2024 Jaguar F-Pace',
+oemBrand: 'Jaguar / JLR (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar / JLR (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Jaguar/JLR source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3012-3016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes, per this catalog\'s verified entries: the longitudinal ZF 8-speed automatic (8HP family) on Jaguar oil JDE26444 / 02JDE26444 (ZF LifeguardFluid 8) only - do NOT use LifeguardFluid 9, which is the transverse 9HP fluid. Order by VIN; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2711,2712,2713,2714,2715,2716,2717,2718,2719,2720,2892,2893,2894,2895,2896,2897,2898,2899,2900,2901,16034,16035,16036,16037,16038,16039,16040,16041,16042,16043,16044,16045,16046,16047,16048,16049,16050,16051,16052,16053,16054,16055,16056,16057,16058,16059,16060,16061,16062,16063,16064,16065,16066,16067,16068,16069,16070,16071,24351,24352,24353,24354,24355,24356,24357,24358,24359,24360,54183,54184]);
+], [2711,2712,2713,2714,2715,2716,2717,2718,2719,2720,2892,2893,2894,2895,2896,2897,2898,2899,2900,2901,16034,16035,16036,16037,16038,16039,16040,16041,16042,16043,16044,16045,16046,16047,16048,16049,16050,16051,16052,16053,16054,16055,16056,16057,16058,16059,16060,16061,16062,16063,16064,16065,16066,16067,16068,16069,16070,16071,24351,24352,24353,24354,24355,24356,24357,24358,24359,24360,54183,54184,54905,54906]);
