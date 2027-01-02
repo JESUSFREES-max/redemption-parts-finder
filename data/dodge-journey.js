@@ -486,5 +486,27 @@ rows: [
 { brand: 'FCA spec', part: '3.6L capacities (2016 manual)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2016 manual: <b>3.6L oil with filter 6 quarts / 5.6 liters, SAE 5W-20 API Certified</b>; cooling <b>13.1 qt (12.4 L) single/dual-zone, 14.5 qt (13.7 L) three-zone</b>; fuel <b>FWD 20.5 gal, AWD 21 gal</b>. Pressurized coolant bottle level between COLD and FULL when cold. Earlier 3.6L oil viscosity differs in existing entries — this 2016 table is not back-stretched. No verified specific listing yet — grey rows.'
+},
+// Batch 3055: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Journey', y0: 2011, y1: 2020,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2011-2020 Dodge Journey',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3052-3056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The verified engine entries in this pick centre on the 2.4L I4 (plugs NGK ZFR5F-11, gap 0.044 in, with its own valve-cover, intake, head-gasket, rear-main and oil-pan entries); the range also spans the 3.6L V6, whose assembly differs and does NOT interchange with the 2.4L. Oil and coolant splits by year are documented in this catalog\'s Journey entries (including the 2013 HOAT-to-OAT coolant change) - never order a Journey assembly off another year/engine line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3055: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Journey', y0: 2011, y1: 2020,
+title: 'Transmission Assembly (Complete) \u2014 2011-2020 Dodge Journey',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3052-3056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types in this pick per its own verified fluid entry: two automatics - the 2.4L\'s 4-speed and the 3.6L\'s 6-speed - and BOTH take Mopar ATF+4 only (generic multi-vehicle ATF is not a substitute; an equivalent must be a licensed ATF+4 product). Fluid and filter at 120,000 miles in normal use, 60,000 for police/taxi/fleet or frequent towing. The manuals print no fill capacity, so none is claimed. AWD cars carry a separate PTU and rear drive assembly, both on 75W-90 - those are not the transmission. Order by VIN and engine; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [723,724,725,726,727,4750,4751,4752,4753,4754,4755,4756,4757,4758,4759,4760,4761,4762,4763,4764,4765,4766,4767,4768,4769,9403,9404,9405,9406,9407,9408,9409,9410,9411,9412,9413,9414,9415,9416,9417,9418,9419,9420,9421,9422]);
+], [723,724,725,726,727,4750,4751,4752,4753,4754,4755,4756,4757,4758,4759,4760,4761,4762,4763,4764,4765,4766,4767,4768,4769,9403,9404,9405,9406,9407,9408,9409,9410,9411,9412,9413,9414,9415,9416,9417,9418,9419,9420,9421,9422,54987,54988]);

@@ -1104,5 +1104,27 @@ rows: [
 { brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2807-2811). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: the 8-speed Steptronic automatic (with the 48V mild-hybrid motor integrated) on every US 2025 grade - no manual version. The 30 xDrive and M50 xDrive units are ordered separately and do NOT interchange without verification; the xDrive transfer case is a separate assembly. Order by the unit actually fitted; use only the specified transmission fluid, and TCM programming, calibration and adaptation relearn with a capable scan tool (ISTA-class) after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3052: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'BMW', model: 'X3', y0: 2018, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2018-2024 BMW X3',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3052-3056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The verified entries in this pick are the G01 xDrive30i / sDrive30i with the B46/B48 2.0L turbo (cartridge filter 11428575211, oil BMW Longlife-17 FE+ 0W-20). Trap: the B58 3.0L in the X3 M40i is a different engine with a different filter (11428583898 / MANN HU 6022 z) - its assembly does NOT interchange with the 30i. This pick\'s range also spans other X3 trims and engines whose assemblies differ again - never order any X3 assembly off a 30i line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3052: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'BMW', model: 'X3', y0: 2018, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2018-2024 BMW X3',
+oemBrand: 'BMW (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary BMW source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3052-3056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified entries: the ZF 8HP51 (GA8HP51Z) 8-speed automatic on the G01 30i, fluid ZF LifeguardFluid 8 / BMW ATF 3+ (bottle numbers conflict in the catalog\'s own fluid entry, so buy by spec). It is a sealed-for-life-style fill by BMW\'s schedule - service is a level-set procedure at a specified fluid temperature, not a dipstick check. Order by VIN and drivetrain (sDrive vs xDrive); programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1237,1238,1239,1240,4077,4078,4079,4080,4081,4082,4083,4084,4085,4086,4087,10312,10313,10314,10315,10316,10317,10318,10319,10320,10321,10322,10323,10324,10325,14647,14648,14649,14650,14651,14652,14653,14654,14655,14656,14657,14658,14659,14660,14661,14662,14663,14664,14665,14666,14667,14668,14669,14670,14671,14672,14673,14674,14675,14676,14677,14678,14679,14680,14681,14682,22607,22608,22609,22610,22611,22612,22613,22614,22615,22616,22617,22618,22619,22620,22621,22622,22623,22624,22625,22626,22627,22628,22629,22630,22631,22632,22633,22634,22635,22636,22637,22638,22639,22640,22641,22642,22643,22644,22645,22646,54165,54166,54491,54492]);
+], [1237,1238,1239,1240,4077,4078,4079,4080,4081,4082,4083,4084,4085,4086,4087,10312,10313,10314,10315,10316,10317,10318,10319,10320,10321,10322,10323,10324,10325,14647,14648,14649,14650,14651,14652,14653,14654,14655,14656,14657,14658,14659,14660,14661,14662,14663,14664,14665,14666,14667,14668,14669,14670,14671,14672,14673,14674,14675,14676,14677,14678,14679,14680,14681,14682,22607,22608,22609,22610,22611,22612,22613,22614,22615,22616,22617,22618,22619,22620,22621,22622,22623,22624,22625,22626,22627,22628,22629,22630,22631,22632,22633,22634,22635,22636,22637,22638,22639,22640,22641,22642,22643,22644,22645,22646,54165,54166,54491,54492,54981,54982]);
