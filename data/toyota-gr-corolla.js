@@ -649,5 +649,27 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2957-2961). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type splits on this car, per this catalog\'s verified entries: the 6-speed manual takes Toyota Genuine MT Gear Oil LV GL-4 75W only (2.1 qt with LSD, 2.2 qt without - GL-5 attacks the brass synchros), while the 8-speed automatic takes Toyota Genuine ATF WS, 7.8 qt (7.4 L) total reference (manual p.408, dealer-level procedure). The manual and automatic assemblies do not substitute. Order by VIN and the transmission actually fitted; programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3032: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2025 Toyota GR Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3032-3036). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. One engine covers this pick per this catalog\'s verified entries: the G16E-GTS 1.6L turbocharged inline-three (1,618 cc; oil SAE 0W-20 ILSAC GF-6A, 4.5 US qt with filter; plugs NGK DILKAR8U7G / Toyota 90919-01302, set of 3, gap 0.027 in; spin-on oil filter 90915-YZZN1 - the regular Corolla cartridge 04152-YZZA1 does NOT fit). Regular Corolla engines do NOT interchange with the GR assembly. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3032: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023-2025 Toyota GR Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3032-3036). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes split by year, per this catalog\'s verified entries, and the units do NOT interchange: the 6-speed manual (GL-4 LV 75W ONLY in its fluid entry - GL-5 hypoid oil attacks the brass synchros) and, from 2025, an 8-speed automatic on Toyota Genuine ATF WS with a dealer-level procedure. A manual car is never an automatic substitute or the reverse. Order by VIN and gearbox; adaptation relearn with a capable scan tool after an automatic install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1484,1485,1486,1487,4466,4467,4468,4469,4470,4471,4472,4473,4474,4475,5080,5081,5082,5083,5084,5085,11507,11508,11509,11510,11511,11512,11513,11514,11515,11516,11517,11518,11519,11520,11521,11522,11523,11524,11525,11526,11527,11528,11529,11530,54791,54792]);
+], [1484,1485,1486,1487,4466,4467,4468,4469,4470,4471,4472,4473,4474,4475,5080,5081,5082,5083,5084,5085,11507,11508,11509,11510,11511,11512,11513,11514,11515,11516,11517,11518,11519,11520,11521,11522,11523,11524,11525,11526,11527,11528,11529,11530,54791,54792,54941,54942]);
