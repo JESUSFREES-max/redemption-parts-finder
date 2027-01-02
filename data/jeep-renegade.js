@@ -406,5 +406,27 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> FCA specs verify this is a <b>belt-driven MultiAir</b> engine and the 2017 schedule carries a 1.4L-only timing-belt replacement item, but the extracted schedule column was not unambiguous enough to headline an interval, and no Mopar belt/tensioner/water-pump kit number was verified in a primary catalog this pass. <b>Metal-over-plastic note:</b> when a kit is sourced, prefer metal-impeller/metal-housing water-pump and quality tensioner options where a maker documents them for this exact engine, with OEM below — do not claim a metal version exists until documented. Replace belt, tensioner/idlers and disturbed seals as a system per service procedure; 2.4L/1.3L parts do not carry over. Grey rows are placeholders only.'
+},
+// Batch 3075: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Jeep', model: 'Renegade', y0: 2015, y1: 2021,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2015-2021 Jeep Renegade',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The engine this pick is catalogued for is the 2.4L Tigershark MultiAir2 (180 hp per this pick\'s own engine-specifications entry; spin-on oil filter 04892339AA). Other Renegade engines sold in some years/markets are not catalogued in this pick - do not order an assembly for a car whose engine is not the 2.4L in this pick without VIN verification first. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3075: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Jeep', model: 'Renegade', y0: 2015, y1: 2021,
+title: 'Transmission Assembly (Complete) \u2014 2015-2021 Jeep Renegade',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Held further than usual, on purpose: no transmission type or fluid for this pick was verified in this pick\'s own catalog entries read in this build, so no unit type, speed count or fluid is printed here rather than guessed. Order strictly by VIN and the unit actually fitted once a primary Mopar source verifies it; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [403,404,405,406,3612,3613,3614,3615,3616,3617,3618,3619,3620,3621,9029,9030,9031,9032,9033,9034,9035,9036,9037,9038,9039,9040,9041,9042,9043,9044,9045,9046,9047,9048]);
+], [403,404,405,406,3612,3613,3614,3615,3616,3617,3618,3619,3620,3621,9029,9030,9031,9032,9033,9034,9035,9036,9037,9038,9039,9040,9041,9042,9043,9044,9045,9046,9047,9048,55027,55028]);

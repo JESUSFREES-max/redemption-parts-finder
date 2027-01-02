@@ -641,5 +641,27 @@ rows: [
 { brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2762-2766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic on every trim and both engines - no manual, CVT or dual-clutch version. Rear-wheel-drive and all-wheel-drive units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3072: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Genesis', model: 'GV80', y0: 2021, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2021-2025 Genesis GV80',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Engines verified in this pick do NOT interchange: the 2.5L Turbo (oil filter 26350-2T000, 0W-30, 6.5 US qt, plugs 18875-09085 set of 4) and the 3.5L Twin-Turbo V6 (oil filter 26320-3N000, 0W-30, 7.4 US qt, plugs 18877-09085 set of 6) - even their oil filters and plug sets differ. Never order a GV80 assembly off the other engine\'s line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3072: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Genesis', model: 'GV80', y0: 2021, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2021-2025 Genesis GV80',
+oemBrand: 'Genesis (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Genesis source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified fluid entry: an automatic on Genesis/Hyundai Genuine ATF SP-IV-RR (9.7 US qt). Trap: AWD cars carry a separate transfer case on FUCHS ATF 134 MPT - it is not the transmission and its fluid does not substitute. Order by VIN, engine and drivetrain (RWD vs AWD); TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2121,2122,2123,2124,2125,2126,2127,2128,4237,4238,4239,4240,4241,4242,4243,4244,4245,4246,4247,4248,21534,21535,21536,21537,21538,21539,21540,21541,21542,21543,21544,21545,21546,21547,21548,21549,21550,21551,21552,21553,21554,21555,21556,21557,21558,21559,21560,21561,21562,21563,21564,21565,21566,21567,21568,21569,21570,21571,21572,21573,21574,21575,54401,54402]);
+], [2121,2122,2123,2124,2125,2126,2127,2128,4237,4238,4239,4240,4241,4242,4243,4244,4245,4246,4247,4248,21534,21535,21536,21537,21538,21539,21540,21541,21542,21543,21544,21545,21546,21547,21548,21549,21550,21551,21552,21553,21554,21555,21556,21557,21558,21559,21560,21561,21562,21563,21564,21565,21566,21567,21568,21569,21570,21571,21572,21573,21574,21575,54401,54402,55021,55022]);

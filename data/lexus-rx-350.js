@@ -1115,5 +1115,27 @@ rows: [
 { brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2652-2656). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic only - units differ by FWD vs AWD and they do NOT interchange, and they do NOT interchange with the RX 450h eCVT. Order by the unit actually fitted and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3076: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2016-2025 Lexus RX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Generation split runs through this whole pick and the assemblies are no exception: 2016-2022 and 2023-2025 cars differ across this catalog\'s own entries (PCV 12204-31150 vs 12204-25030, battery 80D26L vs LN3, two different drive belts, wheel nuts vs wheel bolts) - an assembly for one generation does not interchange with the other. Both generations take 0W-20, with capacity splitting by generation per the oil entry. Order by the VIN, model year and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3076: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2016-2025 Lexus RX 350',
+oemBrand: 'Lexus (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Lexus source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission fluid verified for this pick is Toyota Genuine ATF WS across 2016-2025, but the unit itself splits with the generation split above - do not assume a 2016-2022 unit fits a 2023-2025 car or the reverse. Trap: AWD cars carry a separate transfer case and rear differential on LT 75W-85 GL-5 - those are not the transmission. Order by VIN, model year and drivetrain; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [600,601,602,603,1390,1391,1392,1393,4049,4050,4051,4052,4053,4054,4055,4056,4057,4058,4059,4060,4061,4062,10334,10335,10336,10337,10338,10339,10340,10341,10342,10343,10344,10345,10346,10347,10348,10349,10350,10351,10352,10353,10354,10355,21118,21119,21120,21121,21122,21123,21124,21125,21126,21127,21128,21129,21130,21131,21132,21133,21134,21135,21136,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157,21158,21159,54129,54130,54189,54190]);
+], [600,601,602,603,1390,1391,1392,1393,4049,4050,4051,4052,4053,4054,4055,4056,4057,4058,4059,4060,4061,4062,10334,10335,10336,10337,10338,10339,10340,10341,10342,10343,10344,10345,10346,10347,10348,10349,10350,10351,10352,10353,10354,10355,21118,21119,21120,21121,21122,21123,21124,21125,21126,21127,21128,21129,21130,21131,21132,21133,21134,21135,21136,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157,21158,21159,54129,54130,54189,54190,55029,55030]);

@@ -953,5 +953,27 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified 2019 entries: a 6-speed manual on Honda MTF, change 2.3 US qt (2.2 L) for the 2.0L (the 1.5L manual is 2.0 qt). If MTF is unavailable the manual allows API 0W-20 or 5W-20 motor oil as a temporary measure only. HCF-2 is the CVT fluid and never goes in this gearbox. Order by VIN; no automatic or CVT unit substitutes. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3074: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Honda', model: 'Civic Type R', y0: 2023, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023-2025 Honda Civic Type R',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The one engine verified in this pick is the FL5 2.0L Turbo (oil filter 15400-PLM-A02, plugs 12290-5PA-A01, 0W-20 at 5.71 US qt with filter). It is not interchangeable with the ordinary Civic engines - never order a Type R assembly off a non-Type-R line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3074: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Civic Type R', y0: 2023, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2023-2025 Honda Civic Type R',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3072-3076). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified fluid entry: a manual transmission on Honda MTF (2.32 US qt / 2.2 L change) - there is no automatic or CVT in the Type R pick. Order by VIN and the unit actually fitted; clutch relearn / adaptation per factory procedure after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1438,1439,1440,1441,4442,4443,4444,4445,4446,4447,4448,4449,4450,4451,4452,4453,5079,11365,11366,11367,11368,11369,11370,11371,11372,11373,11374,11375,11376,11377,11378,11379,11380,11381,11382,11383,11384,11385,11386,11387,11388,23525,23526,23527,23528,23529,23530,23531,23532,23533,23534,24591,24592,24593,24594,24595,24596,24597,24598,24599,24600,24631,24632,24633,24634,24635,24636,24637,24638,24639,24640,54773,54774]);
+], [1438,1439,1440,1441,4442,4443,4444,4445,4446,4447,4448,4449,4450,4451,4452,4453,5079,11365,11366,11367,11368,11369,11370,11371,11372,11373,11374,11375,11376,11377,11378,11379,11380,11381,11382,11383,11384,11385,11386,11387,11388,23525,23526,23527,23528,23529,23530,23531,23532,23533,23534,24591,24592,24593,24594,24595,24596,24597,24598,24599,24600,24631,24632,24633,24634,24635,24636,24637,24638,24639,24640,54773,54774,55025,55026]);
