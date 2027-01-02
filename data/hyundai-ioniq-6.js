@@ -728,5 +728,27 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2737-2741). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: single-speed electric drive unit(s) - there is no conventional automatic, CVT, or manual. Rear-wheel-drive cars carry one rear drive unit; all-wheel-drive cars carry a front AND a rear unit, and the front and rear units do NOT interchange. Units do NOT interchange with the Ioniq 5 / Kia EV6 units on headline alone. Order by the unit actually fitted (front/rear, RWD/AWD); drive-unit replacement involves high-voltage procedures and software/configuration work with Hyundai-capable tooling after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3011: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Ioniq 6', y0: 2023, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023 Hyundai Ioniq 6',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3007-3011). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Verified negative in substance: this is a pure battery-electric car - there is NO internal-combustion engine assembly on this vehicle, so there is no long-block to order. The propulsion is the electric drive unit(s) - see the transmission assembly entry, which is this vehicle\'s drive-unit entry. This entry exists so the pick is not silently missing from the 340-type tree; do not order an engine for this car. High-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3011: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Ioniq 6', y0: 2023, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2023 Hyundai Ioniq 6',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3007-3011). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: there is no conventional gearbox - propulsion is by electric drive / reduction-gear unit(s) on HK ATF 65 SP4M-1 reduction-gear fluid. Motor split per the catalog: Standard 2WD 111.4 kW, Extended 2WD 168.1 kW, AWD 73.9 kW front + 165.4 kW rear - front and rear units do not interchange. EV coolant is the designated phosphate-based ethylene glycol (capacities by range/heat-pump in the catalog\'s coolant entry). Order by VIN and drive configuration; programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2411,2412,2413,2414,2415,2416,2417,2418,10687,10688,10689,10690,10691,10692,10693,10694,10695,10696,10697,10698,10699,10700,10701,10702,10703,10704,10705,10706,10707,10708,22447,22448,22449,22450,22451,22452,22453,22454,22455,22456,22457,22458,22459,22460,22461,22462,22463,22464,22465,22466,22467,22468,22469,22470,22471,22472,22473,22474,22475,22476,22477,22478,22479,22480,22481,22482,22483,22484,22485,22486,54357,54358]);
+], [2411,2412,2413,2414,2415,2416,2417,2418,10687,10688,10689,10690,10691,10692,10693,10694,10695,10696,10697,10698,10699,10700,10701,10702,10703,10704,10705,10706,10707,10708,22447,22448,22449,22450,22451,22452,22453,22454,22455,22456,22457,22458,22459,22460,22461,22462,22463,22464,22465,22466,22467,22468,22469,22470,22471,22472,22473,22474,22475,22476,22477,22478,22479,22480,22481,22482,22483,22484,22485,22486,54357,54358,54899,54900]);

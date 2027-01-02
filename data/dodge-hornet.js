@@ -373,5 +373,27 @@ rows: [
 { brand: 'Mopar spec', part: 'White lithium grease', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Manual p.242 maintenance-plan note, verbatim substance: using <b>white lithium grease, lubricate the door hinge roller pivot joints twice a year</b> to prevent premature wear. That is the documented body-lubrication item read this run; latch, sunroof and other lubricants HELD rather than generalized from this note. Grey rows.'
+},
+// Batch 3008: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Hornet', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Dodge Hornet',
+oemBrand: 'Dodge / Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Dodge / Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge / Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3007-3011). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick spans TWO engines per this catalog\'s verified entries, and they do not substitute: the GT 2.0L gas (SAE 5W-30 MS-13340, 5 qt with filter) and the R/T 1.3L plug-in hybrid (SAE 0W-30 MS-13340, 5 qt with filter; separate battery/power-electronics coolant circuit, MS.90032 OAT 7.4 qt). Both take 87 octane, 91+ for optimal performance, E15 max, no E-85. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies; high-voltage work on the R/T is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3008: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Hornet', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Dodge Hornet',
+oemBrand: 'Dodge / Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Dodge / Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge / Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3007-3011). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified entries - split by model, and the fluids do not substitute: the GT takes a 9-speed automatic on Mopar ZF 8 and 9 Speed ATF only; the R/T takes a 6-speed hybrid automatic on AW-1 only. The PTU and rear differential (RDM), if equipped, are separate assemblies on 75W-90 GL-5. Order by VIN and model; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2297,2298,2299,2300,2301,2302,2303,2304,2305,2306,2307,2308,2309,11293,11294,11295,11296,11297,11298,11299,11300,11301,11302,11303,11304,11305,11306,11307,11308,11309,11310,11311,11312,11313,11314,11315,11316]);
+], [2297,2298,2299,2300,2301,2302,2303,2304,2305,2306,2307,2308,2309,11293,11294,11295,11296,11297,11298,11299,11300,11301,11302,11303,11304,11305,11306,11307,11308,11309,11310,11311,11312,11313,11314,11315,11316,54893,54894]);
