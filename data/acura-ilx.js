@@ -367,5 +367,27 @@ rows: [
 { brand: 'National', part: '510073 (front bearing only)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'DRiV/National: <b>510073 ILX 2019-2022 front, qty 2</b>. <b>Bearing only, not a bolt-on hub assembly</b> — press work required. Do not backfill 2016-18; narrower maker range may be catalog coverage, not proof of a different bearing. No verified specific listing yet — grey rows.'
+},
+// Batch 3080: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Acura', model: 'ILX', y0: 2016, y1: 2022,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2016-2022 Acura ILX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3077-3081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The engine verified in this pick is the direct-injected 2.4L (plugs 12290-5A2-A01, NGK DILKAR7G11GS set of 4; oil SAE 0W-20 at 4.6 US qt with filter; filter 15400-PLM-A02). Trap carried on this pick\'s own plug entry: the older port-injected K24 plug (ILZKR7B11 / 12290-R40-A01, incl. 2013-15 ILX 2.4L) does NOT fit this direct-injected car - the two K24 generations are not interchangeable assemblies. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3080: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'ILX', y0: 2016, y1: 2022,
+title: 'Transmission Assembly (Complete) \u2014 2016-2022 Acura ILX',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3077-3081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified fluid entry: a dual clutch transmission (DCT) on Acura ATF-TYPE 2.0 (change capacity 4.3 qt for 2016-2017, 4.1 qt for 2018-2022). Traps from that same entry: do not substitute generic DCT fluid or ATF DW-1 - DW-1 belongs to the 2013-2015 5-speed automatic cars, which are a different unit entirely. Order by VIN and model year; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [681,682,683,4177,4178,4179,4180,4181,4182,4183,4184,4185,4186,9589,9590,9591,9592,9593,9594,9595,9596,9597,9598,9599,9600,9601,9602,9603,9604,9605,9606,9607,9608,9609]);
+], [681,682,683,4177,4178,4179,4180,4181,4182,4183,4184,4185,4186,9589,9590,9591,9592,9593,9594,9595,9596,9597,9598,9599,9600,9601,9602,9603,9604,9605,9606,9607,9608,9609,55037,55038]);

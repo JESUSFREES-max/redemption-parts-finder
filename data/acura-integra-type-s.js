@@ -739,5 +739,27 @@ rows: [
 { brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Acura/Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2932-2936). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: a 6-speed manual with Rev Match only, on Acura MTF, 2.3 US qt change - there is no automatic or CVT on the Type S, and the 1.5L CVT HCF-2 fluid never goes in this car. Ratios, final drive, LSD hardware and clutch numbers are HELD in this catalog and are not borrowed from the Civic Type R. Order by the VIN. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3081: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024-2025 Acura Integra Type S',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3077-3081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The one engine verified in this pick is the 2.0L Type S (K20C1 application per this pick\'s own filter entry: 15400-PLM-A02 verified for the Type S by name; plugs 12290-5PA-A01 set of 4; oil 0W-20 at 5.7 US qt with filter). It is not interchangeable with the 1.5L Integra engines on the same manual pages - never order a Type S assembly off a non-Type-S line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3081: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2024-2025 Acura Integra Type S',
+oemBrand: 'Acura (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Acura source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3077-3081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified fluid entry: a 6-speed manual only, on Acura MTF (2.3 US qt / 2.2 L change), with a helical limited-slip differential. Traps from that same entry: the 2.0 US qt figure on the manual page is the 1.5L manual car, and the HCF-2 on that page is for the CVT the Type S never came with - there is no automatic or CVT in the Type S pick. Order by VIN; clutch relearn / adaptation per factory procedure after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1407,1408,1409,1410,4454,4455,4456,4457,4458,4459,4460,4461,4462,4463,4464,4465,11389,11390,11391,11392,11393,11394,11395,11396,11397,11398,11399,11400,11401,11402,11403,11404,11405,11406,11407,11408,11409,11410,11411,11412,23675,23676,23677,23678,23679,23680,23681,23682,23683,23684,54745,54746]);
+], [1407,1408,1409,1410,4454,4455,4456,4457,4458,4459,4460,4461,4462,4463,4464,4465,11389,11390,11391,11392,11393,11394,11395,11396,11397,11398,11399,11400,11401,11402,11403,11404,11405,11406,11407,11408,11409,11410,11411,11412,23675,23676,23677,23678,23679,23680,23681,23682,23683,23684,54745,54746,55039,55040]);
