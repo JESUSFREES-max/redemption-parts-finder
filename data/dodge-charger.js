@@ -368,5 +368,27 @@ rows: [
 { brand: 'Dodge spec', part: 'M14 x 1.50 lug nuts (22 mm)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2020 manual pp.308-309: <b>base model 130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket; SRT model 111 ft-lb (150 N·m)</b>, same thread and socket. <b>Torque trap:</b> the SRT spec is LOWER than base, and later Charger books change again — use your own year and trim, clean dirt/oil off threads, star pattern, each nut twice, calibrated wrench. Seat style must match your wheels. No verified specific listing yet — grey rows.'
+},
+// Batch 3039: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2015-2023 Dodge Charger',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3037-3041). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Two engines cover this pick per this catalog\'s verified entries, and they do NOT interchange: the 3.6L Pentastar V6 (oil SAE 5W-20 MS-6395, 6 qt with filter; plugs Mopar SP149125AE, set of 6) and the 5.7L HEMI V8 (oil SAE 5W-20 MS-6395, 7 qt with filter - 5W-20 is mandatory for its MDS cylinder deactivation; plugs Mopar SP143877AB, set of 16, two per cylinder). The 6.4L scope (0W-40 MS-12633) is recorded in this catalog as out of scope for these entries and is never merged into them. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3039: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2015-2023 Dodge Charger',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3037-3041). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This sedan is automatic-only in this generation - there is no manual Charger assembly to substitute. No transmission-fluid number for this pick was verified first-hand in this catalog\'s Charger entries, so none is printed here. AWD and RWD units are not assumed interchangeable; order by VIN, engine and drivetrain. TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [669,670,671,672,3008,3009,3010,3011,3012,3013,3014,3015,3016,9323,9324,9325,9326,9327,9328,9329,9330,9331,9332,9333,9334,9335,9336,9337,9338,9339,9340,9341,9342]);
+], [669,670,671,672,3008,3009,3010,3011,3012,3013,3014,3015,3016,9323,9324,9325,9326,9327,9328,9329,9330,9331,9332,9333,9334,9335,9336,9337,9338,9339,9340,9341,9342,54955,54956]);

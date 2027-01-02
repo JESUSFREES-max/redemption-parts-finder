@@ -369,5 +369,27 @@ rows: [
 { brand: 'Dodge spec', part: 'Fuel by engine (see notes)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '2020 manual pp.293-294/297-299: <b>3.6L 87; 5.7L automatic 89 recommended, 87 acceptable; 5.7L MANUAL, 6.4L and 6.2L supercharged require 91 or higher</b> (R+M)/2, 0–15% ethanol, no E-85; tank <b>18.5 US gal / 70 L approx</b> all versions. Transmission changes the 5.7L octane requirement — the trap most guides miss. No verified specific listing yet — grey rows.'
+},
+// Batch 3038: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Dodge', model: 'Challenger', y0: 2015, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2015-2023 Dodge Challenger',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3037-3041). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Two engines cover this pick per this catalog\'s verified entries, and they do NOT interchange: the 3.6L Pentastar V6 (oil SAE 5W-20 MS-6395, 6 qt with filter; plugs Mopar SP149125AE, set of 6) and the 5.7L HEMI V8 (oil SAE 5W-20 MS-6395, 7 qt with filter - 5W-20 is mandatory for its MDS cylinder deactivation; plugs Mopar SP143877AB, set of 16, two per cylinder). The 6.4L Scat Pack / SRT 392 scope (0W-40 MS-12633) is recorded in this catalog as out of scope for these entries and is never merged into them. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3038: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Dodge', model: 'Challenger', y0: 2015, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2015-2023 Dodge Challenger',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mopar source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3037-3041). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types for this generation split by gearbox - automatics and the 6-speed manual offered on V8 cars do NOT interchange, and no transmission-fluid number for this pick was verified first-hand in this catalog\'s Challenger entries, so none is printed here. An automatic car is never a manual substitute or the reverse. Order by VIN, engine and gearbox; TCM programming / adaptation relearn with a capable scan tool after an automatic install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [673,674,675,676,3017,3018,3019,3020,3021,3022,3023,3024,3025,9483,9484,9485,9486,9487,9488,9489,9490,9491,9492,9493,9494,9495,9496,9497,9498,9499,9500,9501,9502]);
+], [673,674,675,676,3017,3018,3019,3020,3021,3022,3023,3024,3025,9483,9484,9485,9486,9487,9488,9489,9490,9491,9492,9493,9494,9495,9496,9497,9498,9499,9500,9501,9502,54953,54954]);
