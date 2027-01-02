@@ -390,5 +390,27 @@ rows: [
 { brand: 'GM spec', part: '12V battery — part number and group size HELD for 2026 (held in the live prior-year layer too), see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly for 2026</b> — the headline itself is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2024–2025 entry records that the Silverado EV carries a conventional 12V battery <b>under a cover in the underhood compartment, on the passenger side</b> (per the manual\'s jump-starting section), running the locks, lights and controls, jump-startable from another 12-volt negative-ground vehicle — but no GM source retrieved for the live layer publishes the battery\'s group size or part number for the Silverado EV, and no 2026 primary source read this run publishes one either, so none is stated. <b>Trap:</b> the gas Silverado 1500\'s battery is a common, well-documented part — it is still NOT verified for this EV by any source naming the EV, and it is not printed here on platform or name logic. The label on YOUR old battery is the fitment authority until a GM catalog number verifies. A dead 12V battery disables this truck even with a fully charged traction battery — test it before condemning anything else. Grey rows are placeholders only.'
+},
+// Batch 3006: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Chevrolet', model: 'Silverado EV', y0: 2024, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024 Chevrolet Silverado EV',
+oemBrand: 'Chevrolet / GM (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Chevrolet / GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet / GM (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3002-3006). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Verified negative in substance: this is a pure battery-electric truck - there is NO internal-combustion engine assembly on this vehicle, so there is no long-block to order. The propulsion is the electric drive unit(s) - see the transmission assembly entry, which is this vehicle\'s drive-unit entry. This entry exists so the pick is not silently missing from the 340-type tree; do not order an engine for this truck. High-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3006: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Chevrolet', model: 'Silverado EV', y0: 2024, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2024 Chevrolet Silverado EV',
+oemBrand: 'Chevrolet / GM (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Chevrolet / GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet / GM (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary GM source read in this build (2027-01-01 engine/transmission assembly stocking, batches 3002-3006). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes, per this catalog\'s verified entries (2024 GM manual 16702912C): there is no conventional gearbox - propulsion is by electric drive unit(s) on DEXRON ULV automatic transmission fluid, severe-service change every 45,000 mi (no normal-service mileage printed in the pages read). EV coolant circuits take ACDelco Premix 50/50 de-ionized / DEX-COOL, drain-fill at 150,000 mi or five years, and battery cooling runs the electric A/C compressor - none of that is part of this drive unit. Order by VIN; programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [3180,3181,3182,3183,3184,3185,3186,3187,3188,11009,11010,11011,11012,11013,11014,11015,11016,11017,11018,11019,11020,11021,11022,11023,11024,11025,11026,11027,11028,23871,23872,23873,23874,23875,23876,23877,23878,23879,23880]);
+], [3180,3181,3182,3183,3184,3185,3186,3187,3188,11009,11010,11011,11012,11013,11014,11015,11016,11017,11018,11019,11020,11021,11022,11023,11024,11025,11026,11027,11028,23871,23872,23873,23874,23875,23876,23877,23878,23879,23880,54889,54890]);
