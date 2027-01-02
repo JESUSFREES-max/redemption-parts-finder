@@ -396,5 +396,27 @@ rows: [
 { brand: 'Mazda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no sensor number or frequency printed. <b>Verified context:</b> manuals describe TPMS monitoring pressure for each tire with a low-pressure telltale, and decks list TPMS standard; pressures are 36 psi (17-in) / 35 psi (19-in). Confirm sensor by VIN/wheel and plan relearn plus valve/seal hardware; steel-wire sidewall tires and chains can disturb the system per the manual. Grey rows are placeholders only.'
+},
+// Batch 3061: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'Mazda6', y0: 2019, y1: 2021,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2019-2021 Mazda Mazda6',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Two engines are verified in this pick and they do NOT interchange: the SKYACTIV-G 2.5 NA (2,488.5 cc, 13.0:1, 187 hp, plugs PE5R-18-110 / PE5S-18-110, cylinder deactivation) and the SKYACTIV-G 2.5T (same displacement, 10.5:1, 227 hp on 87 AKI / 250 hp on 93 AKI, plugs PY8V-18-110 every 40,000 mi, 5W-30). Never order a Mazda6 assembly off the other engine\'s line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3061: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'Mazda6', y0: 2019, y1: 2021,
+title: 'Transmission Assembly (Complete) \u2014 2019-2021 Mazda Mazda6',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified entries: the SKYACTIV-Drive 6-speed automatic transaxle on Mazda Genuine ATF FZ in 2019, 2020 and 2021 sources - never ATF A7 on this car, cylinder-deactivation cars included (that is the CX-90 fluid, and the two do not substitute). Total capacity is dual-listed 7.8 / 8.0 L for the 2.5 in this catalog\'s own filter entry, so no single capacity is claimed here. The manuals name no routine filter service. Order by VIN and engine; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [263,264,265,266,3697,3698,3699,3700,3701,3702,3703,3704,3705,3706,9169,9170,9171,9172,9173,9174,9175,9176,9177,9178,9179,9180,9181,9182,9183,9184,9185,9186,9187,9188]);
+], [263,264,265,266,3697,3698,3699,3700,3701,3702,3703,3704,3705,3706,9169,9170,9171,9172,9173,9174,9175,9176,9177,9178,9179,9180,9181,9182,9183,9184,9185,9186,9187,9188,54999,55000]);

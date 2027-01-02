@@ -795,5 +795,27 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2026-12-29 engine/transmission assembly stocking, batches 2616-2620). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: an IVT (continuously variable) on 2.0L cars or an 8-speed automatic on 1.6L turbo cars - the units do NOT interchange. This K4 is FWD only. Order by the unit actually fitted and engine; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3059: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Kia', model: 'K4', y0: 2025, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2025 Kia K4',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Two engines are verified in this pick and they do NOT interchange: the Smartstream G2.0 (1,999 cc, 81 x 97 mm) and the Smartstream G1.6 T-GDi (1,598 cc, 75.6 x 89 mm) - the plug intervals alone prove the split (2.0L every 96,000 mi vs 1.6T every 48,000 mi). Never order a K4 assembly off the other engine\'s line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3059: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Kia', model: 'K4', y0: 2025, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2025 Kia K4',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Kia source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type splits by engine in this pick: the US 1.6 T-GDi car is the 8-speed automatic (not the European DCT - that trap is fenced in this catalog\'s own K4 fluid entry), and the 2.0L car\'s unit differs from it - the two assemblies do NOT interchange. The automatic unit\'s assembly number and fluid details beyond that verified split were not verified first-hand in this build, so none is printed. Order by VIN and the unit actually fitted; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [862,863,864,2484,2485,2486,2487,2488,2489,2490,2491,2492,11269,11270,11271,11272,11273,11274,11275,11276,11277,11278,11279,11280,11281,11282,11283,11284,11285,11286,11287,11288,11289,11290,11291,11292,22247,22248,22249,22250,22251,22252,22253,22254,22255,22256,22257,22258,22259,22260,22261,22262,22263,22264,22265,22266,22267,22268,22269,22270,22271,22272,22273,22274,22275,22276,22277,22278,22279,22280,22281,22282,22283,22284,22285,22286,54119,54120]);
+], [862,863,864,2484,2485,2486,2487,2488,2489,2490,2491,2492,11269,11270,11271,11272,11273,11274,11275,11276,11277,11278,11279,11280,11281,11282,11283,11284,11285,11286,11287,11288,11289,11290,11291,11292,22247,22248,22249,22250,22251,22252,22253,22254,22255,22256,22257,22258,22259,22260,22261,22262,22263,22264,22265,22266,22267,22268,22269,22270,22271,22272,22273,22274,22275,22276,22277,22278,22279,22280,22281,22282,22283,22284,22285,22286,54119,54120,54995,54996]);

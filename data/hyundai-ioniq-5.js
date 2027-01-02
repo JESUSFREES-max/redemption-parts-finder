@@ -745,5 +745,27 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2702-2706). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: a single-speed electric drive unit - there is no multi-gear automatic, CVT or manual. Single-motor cars carry one rear drive unit; dual-motor AWD cars add a front drive unit, and front vs rear units do NOT interchange. The 2026 pick is separate from the other Ioniq 5 year entries. Order by the unit actually fitted and position (front/rear); drive-unit programming and relearn with a capable scan tool after install. A core charge may apply on reman drive units. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3057: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Ioniq 5', y0: 2023, y1: 2023,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2023 Hyundai Ioniq 5',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative in substance: this is a pure battery-electric car - there is NO internal-combustion engine assembly on this vehicle, so there is no long-block to order. Traction is by electric motor(s) (Standard 2WD 124.9 kW per the 2023 US manual\'s EV specifications; AWD adds a front motor) fed by the traction battery. The propulsion unit is the electric drive / reduction-gear unit - see the transmission assembly entry, which is this vehicle\'s drive-unit entry. Two-circuit coolant trap from this pick\'s own entries: the standard coolant circuit (6.3 L 2WD with heat pump / 6.4 L without / 6.8 L AWD) is NOT the blue low-conductivity battery circuit - never cross-fill them. This entry exists so the pick is not silently missing from the 340-type tree; do not order an engine for this car. High-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3057: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Ioniq 5', y0: 2023, y1: 2023,
+title: 'Transmission Assembly (Complete) \u2014 2023 Hyundai Ioniq 5',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes: there is no conventional gearbox - propulsion is by single-speed electric drive / reduction-gear unit(s), rear on 2WD cars and front + rear on AWD cars, and the front and rear units do not interchange. No drive-unit fluid number or capacity for this pick was verified first-hand in this catalog\'s Ioniq 5 entries, so none is printed here. Order by VIN and drive configuration (2WD vs AWD) and pack (Standard vs Long Range); programming / relearn per factory procedure after install; high-voltage work is trained-tech work. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [2281,2282,2283,2284,2285,2286,2287,2288,2289,10487,10488,10489,10490,10491,10492,10493,10494,10495,10496,10497,10498,10499,10500,10501,10502,10503,10504,10505,10506,10507,10508,10509,22047,22048,22049,22050,22051,22052,22053,22054,22055,22056,22057,22058,22059,22060,22061,22062,22063,22064,22065,22066,22067,22068,22069,22070,22071,22072,22073,22074,22075,22076,22077,22078,22079,22080,22081,22082,22083,22084,22085,22086,54285,54286]);
+], [2281,2282,2283,2284,2285,2286,2287,2288,2289,10487,10488,10489,10490,10491,10492,10493,10494,10495,10496,10497,10498,10499,10500,10501,10502,10503,10504,10505,10506,10507,10508,10509,22047,22048,22049,22050,22051,22052,22053,22054,22055,22056,22057,22058,22059,22060,22061,22062,22063,22064,22065,22066,22067,22068,22069,22070,22071,22072,22073,22074,22075,22076,22077,22078,22079,22080,22081,22082,22083,22084,22085,22086,54285,54286,54991,54992]);

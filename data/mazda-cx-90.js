@@ -1094,5 +1094,27 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2867-2871). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this SUV actually takes: an 8-speed automatic with an integrated electric motor in place of a torque converter, behind BOTH powertrains (Mazda ATF-A7 ONLY - 8.5 L on the 3.3L Turbo and 8.1 L on the 2.5L PHEV per the live fluid entries in this catalog), all-wheel drive standard. The PHEV unit and the mild-hybrid unit are ordered separately and are NOT assumed interchangeable. Order by powertrain and the unit actually fitted; use only Mazda ATF-A7 for that unit, and TCM programming and shift adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3060: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'engine-assembly', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2024-2025 Mazda CX-90',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Two engines are verified in this pick and they do NOT interchange: the 3.3L e-SKYACTIV G turbo inline-six (plugs H302-18-110 set of 6 every 40,000 mi, oil SAE 0W-20 6.0 L with filter) and the 2.5L e-SKYACTIV PHEV (plugs PE5R-18-110-A set of 4 every 75,000 mi, oil 0W-20 4.5 L with filter) - even their oil filters differ (WIX 51348 family on the six, 57002 family on the PHEV). Never order a CX-90 assembly off the other engine\'s line. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3060: engine/transmission assemblies (340-tree reopen) - 2027-01-02
+{
+partId: 'transmission-assembly', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2024-2025 Mazda CX-90',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Mazda source read in this build (2027-01-02 engine/transmission assembly stocking, batches 3057-3061). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes per its own verified entries: the 8-speed automatic on Mazda Original Oil ATF-A7 ONLY - Mazda Service Alert SA-017/23 is blunt: always use ATF-A7 as marked on the filler plug, never ATF-FZ or a universal ATF. Trap: the transfer case on this car also takes ATF-A7 per that same service alert (not SG1, despite the manual table grouping) - but it is a separate unit, not the transmission. Order by VIN, engine and drivetrain; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [876,877,878,1994,1996,1998,1999,2002,4063,4064,4065,4066,4067,4068,4069,4070,4071,4072,4073,4074,4075,4076,15215,15216,15217,15218,15219,15220,15221,15222,15223,15224,15225,15226,15227,15228,15229,15230,15231,15232,15233,15234,15235,15236,15237,15238,15239,15240,15241,15242,15243,15244,15245,15246,15247,15248,15249,15250,15251,19312,19313,19314,19315,19316,19317,19318,19319,19320,19321,19322,19323,19324,19325,19326,19327,19328,19329,19330,19331,19332,19333,19334,19335,19336,19337,19338,19339,19340,19341,19342,19343,19344,19345,19346,19347,19348,19349,19350,19351,19352,19353,54513,54514,54615,54616]);
+], [876,877,878,1994,1996,1998,1999,2002,4063,4064,4065,4066,4067,4068,4069,4070,4071,4072,4073,4074,4075,4076,15215,15216,15217,15218,15219,15220,15221,15222,15223,15224,15225,15226,15227,15228,15229,15230,15231,15232,15233,15234,15235,15236,15237,15238,15239,15240,15241,15242,15243,15244,15245,15246,15247,15248,15249,15250,15251,19312,19313,19314,19315,19316,19317,19318,19319,19320,19321,19322,19323,19324,19325,19326,19327,19328,19329,19330,19331,19332,19333,19334,19335,19336,19337,19338,19339,19340,19341,19342,19343,19344,19345,19346,19347,19348,19349,19350,19351,19352,19353,54513,54514,54615,54616,54997,54998]);
