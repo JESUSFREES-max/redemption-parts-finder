@@ -356,5 +356,27 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly, continuing the Batch 68 / 339 hold at this engine scope:</b> two different filter families circulate for this car in aftermarket data (an F2000-family claim and a D1000-family claim from the sibling Kona program), and no Hyundai primary source retrieved this pass resolves which family the Smartstream Accent takes — so <b>no number is printed as verified</b> rather than picking a side of a live conflict. <b>Verified context:</b> the filter sits behind the glove box — pull the old element, note its exact dimensions and airflow arrow, and match them before ordering. Confirm by VIN at a Hyundai dealer. Grey rows are placeholders only.'
+},
+// Batch 2998: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Accent', y0: 2020, y1: 2022,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2020-2022 Hyundai Accent',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is single-engine, per this catalog\'s verified entries: the Smartstream G1.6 - 1,598 cc, bore x stroke 75.6 x 89 mm, firing order 1-3-4-2. It takes SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, at 4.02 US qt (3.8 L) with filter, with the cartridge oil filter 26350-2M000. The Gamma trap, carried from the catalog: the 2012-2019 Accent\'s Gamma 1.6L is 1,591 cc with a 77 mm bore - a different engine that shares only the badge; its spin-on filter, parts and fluids do not carry across. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2998: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Accent', y0: 2020, y1: 2022,
+title: 'Transmission Assembly (Complete) \u2014 2020-2022 Hyundai Accent',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries - TWO gearboxes at this scope, and they do not substitute: (1) the IVT (Intelligent Variable Transmission, a CVT) on SP-CVT1, 6.5 L (6.87 US qt) total, with a no-check / no-service schedule in the book; and (2) the 6-speed manual transaxle on 70W GL-4 MTF (HK SYN MTF 70W / SPIRAX S6 GHME 70W / GS MTF HD 70W), 1.6-1.7 L. Traps carried from the catalog: the 2018-2019 cars\' ATF SP-IV 6-speed automatic belongs to neither box, and a 75W-90 GL-5 does not belong in the manual. Order by VIN and the gearbox actually fitted; TCU programming / adaptation relearn with a capable scan tool after install on IVT cars. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [650,4187,4188,4189,4190,4191,4192,4193,4194,4195,4196,4197,4198,8829,8830,8831,8832,8833,8834,8835,8836,8837,8838,8839,8840,8841,8842,8843,8844,8845,8846,8847,8848]);
+], [650,4187,4188,4189,4190,4191,4192,4193,4194,4195,4196,4197,4198,8829,8830,8831,8832,8833,8834,8835,8836,8837,8838,8839,8840,8841,8842,8843,8844,8845,8846,8847,8848,54873,54874]);

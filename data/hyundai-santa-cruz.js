@@ -710,5 +710,27 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2026-12-30 engine/transmission assembly stocking, batches 2767-2771). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this pickup actually takes for 2026: a conventional 8-speed torque-converter automatic on EVERY trim and both engines - the 8-speed wet dual-clutch fitted to 2022-2025 turbo trucks is GONE for 2026 and does NOT interchange. Front-wheel-drive and all-wheel-drive units do NOT interchange, and engine pairing must match. Order by the unit actually fitted, engine and drivetrain; TCM programming and adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2999: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2022-2025 Hyundai Santa Cruz',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick spans TWO engines per this catalog\'s verified entries, and they do not substitute: the 2.5L GDI (Smartstream G2.5, SAE 0W-20 full synthetic, API SN PLUS/SP or ILSAC GF-6, 6.13 US qt / 5.8 L with filter) and the 2.5L Turbo T-GDI (SAE 0W-30 full synthetic, same standard, 6.13 US qt). Full synthetic is required on both - a lower grade forces the severe-maintenance schedule. Traps carried from the catalog: the two oil grades are not interchangeable between the engines, and the 6.87 qt figure sometimes printed for the turbo\'s oil is the automatic-transmission row transposed. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2999: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2022-2025 Hyundai Santa Cruz',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Hyundai source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes, per this catalog\'s verified entries - split by engine, and the two do not substitute: the 2.5L non-turbo takes an 8-speed automatic on Hyundai Genuine ATF SP-IV, 6.87 qt; the 2.5L Turbo takes an 8-speed wet DCT that takes TWO different fluids - gear oil GS WDCTF HD G (WDGO-1), 3.49-3.59 qt, and control oil GS WDCTF HD H (WDHO-1), 2.59-2.64 qt - and ATF SP-IV must NEVER go in the DCT. Trap carried from the catalog: the 2026 turbo truck switched to a conventional 8-speed automatic - that is a different scope and does not rewrite this pick. AWD transfer case and rear differential are separate assemblies with their own fluid entries. Order by VIN and engine; TCU programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1164,1165,1166,2139,2140,2141,2142,2143,2147,2148,5210,5211,5212,5213,5214,5215,5216,5217,5218,5219,5220,5221,5222,5223,5224,5225,5226,5227,21767,21768,21769,21770,21771,21772,21773,21774,21775,21776,21777,21778,21779,21780,21781,21782,21783,21784,21785,21786,21787,21788,21789,21790,21791,21792,21793,21794,21795,21796,21797,21798,21799,21800,21801,21802,21803,21804,21805,21806,54413,54414]);
+], [1164,1165,1166,2139,2140,2141,2142,2143,2147,2148,5210,5211,5212,5213,5214,5215,5216,5217,5218,5219,5220,5221,5222,5223,5224,5225,5226,5227,21767,21768,21769,21770,21771,21772,21773,21774,21775,21776,21777,21778,21779,21780,21781,21782,21783,21784,21785,21786,21787,21788,21789,21790,21791,21792,21793,21794,21795,21796,21797,21798,21799,21800,21801,21802,21803,21804,21805,21806,54413,54414,54875,54876]);

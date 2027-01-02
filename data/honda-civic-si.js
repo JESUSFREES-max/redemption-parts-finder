@@ -840,5 +840,27 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2947-2951). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified Si entries: the Si is manual-only - a 6-speed manual on Honda MTF, change capacity 2.0 US qt (1.9 L). Honda HCF-2 on the same manual page is the CVT car\'s fluid and must NEVER go in this gearbox. The helical limited-slip differential lives inside the transaxle. Order by VIN; no automatic or CVT unit substitutes. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2997: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Honda', model: 'Civic Si', y0: 2022, y1: 2025,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2022-2025 Honda Civic Si',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is single-engine, per this catalog\'s verified entries: the FE1 Civic Si\'s 1.5L Turbo L15CA, manual-only. It takes Honda Genuine / API Premium-grade 0W-20 at 3.7 US qt (3.5 L) with filter, oil filter Honda 15400-PLM-A02, spark plugs Honda 12290-6A0-A01 = NGK DILKAR8P8SY (set of 4). Traps carried from the catalog: the Type R 2.0T and the regular Civic 2.0L non-turbo are different engines with different capacities and do not substitute, and the 10th-gen Si plug (12290-5PA-A01) does not belong on this car. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2997: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Honda', model: 'Civic Si', y0: 2022, y1: 2025,
+title: 'Transmission Assembly (Complete) \u2014 2022-2025 Honda Civic Si',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Honda source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this car actually takes, per this catalog\'s verified entries: a 6-speed MANUAL transaxle only - there is no automatic Civic Si in this pick. It takes Honda MTF, change capacity 2.0 US qt (1.9 L). The helical limited-slip differential lives inside the transaxle and runs in that same MTF - there is no separate differential fluid. Traps carried from the catalog: Honda HCF-2 (3.9 qt) is the CVT car\'s fluid and must NEVER go in this gearbox, and the clutch hydraulics share the brake reservoir (Honda Heavy Duty Brake Fluid DOT 3). Order by VIN; no TCM programming applies to this manual box, but rev-match / driver-assist functions must be checked after install per the factory procedure. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [1488,1489,1490,1491,4556,4557,4558,4559,4560,4561,4562,4563,4564,4565,4566,4567,4568,4569,5075,5076,5077,5078,11483,11484,11485,11486,11487,11488,11489,11490,11491,11492,11493,11494,11495,11496,11497,11498,11499,11500,11501,11502,11503,11504,11505,11506,23455,23456,23457,23458,23459,23460,23461,23462,23463,23464,54771,54772]);
+], [1488,1489,1490,1491,4556,4557,4558,4559,4560,4561,4562,4563,4564,4565,4566,4567,4568,4569,5075,5076,5077,5078,11483,11484,11485,11486,11487,11488,11489,11490,11491,11492,11493,11494,11495,11496,11497,11498,11499,11500,11501,11502,11503,11504,11505,11506,23455,23456,23457,23458,23459,23460,23461,23462,23463,23464,54771,54772,54871,54872]);

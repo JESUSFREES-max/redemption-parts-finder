@@ -366,5 +366,27 @@ rows: [
 { brand: 'Nissan spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no Nissan water-pump part number for the 2020–2024 Titan was verified in a Nissan catalog this pass, so none is printed from a secondary listing. <b>Verified context:</b> the pump is <b>belt-driven off the serpentine drive</b> — it appears as a pulley in the manuals\' own belt-routing diagram — not electric and not timing-driven, so a pump job does not open the timing case; budget the belt inspection and the verified 13.4 L blue coolant refill with it. Grey rows are placeholders only.'
+},
+// Batch 3001: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Nissan', model: 'Titan', y0: 2020, y1: 2024,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2020-2024 Nissan Titan',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This pick is single-engine, per this catalog\'s verified entries: the VK56VD 5.6L Endurance V8 - 5,552 cc, 98 x 92 mm, 11.2:1, direct injection with VVEL/CVTCS, timing-chain drive, rated 400 hp / 413 lb-ft on premium fuel for this whole run. It takes 0W-20 at 6-7/8 qt per this catalog\'s Titan oil entry. Traps carried from the catalog: the 2017-2019 rating (390 hp) does not apply here, there is NO diesel, V6 or hybrid Titan in 2020-2024 (the Titan XD Cummins diesel ended after 2019), and the Titan was discontinued after 2024 so no 2025+ scope exists. Order by the VIN; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 3001: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Nissan', model: 'Titan', y0: 2020, y1: 2024,
+title: 'Transmission Assembly (Complete) \u2014 2020-2024 Nissan Titan',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Nissan source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2997-3001). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission type this truck actually takes, per this catalog\'s verified entries: the 9-speed automatic (GE9R01A) on Genuine NISSAN Matic P ATF or equivalent ONLY - Nissan prints no ATF capacity in the owner\'s manual, so none is stated here. Trap carried from the catalog: the 2017-2019 Titan\'s 7-speed takes Matic S - Matic S is NOT the 9-speed fill. The 4WD transfer case is a separate assembly with its own fluid entry (ATF D3M, 1.5 L). Order by VIN and driveline; TCM programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [282,283,284,2852,2853,2854,2855,2856,2857,2858,2859,2860,2861,2862,2863,8667,8668,8669,8670,8671,8672,8673,8674,8675,8676,8677,8678,8679,8680,8681,8682,8683,8684,8685,8686]);
+], [282,283,284,2852,2853,2854,2855,2856,2857,2858,2859,2860,2861,2862,2863,8667,8668,8669,8670,8671,8672,8673,8674,8675,8676,8677,8678,8679,8680,8681,8682,8683,8684,8685,8686,54879,54880]);
