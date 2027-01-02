@@ -981,5 +981,27 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2026-12-31 engine/transmission assembly stocking, batches 2882-2886). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes: an 8-speed automatic and a 6-speed manual (a no-cost option on both 2025 grades, per this catalog\'s verified manual-transmission-fluid entry, which specifies MTF-LT-5 for the manual). The two units do NOT interchange and take different fluids; use only the VIN-specified fluid for the unit fitted. Order by the transmission actually fitted, and TCM programming and shift adaptation relearn with a capable scan tool after install on the automatic. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2989: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'engine-assembly', make: 'Toyota', model: 'GR Supra', y0: 2026, y1: 2026,
+title: 'Engine Assembly (Complete / Long Block) \u2014 2026 Toyota GR Supra',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Assembly (Complete / Long Block) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Assembly (Complete / Long Block) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2987-2991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This scope spans two engines per this catalog\'s verified manual entries, and they do not substitute: the 3.0L B58B30O1 inline-six turbo (2998 cm3, bore x stroke 82.0 x 94.6 mm) and the 2.0L B46B20O1 in the book table (verify market by VIN). Both take Toyota Genuine Motor Oil 0W-20 Supra / BMW Longlife-17 FE+ 0W-20 with electronic level checking and no dipstick procedure. Trap carried from the catalog: horsepower/torque and assembly figures are NOT borrowed from BMW Z4 data - the book does not print them and neither do we. Order by the VIN and the engine actually fitted; a core charge applies on reman assemblies. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
+},
+// Batch 2989: engine/transmission assemblies (340-tree reopen) - 2027-01-01
+{
+partId: 'transmission-assembly', make: 'Toyota', model: 'GR Supra', y0: 2026, y1: 2026,
+title: 'Transmission Assembly (Complete) \u2014 2026 Toyota GR Supra',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Assembly (Complete) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Assembly (Complete) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no assembly number for this part was verified in a primary Toyota source read in this build (2027-01-01 engine/transmission assembly stocking, batches 2987-2991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Transmission types this car actually takes, per this catalog\'s verified manual entries, and they are separate units: an 8-speed automatic on Automatic Gearbox Oil ATF 3+ (electronic selector, paddles, manual mode), OR a 6-speed manual on MTF-LT-5. Traps carried from the catalog: the automatic is NOT a Toyota WS-fluid car by badge, and ATF never goes in the manual gearbox (or MTF in the automatic). The differential is a separate unit with its own split (Hypoid G3 without LSD / G4 with LSD - assigned by the fitted differential, not by engine). Order by VIN and transmission type; programming / adaptation relearn with a capable scan tool after install. Both lanes are owed behind the best-value gate with dated value records: new/remanufactured AND used (yard-network) options. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed.'
 }
-], [547,548,549,550,551,552,4519,4520,4521,4522,4523,4524,4525,4526,4527,4528,4529,4530,4531,11634,11635,11636,11637,11638,11639,11640,11641,11642,11643,11644,11645,11646,11647,11648,11649,11650,11651,11652,11653,11654,11655,11656,11657,15927,15928,15929,15930,15931,15932,15933,15934,15935,15936,15937,15938,15939,15940,15941,15942,15943,15944,15945,15946,15947,15948,15949,15950,15951,15952,15953,15954,15955,54641,54642]);
+], [547,548,549,550,551,552,4519,4520,4521,4522,4523,4524,4525,4526,4527,4528,4529,4530,4531,11634,11635,11636,11637,11638,11639,11640,11641,11642,11643,11644,11645,11646,11647,11648,11649,11650,11651,11652,11653,11654,11655,11656,11657,15927,15928,15929,15930,15931,15932,15933,15934,15935,15936,15937,15938,15939,15940,15941,15942,15943,15944,15945,15946,15947,15948,15949,15950,15951,15952,15953,15954,15955,54641,54642,54855,54856]);
